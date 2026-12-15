@@ -175,7 +175,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
 
   <section id="secondlife">
     <h2>Brugte Audi via Second Life Leasing</h2>
-    <p class="sub">Alle biler på audi.dk/secondlifeleasing med pris ved hver km-mulighed. Kasko, ejerafgift og dæk er ikke med.</p>
+    <p class="sub">Bilerne med træk på audi.dk/secondlifeleasing, med pris ved hver km-mulighed. Kasko, ejerafgift og dæk er ikke med.</p>
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
   </section>
 
@@ -257,7 +257,7 @@ function render(d, imgs, eq, sl){
         breakdown: {insurance: kasko, insurance_est: true, ejer}, status: "aktuel", clever_months: 0, no_tow: !tow,
         sl_equipment: c.equipment || [], sl_url: c.url, sl_report: c.condition_report_pdf,
       };
-    }).filter(Boolean);
+    }).filter(o => o && !o.no_tow);
     d.offers = d.offers.filter(o => !/^q4-(progress|ultra)-brugt$/.test(o.id)).concat(slOffers);
   }
   for (const o of d.offers) if (o.real_monthly) {
@@ -379,7 +379,7 @@ function render(d, imgs, eq, sl){
   if (sl && sl.cars && sl.cars.length) {
     const kms = [...new Set(sl.cars.flatMap(c => (c.prices||[]).map(p => p.km_per_year)))].sort((a,b)=>a-b);
     let t = `<table><thead><tr><th>Bil</th><th>Første reg.</th><th class="num">Km</th><th>Træk</th><th>Service</th><th>Dæk</th><th class="num">Udbetaling</th>${kms.map(k => `<th class="num">${kr(k)} km</th>`).join("")}</tr></thead><tbody>`;
-    const sorted = [...sl.cars].sort((a,b) => a.model.localeCompare(b.model) || a.km - b.km);
+    const sorted = sl.cars.filter(c => /^Ja/.test(c.tow_bar || "")).sort((a,b) => a.model.localeCompare(b.model) || a.km - b.km);
     for (const c of sorted) {
       const pr = k => { const p = (c.prices||[]).find(p => p.km_per_year === k); return p ? kr(p.monthly) : "–"; };
       const specs = [c.hp && c.hp + " hk", c.battery_kwh && c.battery_kwh + " kWh netto", c.range_km && c.range_km + " km WLTP", c.consumption, c.charging_ac_dc_kw && "lader " + c.charging_ac_dc_kw + " kW (AC/DC)", c.dc_10_80_min && "10–80 % på " + c.dc_10_80_min + " min"].filter(Boolean).join(" · ");
