@@ -146,7 +146,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#tesla">Tesla-leasing</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
@@ -177,12 +177,6 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
     <h2>Brugte Audi via Second Life Leasing</h2>
     <p class="sub">Alle biler på audi.dk/secondlifeleasing med pris ved hver km-mulighed. Kasko, ejerafgift og dæk er ikke med.</p>
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
-  </section>
-
-  <section id="tesla">
-    <h2>Tesla Model Y privatleasing (direkte)</h2>
-    <p class="sub">Ydelse pr. md., 36 mdr., standardfarve og 19". Kasko, ejerafgift og dæk er ikke med.</p>
-    <div class="card tbl-wrap" id="tl"></div>
   </section>
 
   <section id="plads">
@@ -371,18 +365,6 @@ function render(d, imgs, eq, sl){
     document.getElementById("sl").innerHTML = t;
   } else {
     document.getElementById("sl").innerHTML = `<p class="pad">Data mangler endnu.</p>`;
-  }
-
-  // ---- tesla leasing
-  if (d.tesla_leasing) {
-    const T = d.tesla_leasing, vers = [...new Set(T.rows.map(r => r.version))], kms = [...new Set(T.rows.map(r => r.km_per_year))].sort((a,b)=>a-b);
-    let t = `<table><thead><tr><th>Version</th><th class="num">Udbetaling</th>${kms.map(k => `<th class="num">${kr(k)} km</th>`).join("")}</tr></thead><tbody>`;
-    for (const v of vers) for (const u of [20000, 50000]) {
-      const r = k => T.rows.find(x => x.version === v && x.km_per_year === k && x.udbetaling === u);
-      t += `<tr><td>${esc(v.replace("Model Y ",""))}</td><td class="num">${kr(u)}</td>${kms.map(k => { const x = r(k); return `<td class="num">${x ? (k === 35000 ? "<b>" + kr(x.monthly) + "</b>" : kr(x.monthly)) : "–"}</td>`; }).join("")}</tr>`;
-    }
-    t += `</tbody></table><p class="notes pad">${esc(T.note)} Hentet ${esc(T.fetched)} fra <a href="${esc(T.source)}" target="_blank" rel="noopener">tesla.com</a>. Levering senest 31.03.2027.</p>`;
-    document.getElementById("tl").innerHTML = t;
   }
 
   // ---- space
