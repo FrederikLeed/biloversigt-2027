@@ -6,7 +6,9 @@
   "budget_note": "ca. 10.000 kr./md. inkl. strøm",
   "ejerafgift_per_month": 76.67,
   "kasko_estimate_per_month": 610,
-  "formula": "Reel pr. md. = (førstegangsydelse + alle ydelser + gebyrer + ejerafgift) / antal måneder"
+  "formula": "Reel pr. md. = (førstegangsydelse + alle ydelser + gebyrer + ejerafgift) / antal måneder",
+  "strom_per_month": 1000,
+  "strom_note": "Strøm via Clever: 1.000 kr./md. Hvor tilbuddet inkluderer Clever i en periode, trækkes de måneder fra og fordeles over løbetiden."
  },
  "offers": [
   {
@@ -23,7 +25,8 @@
    "total": 197615,
    "real_monthly": 6175,
    "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "q4-ultra-brugt",
@@ -39,7 +42,42 @@
    "total": 212015,
    "real_monthly": 6575,
    "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
+  },
+  {
+   "id": "modely-tesla-awd",
+   "car": "Tesla Model Y Premium Long Range AWD",
+   "kind": "ny",
+   "source": "Tesla privatleasing (NF Fleet), tesla.com/da_dk",
+   "date": "2026-12-15",
+   "details": "36 mdr., 35.000 km/år. Pearl White, 19\" Crossflow, sort interiør, træk 1.600 kg inkl. Levering senest 31.03.2027, så længe lager haves. Total inkl. forsikringsadm.gebyr 1.200 og afleveringsgebyr 600. Stealth Grey +300/md., 20\" +350/md. Med 50.000 i udbetaling: 4.845/md. Adaptiv fartpilot/autosteer er abonnement (750 kr./md.), ikke med.",
+   "udbetaling": 20000,
+   "monthly": 5845,
+   "monthly_includes": "service og vedligehold. Ikke dæk, ejerafgift eller kasko (kasko påkrævet).",
+   "months": 36,
+   "total": 232220,
+   "real_monthly": 7137,
+   "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
+   "status": "aktuel",
+   "clever_months": 0
+  },
+  {
+   "id": "modely-tesla-lr-rwd",
+   "car": "Tesla Model Y Premium Long Range RWD",
+   "kind": "ny",
+   "source": "Tesla privatleasing (NF Fleet), tesla.com/da_dk",
+   "date": "2026-12-15",
+   "details": "36 mdr., 35.000 km/år. Pearl White, 19\" Crossflow, sort interiør, træk 1.600 kg inkl. Levering senest 31.03.2027, så længe lager haves. Total inkl. forsikringsadm.gebyr 1.200 og afleveringsgebyr 600. Samme Premium-udstyr som AWD, baghjulstræk, WLTP 603 km. Adaptiv fartpilot er abonnement (750 kr./md.), ikke med.",
+   "udbetaling": 20000,
+   "monthly": 5545,
+   "monthly_includes": "service og vedligehold. Ikke dæk, ejerafgift eller kasko (kasko påkrævet).",
+   "months": 36,
+   "total": 221420,
+   "real_monthly": 6837,
+   "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "modely-gomore",
@@ -54,7 +92,8 @@
    "months": 36,
    "total": null,
    "real_monthly": 7795,
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "q4-performance-ny",
@@ -69,7 +108,8 @@
    "months": 48,
    "total": 401327.32,
    "real_monthly": 8440,
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "modely-aros",
@@ -85,7 +125,8 @@
    "total": null,
    "real_monthly": 8210,
    "real_note": "8.860 i Stealth Grey 20\"",
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "enyaq-85-sportline",
@@ -100,7 +141,8 @@
    "months": 36,
    "total": 334040.8,
    "real_monthly": 9355,
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "enyaq-rs",
@@ -115,7 +157,8 @@
    "months": 36,
    "total": null,
    "real_monthly": 10055,
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "q6-sline-plus",
@@ -130,7 +173,8 @@
    "months": 48,
    "total": 572354.04,
    "real_monthly": 12000,
-   "status": "aktuel"
+   "status": "aktuel",
+   "clever_months": 0
   },
   {
    "id": "g9",
@@ -144,7 +188,8 @@
    "months": 36,
    "real_monthly": 8970,
    "real_note": "+ kasko",
-   "status": "udløbet"
+   "status": "udløbet",
+   "clever_months": 0
   },
   {
    "id": "glb",
@@ -157,7 +202,8 @@
    "monthly": 9890,
    "months": 36,
    "real_monthly": 11015,
-   "status": "udløbet"
+   "status": "udløbet",
+   "clever_months": 0
   },
   {
    "id": "i5",
@@ -171,7 +217,8 @@
    "months": 48,
    "real_monthly": 10350,
    "real_note": "+ kasko",
-   "status": "udløbet"
+   "status": "udløbet",
+   "clever_months": 0
   },
   {
    "id": "id7",
@@ -185,7 +232,8 @@
    "months": 48,
    "real_monthly": 7145,
    "real_note": "+ kasko",
-   "status": "vejledende"
+   "status": "vejledende",
+   "clever_months": 0
   },
   {
    "id": "tavascan",
@@ -199,7 +247,9 @@
    "months": 48,
    "real_monthly": 4980,
    "real_note": "+ forsikring (skøn)",
-   "status": "skøn"
+   "status": "skøn",
+   "clever_months": 12,
+   "clever_note": "Cupra-kampagne: 1 års Clever One + installation af ladeboks ved bestilling 6.11.2026–31.01.2027"
   },
   {
    "id": "zeekr",
@@ -213,7 +263,8 @@
    "months": 48,
    "real_monthly": null,
    "real_note": "skøn 7.500–8.500 + kasko",
-   "status": "skøn"
+   "status": "skøn",
+   "clever_months": 0
   }
  ],
  "space": [
@@ -311,19 +362,316 @@
   "Garanti: Tesla 4 år/80.000 km (batteri og drivlinje 8 år/192.000 km). Skoda-tilbuddet 5 år/150.000 km. Audi-tilbuddene nævner ingen garanti."
  ],
  "assessment": [
-  "Q6 er ude: ca. 2.000 kr. over budget før strøm og ikke mere plads bagi end Q4.",
+  "Med strøm (Clever 1.000 kr./md.) er Q6 klart ude: ca. 13.000 kr./md. Enyaq RS ligger også over budgettet.",
   "Ny Q4 slår Enyaq: næsten samme udstyr, ca. 900 kr./md. billigere, men 48 mdr. binding.",
-  "Ny bil: Q4 performance (bedst på pålidelighed, fuldt udstyr) mod Model Y via GoMore (billigst, mest plads, men sidst i TÜV og garanti der udløber efter godt 2 år ved 35.000 km/år).",
-  "Brugt Q4 via Second Life er klart billigst. Progress er bedste køb (vinterhjul, servicehistorik). Ulempe: mindre udstyr og ca. 140.000 km ved aflevering."
+  "Model Y er billigst direkte hos Tesla (ca. 8.140 inkl. alt, kasko er et skøn) frem for GoMore (ca. 8.795). Men adaptiv fartpilot koster 750 kr./md. ekstra, og den ligger sidst i TÜV-statistikken.",
+  "Brugt Q4 via Second Life er klart billigst (ca. 7.175 inkl. alt). Progress 12/2024 er bedste køb: træk, Winter selection, vinterhjul og servicehistorik. Ulempen er mindre udstyr og ca. 140.000 km ved aflevering."
  ],
  "secondlife": null,
  "equipment": null,
  "news": [
+  "Strøm er nu med: 1.000 kr./md. til Clever lagt oveni alle biler. Søjler, kort og tabeller viser den samlede pris inkl. strøm, så de kan sammenlignes direkte med budgettet på 10.000 kr.",
+  "Tesla leaser selv Model Y privat (NF Fleet) op til 35.000 km/år. Premium LR AWD: 20.000 + 5.845 kr./md. i 36 mdr. (total 232.220). Med kasko (skøn), ejerafgift og strøm giver det ca. 8.140 kr./md., hvilket er ca. 650 kr. under GoMore. Levering senest 31.03.2027.",
   "Audi Second Life (hentet 15.12): alle 8 biler med pris for 10.000–35.000 km/år. Kun 3 har træk: Q4 Ultra (5.595/md. ved 35.000 km), Q4 Progress 12/2024 (5.195) og A6 Avant performance (7.595).",
   "Den brugte Q4 Progress fra 12/2024 har Winter selection (rattvarme, 3-zoners klima) og ekstra vinterhjul 6–7 mm. Servicedokumentation: ja, sidste service 2026/12 ved 35.932 km.",
   "Den brugte Q4 Ultra har ingen servicedokumentation ifølge tilstandsrapporten og kun sommerdæk.",
   "Tesla Model Y: tesla.com/da_dk viser (15.12) kun aktiv sikkerhed som standard. Adaptiv fartpilot og autosteer er abonnementet Tesla Assisted Driving til 750 kr./md. Det skal med i sammenligningen ved 35.000 km/år.",
-  "Tesla tilbyder selv privatleasing (NF Fleet) med 10.000–35.000 km/år. Premium LR AWD: 4.195 kr./md. ved 10.000 km og 20.000 i udbetaling, 36 mdr. Prisen ved 35.000 km hentes.",
   "VW ID.7 Tourer kan ikke privatleases hos VW; kun kontant (Style S 514.995 kr.) eller lån."
- ]
+ ],
+ "tesla_leasing": {
+  "source": "https://www.tesla.com/da_dk/modely/design",
+  "fetched": "2026-12-15",
+  "term_months": 36,
+  "note": "Ydelse pr. md. ved 20.000 / 50.000 kr. i udbetaling. Total = 36 × ydelse + udbetaling + 1.800 i gebyrer. Ikke dæk, ejerafgift og kasko.",
+  "rows": [
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 10000,
+    "udbetaling": 20000,
+    "monthly": 3545,
+    "total": 149420,
+    "min_12m": 64340
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 15000,
+    "udbetaling": 20000,
+    "monthly": 3795,
+    "total": 158420,
+    "min_12m": 67340
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 20000,
+    "udbetaling": 20000,
+    "monthly": 4145,
+    "total": 171020,
+    "min_12m": 71540
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 25000,
+    "udbetaling": 20000,
+    "monthly": 4495,
+    "total": 183620,
+    "min_12m": 75740
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 30000,
+    "udbetaling": 20000,
+    "monthly": 4845,
+    "total": 196220,
+    "min_12m": 79940
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 35000,
+    "udbetaling": 20000,
+    "monthly": 5195,
+    "total": 208820,
+    "min_12m": 84140
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 10000,
+    "udbetaling": 50000,
+    "monthly": 2445,
+    "total": 139820,
+    "min_12m": 81140
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 15000,
+    "udbetaling": 50000,
+    "monthly": 2695,
+    "total": 148820,
+    "min_12m": 84140
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 20000,
+    "udbetaling": 50000,
+    "monthly": 3045,
+    "total": 161420,
+    "min_12m": 88340
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 25000,
+    "udbetaling": 50000,
+    "monthly": 3395,
+    "total": 174020,
+    "min_12m": 92540
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 30000,
+    "udbetaling": 50000,
+    "monthly": 3745,
+    "total": 186620,
+    "min_12m": 96740
+   },
+   {
+    "version": "Model Y Baghjulstræk (RWD)",
+    "km_per_year": 35000,
+    "udbetaling": 50000,
+    "monthly": 4095,
+    "total": 199220,
+    "min_12m": 100940
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 10000,
+    "udbetaling": 20000,
+    "monthly": 3895,
+    "total": 162020,
+    "min_12m": 68540
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 15000,
+    "udbetaling": 20000,
+    "monthly": 4145,
+    "total": 171020,
+    "min_12m": 71540
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 20000,
+    "udbetaling": 20000,
+    "monthly": 4495,
+    "total": 183620,
+    "min_12m": 75740
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 25000,
+    "udbetaling": 20000,
+    "monthly": 4845,
+    "total": 196220,
+    "min_12m": 79940
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 30000,
+    "udbetaling": 20000,
+    "monthly": 5195,
+    "total": 208820,
+    "min_12m": 84140
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 35000,
+    "udbetaling": 20000,
+    "monthly": 5545,
+    "total": 221420,
+    "min_12m": 88340
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 10000,
+    "udbetaling": 50000,
+    "monthly": 2895,
+    "total": 156020,
+    "min_12m": 86540
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 15000,
+    "udbetaling": 50000,
+    "monthly": 3145,
+    "total": 165020,
+    "min_12m": 89540
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 20000,
+    "udbetaling": 50000,
+    "monthly": 3495,
+    "total": 177620,
+    "min_12m": 93740
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 25000,
+    "udbetaling": 50000,
+    "monthly": 3845,
+    "total": 190220,
+    "min_12m": 97940
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 30000,
+    "udbetaling": 50000,
+    "monthly": 4195,
+    "total": 202820,
+    "min_12m": 102140
+   },
+   {
+    "version": "Model Y Premium Long Range Baghjulstræk",
+    "km_per_year": 35000,
+    "udbetaling": 50000,
+    "monthly": 4545,
+    "total": 215420,
+    "min_12m": 106340
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 10000,
+    "udbetaling": 20000,
+    "monthly": 4195,
+    "total": 172820,
+    "min_12m": 72140
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 15000,
+    "udbetaling": 20000,
+    "monthly": 4445,
+    "total": 181820,
+    "min_12m": 75140
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 20000,
+    "udbetaling": 20000,
+    "monthly": 4795,
+    "total": 194420,
+    "min_12m": 79340
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 25000,
+    "udbetaling": 20000,
+    "monthly": 5145,
+    "total": 207020,
+    "min_12m": 83540
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 30000,
+    "udbetaling": 20000,
+    "monthly": 5495,
+    "total": 219620,
+    "min_12m": 87740
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 35000,
+    "udbetaling": 20000,
+    "monthly": 5845,
+    "total": 232220,
+    "min_12m": 91940
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 10000,
+    "udbetaling": 50000,
+    "monthly": 3195,
+    "total": 166820,
+    "min_12m": 90140
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 15000,
+    "udbetaling": 50000,
+    "monthly": 3445,
+    "total": 175820,
+    "min_12m": 93140
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 20000,
+    "udbetaling": 50000,
+    "monthly": 3795,
+    "total": 188420,
+    "min_12m": 97340
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 25000,
+    "udbetaling": 50000,
+    "monthly": 4145,
+    "total": 201020,
+    "min_12m": 101540
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 30000,
+    "udbetaling": 50000,
+    "monthly": 4495,
+    "total": 213620,
+    "min_12m": 105740
+   },
+   {
+    "version": "Model Y Premium Long Range Firehjulstræk (AWD)",
+    "km_per_year": 35000,
+    "udbetaling": 50000,
+    "monthly": 4845,
+    "total": 226220,
+    "min_12m": 109940
+   }
+  ]
+ }
 }

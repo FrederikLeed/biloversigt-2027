@@ -131,7 +131,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#tesla">Tesla-leasing</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
@@ -142,7 +142,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
 
   <section id="pris">
     <h2>Reel pris pr. måned</h2>
-    <p class="sub">Aktuelle tilbud ved 35.000 km/år, med alt inkl. forsikring og ejerafgift. Strøm er ikke med i søjlerne. Budgettet på 10.000 kr. er inkl. strøm.</p>
+    <p class="sub">Aktuelle tilbud ved 35.000 km/år, alt inkl.: ydelse, forsikring, ejerafgift og strøm (Clever 1.000 kr./md., medmindre tilbuddet inkluderer Clever).</p>
     <div class="card pad" id="chart"></div>
   </section>
 
@@ -162,6 +162,12 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
     <h2>Brugte Audi via Second Life Leasing</h2>
     <p class="sub">Alle biler på audi.dk/secondlifeleasing med pris ved hver km-mulighed. Kasko, ejerafgift og dæk er ikke med.</p>
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
+  </section>
+
+  <section id="tesla">
+    <h2>Tesla Model Y privatleasing (direkte)</h2>
+    <p class="sub">Ydelse pr. md., 36 mdr., standardfarve og 19". Kasko, ejerafgift og dæk er ikke med.</p>
+    <div class="card tbl-wrap" id="tl"></div>
   </section>
 
   <section id="plads">
@@ -222,41 +228,47 @@ function imgFor(imgs, key){ return imgs[key] || null; }
 
 function render(d, imgs, eq, sl){
   const A = d.assumptions;
+  for (const o of d.offers) if (o.real_monthly) {
+    o.car_monthly = o.real_monthly;
+    o.strom = (A.strom_per_month || 0) * (1 - (o.clever_months || 0) / o.months);
+    o.real_monthly = o.car_monthly + o.strom;
+  }
+  const split = o => `bil ${kr(o.car_monthly)} + strøm ${kr(o.strom)}${o.clever_months ? " (Clever inkl. " + o.clever_months + " mdr.)" : ""}`;
   const cur = d.offers.filter(o => o.status === "aktuel");
   const under = cur.filter(o => o.real_monthly <= A.budget_per_month);
   const cheapest = [...cur].sort((a,b) => a.real_monthly - b.real_monthly)[0];
   if (imgs.hero) document.getElementById("herobg").style.backgroundImage = `url("${imgs.hero.url}")`;
   document.getElementById("kpis").innerHTML = [
-    [kr(cheapest.real_monthly) + " kr.", "Billigste reelle pris/md. (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
-    [under.length + " af " + cur.length, "Aktuelle tilbud under 10.000 kr./md. før strøm"],
+    [kr(cheapest.real_monthly) + " kr.", "Billigste pris/md. inkl. strøm (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
+    [under.length + " af " + cur.length, "Aktuelle tilbud under budget (10.000 kr./md. inkl. strøm)"],
     [kr(A.km_per_year) + " km", "Kørsel pr. år, mere end 90 % hjemmeladning"],
     [d.updated.split("-").reverse().join("."), "Senest opdateret"],
   ].map(([v,l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
 
   // ---- price chart
   const rows = d.offers.filter(o => o.real_monthly).sort((a,b) => a.real_monthly - b.real_monthly);
-  const max = 13000;
+  const max = 14000;
   const pct = v => (v / max * 100) + "%";
   let h = `<div class="bars">`;
   for (const o of rows) {
     const over = o.real_monthly > A.budget_per_month;
     const est = o.status !== "aktuel";
     h += `<div class="bar-row" data-id="${o.id}">
-      <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
+      <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.source.split(/[ (,]/)[0])} · ${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
       <div class="track">
         <div class="bar ${over ? "over" : ""} ${est ? "est" : ""}" style="width:${pct(o.real_monthly)}"></div>
         <div class="bar-val" style="left:${pct(o.real_monthly)}">${kr(o.real_monthly)}${o.real_note && /kasko|forsikring/.test(o.real_note) && !/inkl/.test(o.real_note) ? " + kasko" : ""}</div>
         <div class="budget" style="left:${pct(A.budget_per_month)}"></div>
       </div></div>`;
   }
-  h += `</div><div class="axis"><div></div><div class="ticks">${[0,2000,4000,6000,8000,10000,12000].map(t => `<span style="left:${pct(t)}">${kr(t)}</span>`).join("")}</div></div>
+  h += `</div><div class="axis"><div></div><div class="ticks">${[0,2000,4000,6000,8000,10000,12000,14000].map(t => `<span style="left:${pct(t)}">${kr(t)}</span>`).join("")}</div></div>
   <div class="legend-note"><span><i class="sw"></i>Aktuelt tilbud</span><span><i class="sw" style="opacity:.55"></i>Udløbet, vejledende eller skøn</span><span><i class="sw over"></i>Over budget</span><span><i class="sw line"></i>Budget 10.000 kr. inkl. strøm</span></div>`;
   const ch = document.getElementById("chart"); ch.innerHTML = h;
   const first = ch.querySelector(".track"); const b = first.querySelector(".budget");
   b.innerHTML = "<span>Budget</span>";
   ch.querySelectorAll(".bar-row").forEach(r => {
     const o = d.offers.find(x => x.id === r.dataset.id);
-    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>Reel: <b>${kr(o.real_monthly)} kr./md.</b>${o.real_note ? "<br>" + esc(o.real_note) : ""}`));
+    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>I alt: <b>${kr(o.real_monthly)} kr./md.</b> inkl. strøm<br>${split(o)}${o.real_note ? "<br>" + esc(o.real_note) : ""}`));
     r.addEventListener("mouseleave", hideTip);
   });
 
@@ -285,7 +297,7 @@ function render(d, imgs, eq, sl){
       <div class="body">
         <h3>${esc(o.car)}</h3>
         <div class="src">${esc(o.source)} · ${esc(o.date)}</div>
-        <div class="price"><span class="big">${kr(o.real_monthly)}</span><span class="unit">kr./md. reel${o.real_note ? " · " + esc(o.real_note) : ""}${over ? " · <b>over budget</b>" : ""}</span></div>
+        <div class="price"><span class="big">${kr(o.real_monthly)}</span><span class="unit">kr./md. inkl. strøm · ${split(o)}${o.real_note ? " · " + esc(o.real_note) : ""}${over ? " · <b>over budget</b>" : ""}</span></div>
         <div class="facts">
           <div><span>Udbetaling</span><b>${kr(o.udbetaling)}</b></div>
           <div><span>Ydelse/md.</span><b>${kr(o.monthly)}</b></div>
@@ -338,6 +350,18 @@ function render(d, imgs, eq, sl){
     document.getElementById("sl").innerHTML = `<p class="pad">Data mangler endnu.</p>`;
   }
 
+  // ---- tesla leasing
+  if (d.tesla_leasing) {
+    const T = d.tesla_leasing, vers = [...new Set(T.rows.map(r => r.version))], kms = [...new Set(T.rows.map(r => r.km_per_year))].sort((a,b)=>a-b);
+    let t = `<table><thead><tr><th>Version</th><th class="num">Udbetaling</th>${kms.map(k => `<th class="num">${kr(k)} km</th>`).join("")}</tr></thead><tbody>`;
+    for (const v of vers) for (const u of [20000, 50000]) {
+      const r = k => T.rows.find(x => x.version === v && x.km_per_year === k && x.udbetaling === u);
+      t += `<tr><td>${esc(v.replace("Model Y ",""))}</td><td class="num">${kr(u)}</td>${kms.map(k => { const x = r(k); return `<td class="num">${x ? (k === 35000 ? "<b>" + kr(x.monthly) + "</b>" : kr(x.monthly)) : "–"}</td>`; }).join("")}</tr>`;
+    }
+    t += `</tbody></table><p class="notes pad">${esc(T.note)} Hentet ${esc(T.fetched)} fra <a href="${esc(T.source)}" target="_blank" rel="noopener">tesla.com</a>. Levering senest 31.03.2027.</p>`;
+    document.getElementById("tl").innerHTML = t;
+  }
+
   // ---- space
   const sp = d.space;
   const legs = sp.filter(s => s.legs_rear).map(s => ({car:s.car, v:parseInt(s.legs_rear), sae:String(s.legs_rear).includes("†")})).sort((a,b)=>b.v-a.v);
@@ -355,9 +379,9 @@ function render(d, imgs, eq, sl){
     <li>Ejerafgift 460 kr. pr. halvår lægges oveni, når den ikke er med i ydelsen.</li>
     <li>Hvor forsikring ikke er med, er kasko anslået til ${kr(A.kasko_estimate_per_month)} kr./md. (skøn, samme niveau som Semlers tilbud). Dæk kommer oveni.</li>
     <li>Tilbud med 36 og 48 måneders løbetid sammenlignes på reel pris pr. måned.</li>
-    <li>Strøm er ikke med i søjlerne. Budgettet på 10.000 kr. er inkl. strøm.</li></ul>`;
+    <li>${esc(A.strom_note)}</li></ul>`;
 
-  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">Reel/md.</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td></tr>`).join("")}</tbody></table>`;
+  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">I alt/md. inkl. strøm</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b><br><small class="q">${o.real_monthly ? split(o) : ""}</small>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td></tr>`).join("")}</tbody></table>`;
 
   const credits = Object.values(imgs).filter(i => i && i.page);
   document.getElementById("foot").innerHTML = `Privat oversigt, opdateret ${esc(d.updated)}. Priserne er fra tilbud og skærmbilleder og er ikke bindende. Fotos fra Wikimedia Commons under fri licens: ${[...new Map(credits.map(c => [c.page, c])).values()].map(c => `<a href="${c.page}" target="_blank" rel="noopener">${esc(c.credit)}</a>${c.license ? " (" + esc(c.license) + ")" : ""}`).join(", ") || "–"}.`;
