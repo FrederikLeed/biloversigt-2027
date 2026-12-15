@@ -79,6 +79,7 @@ h2{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
 .cars{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
 .car{overflow:hidden;display:flex;flex-direction:column}
 .car .img{aspect-ratio:16/9;background:var(--surface-2) center/cover no-repeat;position:relative}
+.car .img .badge.clever{left:auto;right:10px;background:var(--c4);color:#191919}
 .car .img .credit{position:absolute;right:6px;bottom:4px;font-size:10px;background:rgba(0,0,0,.55);color:#fff;padding:1px 6px;border-radius:4px;text-decoration:none}
 .car .img .badge{position:absolute;left:10px;top:10px;font-size:12px;font-weight:600;background:var(--surface);color:var(--text);padding:3px 9px;border-radius:999px}
 .car .body{padding:16px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -269,7 +270,7 @@ function render(d, imgs, eq, sl){
     const b = o.breakdown || {};
     let left = 0;
     const sg = segs(o).map((x, i, arr) => { const el = `<div class="seg seg-${x.k}${x.est ? " est-fill" : ""}${i === arr.length - 1 ? " last" : ""}" style="left:${pct(left)};width:${pct(x.v)}"></div>`; left += x.v; return el; }).join("");
-    const flag = b.insurance_in_car ? " · forsikring i ydelsen" : b.partial ? " · " + esc(o.real_note || "som opgivet") : "";
+    const flag = (o.clever_months ? ` · Clever inkl. ${o.clever_months} mdr.` : "") + (b.insurance_in_car ? " · forsikring i ydelsen" : b.partial ? " · " + esc(o.real_note || "som opgivet") : "");
     h += `<div class="bar-row ${est ? "dim" : ""}" data-id="${o.id}">
       <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.source.split(/[ (,]/)[0])} · ${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
       <div class="track">${sg}
@@ -306,7 +307,7 @@ function render(d, imgs, eq, sl){
       `<h4>${esc(cat)}</h4><ul>${(items||[]).map(it => typeof it === "string" ? `<li>${esc(it)}</li>` : `<li class="${it.standard === false || it.standard === null ? "opt" : ""}">${esc(it.item || it.name)}${it.standard === false ? ` <span class="opt-mark">(tilvalg${it.price ? " " + kr(it.price) + " kr." : ""})</span>` : ""}</li>`).join("")}</ul>`).join("") : "";
     return `<article class="card car">
       <div class="img" ${im ? `style="background-image:url('${im.url}')"` : ""}>
-        <span class="badge">${esc(o.kind)}${o.status !== "aktuel" ? " · " + esc(o.status) : ""}</span>
+        <span class="badge">${esc(o.kind)}${o.status !== "aktuel" ? " · " + esc(o.status) : ""}</span>${o.clever_months ? `<span class="badge clever">⚡ Clever inkl. ${o.clever_months} mdr.</span>` : ""}
         ${im ? `<a class="credit" href="${im.page}" target="_blank" rel="noopener">Foto: ${esc(im.credit)}</a>` : ""}
       </div>
       <div class="body">
