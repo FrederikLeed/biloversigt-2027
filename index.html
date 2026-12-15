@@ -105,7 +105,8 @@ th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;verti
 th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:600;background:var(--surface);position:sticky;top:0}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 tr:hover td{background:var(--accent-soft)}
-.matrix td.c{text-align:center}
+.matrix td.c{text-align:center;min-width:120px}
+.matrix td:first-child,.matrix th:first-child{position:sticky;left:0;background:var(--surface);z-index:1;font-weight:600}
 .y{color:var(--good);font-weight:700}
 .n{color:var(--bad)}
 .q{color:var(--text-3)}
@@ -130,10 +131,15 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
+  <section id="nyt">
+    <h2>Nyt 15.12</h2>
+    <div class="card pad"><ul class="plain" id="news"></ul></div>
+  </section>
+
   <section id="pris">
     <h2>Reel pris pr. måned</h2>
     <p class="sub">Aktuelle tilbud ved 35.000 km/år, med alt inkl. forsikring og ejerafgift. Strøm er ikke med i søjlerne. Budgettet på 10.000 kr. er inkl. strøm.</p>
@@ -270,7 +276,7 @@ function render(d, imgs, eq, sl){
       return "";
     }).join("") : "";
     const eqList = e && e.equipment ? Object.entries(e.equipment).map(([cat, items]) =>
-      `<h4>${esc(cat)}</h4><ul>${(items||[]).map(it => typeof it === "string" ? `<li>${esc(it)}</li>` : `<li class="${it.standard === false ? "opt" : ""}">${esc(it.item || it.name)}${it.standard === false ? ` <span class="opt-mark">(tilvalg${it.price ? " " + kr(it.price) + " kr." : ""})</span>` : ""}</li>`).join("")}</ul>`).join("") : "";
+      `<h4>${esc(cat)}</h4><ul>${(items||[]).map(it => typeof it === "string" ? `<li>${esc(it)}</li>` : `<li class="${it.standard === false || it.standard === null ? "opt" : ""}">${esc(it.item || it.name)}${it.standard === false ? ` <span class="opt-mark">(tilvalg${it.price ? " " + kr(it.price) + " kr." : ""})</span>` : ""}</li>`).join("")}</ul>`).join("") : "";
     return `<article class="card car">
       <div class="img" ${im ? `style="background-image:url('${im.url}')"` : ""}>
         <span class="badge">${esc(o.kind)}${o.status !== "aktuel" ? " · " + esc(o.status) : ""}</span>
@@ -301,7 +307,8 @@ function render(d, imgs, eq, sl){
       if (v == null || v === "") return `<span class="q" aria-label="ukendt">–</span>`;
       const s = String(v);
       if (/^tilvalg|^option|^\+/i.test(s)) return `<span class="opt-mark">+</span> <small>${esc(s.replace(/^tilvalg:?\s*|^\+\s*/i,""))}</small>`;
-      if (/^standard$/i.test(s)) return `<span class="y">✓</span>`;
+      if (/^standard/i.test(s)) { const rest = s.replace(/^standard\s*/i,"").replace(/^[(–-]\s*|\)$/g,""); return `<span class="y">✓</span>${rest ? ` <small>${esc(rest)}</small>` : ""}`; }
+      if (/^ikke på bilens liste/i.test(s)) return `<span class="q">–</span> <small class="q">ikke på bilens liste</small>`;
       return `<small>${esc(s)}</small>`;
     };
     let t = `<table class="matrix"><thead><tr><th>Udstyr</th>${eqCars.map(c => `<th class="c">${esc(c.short || c.name)}</th>`).join("")}</tr></thead><tbody>`;
@@ -341,6 +348,7 @@ function render(d, imgs, eq, sl){
   document.getElementById("space").innerHTML = `<table><thead><tr><th>Bil</th><th class="num">Længde</th><th class="num">Akselafst.</th><th>Bagagerum</th><th class="num">Hoved bag</th><th>Test</th></tr></thead><tbody>${sp.map(s => `<tr><td>${esc(s.car)}</td><td class="num">${kr(s.length)}</td><td class="num">${kr(s.wheelbase)}</td><td>${esc(s.boot)}</td><td class="num">${esc(s.head_rear ?? "–")}</td><td><small>${esc(s.test ?? "–")}</small></td></tr>`).join("")}</tbody></table>`;
   document.getElementById("spacenote").textContent = d.space_notes;
 
+  document.getElementById("news").innerHTML = (d.news||[]).map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("rel").innerHTML = d.reliability.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("assess").innerHTML = d.assessment.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("method").innerHTML = `<p><b>${esc(A.formula)}.</b></p><ul class="plain">

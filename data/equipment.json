@@ -1,0 +1,2931 @@
+{
+ "generated": "2026-12-15",
+ "notes": "Nye biler: listepriser og udstyr fra danske prislister 15.12.2026; for tilbudte biler vises den tilbudte konfiguration. Brugte Q4: udstyrsniveau fra Audis 2024-prisliste (web.archive.org) kombineret med den konkrete bils liste. Træk-kapacitet og bagagerum fra EV Database, undtagen hvor andet er nævnt.",
+ "matrix_rows": [
+  [
+   "varme_rat",
+   "Varme i rat"
+  ],
+  [
+   "varme_bagsaeder",
+   "Varme i bagsæder"
+  ],
+  [
+   "el_saeder_memory",
+   "El-sæder med memory"
+  ],
+  [
+   "ventilation_saeder",
+   "Ventilerede sæder"
+  ],
+  [
+   "massage",
+   "Massage"
+  ],
+  [
+   "hud",
+   "Head-up display"
+  ],
+  [
+   "matrix_led",
+   "Matrix LED"
+  ],
+  [
+   "kamera_360",
+   "360°-kamera"
+  ],
+  [
+   "adaptiv_fartpilot",
+   "Adaptiv fartpilot"
+  ],
+  [
+   "parkeringsassistent",
+   "Parkeringsassistent"
+  ],
+  [
+   "varmepumpe",
+   "Varmepumpe"
+  ],
+  [
+   "panorama",
+   "Panorama-/glastag"
+  ],
+  [
+   "lydanlaeg",
+   "Lydanlæg"
+  ],
+  [
+   "el_bagklap",
+   "El-bagklap"
+  ],
+  [
+   "keyless",
+   "Nøglefri"
+  ],
+  [
+   "traek_kg",
+   "Træk (kg)"
+  ],
+  [
+   "faelge_tommer",
+   "Fælge (tommer)"
+  ]
+ ],
+ "cars": [
+  {
+   "key": "q4-progress-brugt",
+   "short": "Q4 Progress brugt",
+   "name": "Audi Q4 45 e-tron Progress (brugt)",
+   "version": "Progress, 2024-udstyrsniveau",
+   "price": 419990,
+   "battery_kwh": 77,
+   "range_wltp_km": 551,
+   "power_hk": 286,
+   "drive": "baghjulstræk",
+   "boot_l": 515,
+   "key_features": {
+    "varme_rat": "standard på denne bil (Winter selection)",
+    "varme_bagsaeder": false,
+    "el_saeder_memory": "ikke på bilens liste",
+    "hud": "ikke på bilens liste",
+    "matrix_led": "ikke på bilens liste",
+    "kamera_360": true,
+    "varmepumpe": true,
+    "panorama": "tilvalg 18.189 kr.",
+    "ventilation_saeder": false,
+    "massage": false,
+    "faelge_tommer": 19,
+    "lydanlaeg": "Audi sound system (8 højttalere)",
+    "traek_kg": "1000 (monteret)",
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "standard (Parkeringshjælp plus)",
+    "el_bagklap": true,
+    "keyless": true
+   },
+   "equipment": {
+    "Begge udstyrsniveauer (standard)": [
+     {
+      "item": "Varmepumpe",
+      "standard": true
+     },
+     {
+      "item": "Sædevarme foran",
+      "standard": true
+     },
+     {
+      "item": "Omgivelseskamera (360°)",
+      "standard": true
+     },
+     {
+      "item": "Parkeringshjælp plus",
+      "standard": true
+     },
+     {
+      "item": "Audi adaptiv kørselsassistent",
+      "standard": true
+     },
+     {
+      "item": "Udvidet assistentpakke advanced",
+      "standard": true
+     },
+     {
+      "item": "Sikkerhedspakke plus",
+      "standard": true
+     },
+     {
+      "item": "Komfortnøgle",
+      "standard": true
+     },
+     {
+      "item": "El-bagklap ifm. komfortnøgle (sparkefunktion)",
+      "standard": true
+     },
+     {
+      "item": "Komfortpakke: el-indklappelige/autoafblændende sidespejle m. kantstensautomatik, rammeløst autoafblændende bakspejl, 4-vejs lændestøtte, projiceringslygter",
+      "standard": true
+     },
+     {
+      "item": "Parkeringsklimafunktion",
+      "standard": true
+     },
+     {
+      "item": "Audi virtual cockpit",
+      "standard": true
+     },
+     {
+      "item": "Audi connect Navigation & Infotainment plus + Remote & Control",
+      "standard": true
+     },
+     {
+      "item": "Dobbelteget sportslæderrat m. flad top/bund og skiftekontakter",
+      "standard": true
+     },
+     {
+      "item": "Komfortmidterarmlæn foran",
+      "standard": true
+     },
+     {
+      "item": "Forsæder med (manuel) højdeindstilling",
+      "standard": true
+     },
+     {
+      "item": "Forreste dørruder i akustikglas",
+      "standard": true
+     },
+     {
+      "item": "Komfortundervogn (markeret for begge i listen)",
+      "standard": true
+     },
+     {
+      "item": "Mode-3-ladekabel 6 m",
+      "standard": true
+     },
+     {
+      "item": "Kabinelys",
+      "standard": true
+     },
+     {
+      "item": "Højglanspakke, kontrastlakering Manhattangrå, tagræling blank",
+      "standard": true
+     }
+    ],
+    "Kun Progress": [
+     {
+      "item": "advanced-eksteriør",
+      "standard": true
+     },
+     {
+      "item": "19\" alufælge 5-W-eget aero",
+      "standard": true
+     },
+     {
+      "item": "LED-forlygter (ikke Matrix) + LED-baglygter",
+      "standard": true
+     },
+     {
+      "item": "Fjernlysassistent",
+      "standard": true
+     },
+     {
+      "item": "Klimaanlæg (2-zoner)",
+      "standard": true
+     },
+     {
+      "item": "MMI Navigation plus",
+      "standard": true
+     },
+     {
+      "item": "Audi smartphone interface (uden App Store)",
+      "standard": true
+     },
+     {
+      "item": "Audi sound system 8 højttalere 180 W",
+      "standard": true
+     }
+    ],
+    "Tilvalg i 2024 (udvalgte)": [
+     {
+      "item": "Komfortpakke plus (el-forsæder + memory fører/spejle): 12229",
+      "standard": false
+     },
+     {
+      "item": "Audi Matrix-LED-forlygter (Progress): 14298",
+      "standard": false
+     },
+     {
+      "item": "Technology plus selection (Progress): 28800",
+      "standard": false
+     },
+     {
+      "item": "Winter selection (Progress): 13760",
+      "standard": false
+     },
+     {
+      "item": "SONOS (Progress): 5680",
+      "standard": false
+     },
+     {
+      "item": "Panoramaglastag: 18189",
+      "standard": false
+     },
+     {
+      "item": "Anhængertræk svingbart: 13600",
+      "standard": false
+     },
+     {
+      "item": "Dynamikpakke plus (adaptiv dæmpning): 19186",
+      "standard": false
+     },
+     {
+      "item": "Sideairbags bagi: 4997",
+      "standard": false
+     },
+     {
+      "item": "Tonede ruder bag: 5542",
+      "standard": false
+     },
+     {
+      "item": "e-tron sportslyd: 8730",
+      "standard": false
+     }
+    ]
+   },
+   "source": [
+    "http://web.archive.org/web/20240813204455/https://prislister.audi.dk/q4%20e-tron"
+   ],
+   "notes": "Fra Audi DK-prislisten for Q4 e-tron gældende ved levering i 2024 (arkiveret 13-08-2024 på web.archive.org). Kolonnemarkeringer (●) er udtrukket fra PDF'ens grafik og afstemt pr. linje. Brugte biler kan være fra en anden modelårgang/prisliste (fx 2023) med lidt andet udstyr – tjek altid den konkrete bils udstyrsliste/VIN. Den konkrete bils udstyrsliste står under Brugte Audi."
+  },
+  {
+   "key": "q4-ultra-brugt",
+   "short": "Q4 Ultra brugt",
+   "name": "Audi Q4 45 e-tron Ultra (brugt)",
+   "version": "Ultra, 2024-udstyrsniveau",
+   "price": 494990,
+   "battery_kwh": 77,
+   "range_wltp_km": 545,
+   "power_hk": 286,
+   "drive": "baghjulstræk",
+   "boot_l": 515,
+   "key_features": {
+    "varme_rat": true,
+    "varme_bagsaeder": false,
+    "el_saeder_memory": "ikke på bilens liste",
+    "hud": true,
+    "matrix_led": true,
+    "kamera_360": true,
+    "varmepumpe": true,
+    "panorama": "ikke på bilens liste",
+    "ventilation_saeder": false,
+    "massage": false,
+    "faelge_tommer": 20,
+    "lydanlaeg": "SONOS",
+    "traek_kg": "1000 (monteret)",
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "standard (Parkeringshjælp plus)",
+    "el_bagklap": true,
+    "keyless": true
+   },
+   "equipment": {
+    "Begge udstyrsniveauer (standard)": [
+     {
+      "item": "Varmepumpe",
+      "standard": true
+     },
+     {
+      "item": "Sædevarme foran",
+      "standard": true
+     },
+     {
+      "item": "Omgivelseskamera (360°)",
+      "standard": true
+     },
+     {
+      "item": "Parkeringshjælp plus",
+      "standard": true
+     },
+     {
+      "item": "Audi adaptiv kørselsassistent",
+      "standard": true
+     },
+     {
+      "item": "Udvidet assistentpakke advanced",
+      "standard": true
+     },
+     {
+      "item": "Sikkerhedspakke plus",
+      "standard": true
+     },
+     {
+      "item": "Komfortnøgle",
+      "standard": true
+     },
+     {
+      "item": "El-bagklap ifm. komfortnøgle (sparkefunktion)",
+      "standard": true
+     },
+     {
+      "item": "Komfortpakke: el-indklappelige/autoafblændende sidespejle m. kantstensautomatik, rammeløst autoafblændende bakspejl, 4-vejs lændestøtte, projiceringslygter",
+      "standard": true
+     },
+     {
+      "item": "Parkeringsklimafunktion",
+      "standard": true
+     },
+     {
+      "item": "Audi virtual cockpit",
+      "standard": true
+     },
+     {
+      "item": "Audi connect Navigation & Infotainment plus + Remote & Control",
+      "standard": true
+     },
+     {
+      "item": "Dobbelteget sportslæderrat m. flad top/bund og skiftekontakter",
+      "standard": true
+     },
+     {
+      "item": "Komfortmidterarmlæn foran",
+      "standard": true
+     },
+     {
+      "item": "Forsæder med (manuel) højdeindstilling",
+      "standard": true
+     },
+     {
+      "item": "Forreste dørruder i akustikglas",
+      "standard": true
+     },
+     {
+      "item": "Komfortundervogn (markeret for begge i listen)",
+      "standard": true
+     },
+     {
+      "item": "Mode-3-ladekabel 6 m",
+      "standard": true
+     },
+     {
+      "item": "Kabinelys",
+      "standard": true
+     },
+     {
+      "item": "Højglanspakke, kontrastlakering Manhattangrå, tagræling blank",
+      "standard": true
+     }
+    ],
+    "Kun Ultra": [
+     {
+      "item": "S line eksteriør (S line-stødfangere, platinumgrå grill, S line-logo) + Sportsundervogn",
+      "standard": true
+     },
+     {
+      "item": "20\" alufælge 5-Y-eget",
+      "standard": true
+     },
+     {
+      "item": "Audi Matrix-LED-forlygter m. digitale lyssignaturer + LED-baglygter med lygtebånd + forlygtesprinklere",
+      "standard": true
+     },
+     {
+      "item": "S line-interiør med sportssæder i sort stof/kunstlæder",
+      "standard": true
+     },
+     {
+      "item": "Ambientelyspakke plus (flerfarvet)",
+      "standard": true
+     },
+     {
+      "item": "Technology plus selection: MMI Navigation pro m. Augmented Reality Head-up Display + Matrix-LED + connect plus + SONOS",
+      "standard": true
+     },
+     {
+      "item": "SONOS Premium Soundsystem 10 højttalere 580 W",
+      "standard": true
+     },
+     {
+      "item": "Winter selection: 3-zoners komfortklimaanlæg + komfortparkeringsklima + RATVARME + trådløst elopvarmet forrude",
+      "standard": true
+     },
+     {
+      "item": "Funktionspakke (bagagerumsnet, 12 V, variabel bagagerumsbund mv.)",
+      "standard": true
+     },
+     {
+      "item": "Audi smartphone interface inkl. App Store",
+      "standard": true
+     }
+    ],
+    "Tilvalg i 2024 (udvalgte)": [
+     {
+      "item": "Komfortpakke plus (el-forsæder + memory fører/spejle): 12229",
+      "standard": false
+     },
+     {
+      "item": "Audi Matrix-LED-forlygter (Progress): 14298",
+      "standard": false
+     },
+     {
+      "item": "Technology plus selection (Progress): 28800",
+      "standard": false
+     },
+     {
+      "item": "Winter selection (Progress): 13760",
+      "standard": false
+     },
+     {
+      "item": "SONOS (Progress): 5680",
+      "standard": false
+     },
+     {
+      "item": "Panoramaglastag: 18189",
+      "standard": false
+     },
+     {
+      "item": "Anhængertræk svingbart: 13600",
+      "standard": false
+     },
+     {
+      "item": "Dynamikpakke plus (adaptiv dæmpning): 19186",
+      "standard": false
+     },
+     {
+      "item": "Sideairbags bagi: 4997",
+      "standard": false
+     },
+     {
+      "item": "Tonede ruder bag: 5542",
+      "standard": false
+     },
+     {
+      "item": "e-tron sportslyd: 8730",
+      "standard": false
+     }
+    ]
+   },
+   "source": [
+    "http://web.archive.org/web/20240813204455/https://prislister.audi.dk/q4%20e-tron"
+   ],
+   "notes": "Fra Audi DK-prislisten for Q4 e-tron gældende ved levering i 2024 (arkiveret 13-08-2024 på web.archive.org). Kolonnemarkeringer (●) er udtrukket fra PDF'ens grafik og afstemt pr. linje. Brugte biler kan være fra en anden modelårgang/prisliste (fx 2023) med lidt andet udstyr – tjek altid den konkrete bils udstyrsliste/VIN. Den konkrete bils udstyrsliste står under Brugte Audi."
+  },
+  {
+   "key": "modely",
+   "short": "Model Y Premium AWD",
+   "name": "Tesla Model Y Premium Long Range AWD",
+   "version": "Model Y Premium Long Range Dual Motor firehjulstræk (5 sæder)",
+   "price": 404990,
+   "battery_kwh": 79,
+   "range_wltp_km": 622,
+   "power_hk": null,
+   "drive": "AWD (Dual Motor)",
+   "boot_l": 822,
+   "key_features": {
+    "varme_rat": true,
+    "varme_bagsaeder": true,
+    "el_saeder_memory": true,
+    "ventilation_saeder": true,
+    "massage": false,
+    "hud": false,
+    "matrix_led": null,
+    "kamera_360": "8 kameraer, ingen ultralydssensorer",
+    "adaptiv_fartpilot": "tilvalg – Tesla Assisted Driving 750 kr./md. (tesla.com/da_dk 15.12 nævner kun aktiv sikkerhed som standard)",
+    "parkeringsassistent": "Autopark kun via Enhanced Autopilot/FSD",
+    "varmepumpe": true,
+    "panorama": true,
+    "lydanlaeg": "9 højttalere (ingen subwoofer nævnt; 15 + sub er Performance)",
+    "el_bagklap": true,
+    "keyless": true,
+    "traek_kg": "1600 (inkl.)",
+    "faelge_tommer": 19
+   },
+   "equipment": {
+    "Komfort": [
+     {
+      "item": "Telefon-som-nøgle / nøglekort (keyless)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Automatisk/håndfri bagklap (åbner når du nærmer dig)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektrisk nedfældelige bagsæder (knapper i bagagerum)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tonet glastag (panorama) med UV/IR-beskyttelse",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Brugertilpassede førerprofiler med automatisk let ind-/udstigning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientebelysning i hele kabinen",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Akustisk/lyddæmpende glas",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "HEPA-filter (bioweapon defense)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sentry Mode, Camp Mode, Pet Mode, fjernbetjening via app",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Syvsæders interiør",
+      "standard": false,
+      "price": 18000
+     },
+     {
+      "item": "Sort/hvidt Premium-interiør",
+      "standard": false,
+      "price": 9500
+     }
+    ],
+    "Klima og varme": [
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opvarmede forsæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ventilerede forsæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opvarmede bagsæder (anden række)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opvarmet rat",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opvarmet forrude",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Fjernstyret for-klimatisering via app",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Touchskærmbetjente luftudtag 1. og 2. række",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Sæder": [
+     {
+      "item": "El-justerbare forsæder med sædevarme og ventilation",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "2. række: 2-vejs el-justerbare med sædevarme, el-nedfældning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Førerprofiler (memory)",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Lys": [
+     {
+      "item": "LED-forlygter",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tværgående LED-lyspanel for og bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Matrix-LED (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Førerassistance": [
+     {
+      "item": "Autopilot (adaptiv fartpilot + autostyring)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Aktiv nødbremsning, frontalkollisionsadvarsel, undgåelse af vognbaneskift",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Overvågning af blinde vinkler",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "8 udvendige kameraer (inkl. frontkamera)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Enhanced Autopilot (auto-vognbaneskift, Autopark, Summon)",
+      "standard": false,
+      "price": 29200
+     },
+     {
+      "item": "Full Self-Driving (Supervised)",
+      "standard": false,
+      "price": 58300
+     },
+     {
+      "item": "360°-kamera (fugleperspektiv) (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Infotainment og lyd": [
+     {
+      "item": "16\" touchskærm foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "8\" touchskærm bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "15 højttalere inkl. subwoofer (premium lydsystem, 'usynlige højttalere')",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Navigation, 30 dages Premium Connectivity",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Trådløs opladning af telefon",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Head-up display (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Udvendig": [
+     {
+      "item": "19\" Crossflow-fælge",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "20\" Helix 2.0-fælge",
+      "standard": false,
+      "price": 17500
+     },
+     {
+      "item": "Anhængertræk klasse II (op til 1.600 kg)",
+      "standard": false,
+      "price": null
+     },
+     {
+      "item": "Lakfarver",
+      "standard": false,
+      "price": 10000
+     }
+    ],
+    "Opladning": [
+     {
+      "item": "Supercharging op til 250 kW",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "AC 11 kW Type 2",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vehicle-to-load via adapter (Teslas stikadapter)",
+      "standard": true,
+      "price": null
+     }
+    ]
+   },
+   "source": [
+    "http://web.archive.org/web/20260815050434/https://www.tesla.com/da_DK/modely",
+    "http://web.archive.org/web/20260514103657/https://www.tesla.com/da_dk/modely/design",
+    "https://mobilsiden.dk/nyheder/opkoblede-biler/tesla/tesla-haever-prisen-model-y-bliver-dyrere-i-danmark/",
+    "https://ev-database.org/car/3843/Tesla-Model-Y-Premium-AWD",
+    "https://www.finn.no/bilguiden/tester-og-anmeldelser/tesla-model-y-premium-long-range-imponerende-god",
+    "https://www.nordiskbil.com/tesla-model-y-seven-seats/"
+   ],
+   "notes": "tesla.com er blokeret for automatiske hentninger (403); udstyr er taget fra Wayback Machine-kopier af tesla.com/da_dk (aug./maj 2026). Pris for dec. 2026 er ikke bekræftet. Tesla har ingen klassisk udstyrsliste – matrix-LED og 360°-kamera kunne ikke bekræftes. Udstyr bekræftet på tesla.com/da_dk 15.12.2026 via browser01: varme og køl i forsæder, varme bag, rattvarme, glastag, 8\" bagskærm, 9 højttalere, el-bagklap, telefonnøgle. Garanti 4 år/80.000 km, batteri 8 år/192.000 km."
+  },
+  {
+   "key": "q4-performance-ny",
+   "short": "Q4 perf. ny (tilbud)",
+   "name": "Audi Q4 e-tron performance (SUV)",
+   "version": "Q4 e-tron performance 210 kW (286 hk), baghjulstræk",
+   "price": 389990,
+   "battery_kwh": 77,
+   "range_wltp_km": 551,
+   "power_hk": 286,
+   "drive": "RWD (baghjulstræk)",
+   "boot_l": 515,
+   "key_features": {
+    "varme_rat": "standard i tilbuddet (Winter selection)",
+    "varme_bagsaeder": "standard i tilbuddet (Winter selection)",
+    "el_saeder_memory": "standard i tilbuddet (Comfort selection)",
+    "ventilation_saeder": false,
+    "massage": false,
+    "hud": "standard i tilbuddet (Technology selection)",
+    "matrix_led": true,
+    "kamera_360": true,
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "standard (Parkeringsassistent plus); fjernstyret parkering via Tech pro 10.000 kr.",
+    "varmepumpe": true,
+    "panorama": "tilvalg 11.368 kr.",
+    "lydanlaeg": "SONOS (Technology selection, i tilbuddet)",
+    "el_bagklap": true,
+    "keyless": true,
+    "traek_kg": "1000 (svingbart, i tilbuddet)",
+    "faelge_tommer": 20
+   },
+   "equipment": {
+    "Komfort": [
+     {
+      "item": "Komfortnøgle (keyless)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi connect Nøgle (digital nøgle)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bagklap med elektrisk åbning og lukning ifm. komfortnøgle (sparkefunktion)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bakspejl med automatisk afblænding, rammeløst",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sidespejle med el-indklapning, automatisk afblænding i begge sider og kantstensautomatik i passagersiden",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Projiceringslygte i sidespejlene",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forreste dørruder med akustikglas",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi drive select",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Progressiv styring",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forberedelse til træk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Splitbagsæde 40:60",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Måtter for og bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Comfort selection (WBO): el-forsæder med memory til førersæde og sidespejle (PV3) + Bagagerumspakke (QE1) + Bidirectional charging V2L (4Q6) + 230 V strømudtag i bagagerum (9Z3)",
+      "standard": false,
+      "price": 7000
+     },
+     {
+      "item": "Bagagerumspakke",
+      "standard": false,
+      "price": 2684
+     },
+     {
+      "item": "Fremklappeligt splitbagsæde",
+      "standard": false,
+      "price": 2169
+     },
+     {
+      "item": "Netskillevæg",
+      "standard": false,
+      "price": 948
+     },
+     {
+      "item": "Dynamikpakke: progressiv styring + sportsundervogn",
+      "standard": false,
+      "price": 4075
+     },
+     {
+      "item": "Dynamikpakke plus: Audi drive select til støddæmperregulering (2I0) + progressiv styring (1N7) + undervogn med støddæmperregulering (1JP)",
+      "standard": false,
+      "price": 9988
+     },
+     {
+      "item": "Tyverisikringspakke: låsebolte + tyverialarm",
+      "standard": false,
+      "price": 4161
+     },
+     {
+      "item": "Panoramaskydetag",
+      "standard": false,
+      "price": 11368
+     }
+    ],
+    "Klima og varme": [
+     {
+      "item": "Klimaanlæg 2-zoner",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringsklimafunktion",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sædevarme foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Winter selection (WBG): vinterklimareguleringspakke (PYE) + ratvarme (AI9) + komfortparkeringsvarme og -klimaregulering (GA2) + 3-zoners komfortklimaanlæg (KH7) + sædevarme foran og bagi (4A4) + trådløst elopvarmet forrude med klimakomfort- og akustikglas (4GW)",
+      "standard": false,
+      "price": 10000
+     },
+     {
+      "item": "Klimareguleringspakke: 3-zoners komfortklimaanlæg",
+      "standard": false,
+      "price": 3500
+     },
+     {
+      "item": "Trådløst elopvarmet forrude med klimakomfort- og akustikglas (kræver PYC/PYE)",
+      "standard": false,
+      "price": 3038
+     },
+     {
+      "item": "Tonede ruder bag",
+      "standard": false,
+      "price": 4000
+     }
+    ],
+    "Sæder": [
+     {
+      "item": "Sportssæder foran i sort stof 'Routine'",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Lændestøtte med 4-vejs-indstilling til forsæderne",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "El-forsæder med memory (fører + sidespejle) – kun via Comfort selection",
+      "standard": false,
+      "price": 7000
+     },
+     {
+      "item": "S line interior selection (WAA): S-interiør med sportssæder i sort stof-kunstlæder (PWK) + dekorindlæg mat børstet aluminium mørkt (5TG)",
+      "standard": false,
+      "price": 8500
+     },
+     {
+      "item": "S-interiør, sportssæder i sort læder-kunstlæder",
+      "standard": false,
+      "price": 17439
+     },
+     {
+      "item": "S-interiør, sportssæder i mikrofiber Dinamica-kunstlæder",
+      "standard": false,
+      "price": 20051
+     },
+     {
+      "item": "Interiør med sportssæder/normale sæder i læder-kunstlæder (PWA/PWC/PWE)",
+      "standard": false,
+      "price": 11819
+     },
+     {
+      "item": "Sideairbags bagi",
+      "standard": false,
+      "price": 3123
+     },
+     {
+      "item": "Sædeventilation / massage (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Lys": [
+     {
+      "item": "Matrix-LED-forlygter med digitale lyssignaturer, dynamisk lysiscenesættelse og dynamisk blinklys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED-baglygter med lygtebånd, dynamisk blinklys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientelyspakke (hvidt)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Dagskørelys, automatisk lys, coming/leaving home",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Panellister m. aluminiumsindlæg foran, med lys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientelyspakke plus",
+      "standard": false,
+      "price": 5000
+     },
+     {
+      "item": "Forlygtesprinklere",
+      "standard": false,
+      "price": 2341
+     },
+     {
+      "item": "Digitale OLED-baglygter – kun via Tech pro",
+      "standard": false,
+      "price": 10000
+     }
+    ],
+    "Førerassistance": [
+     {
+      "item": "Adaptiv kørselsassistent plus inkl. nødsituationsassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Assistentpakke plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sikkerhedspakke plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Fartpilot inkl. fartbegrænser",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Kamerabaseret vejskiltegenkendelse + vejskiltebaseret hastighedsbegrænser",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vognbaneskiftadvarsel inkl. udstigningsadvarsel og tværgående trafik bagved",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vejkrydsassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Undvigeassistent og drejeassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi pre sense front",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opmærksomheds- og træthedsregistrering med førerovervågning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Omgivelseskameraer (360°)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringsassistent plus med omgivelsesvisning og bakassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tech pro (PQ3): digitale OLED-baglygter (8VY) + Parkeringsassistent pro med fjernstyringsfunktion (8A5) + Trænet parkering (FT4)",
+      "standard": false,
+      "price": 10000
+     }
+    ],
+    "Infotainment og lyd": [
+     {
+      "item": "MMI Navigation plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi virtual cockpit",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi connect Navigation & Infotainment plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi connect Remote & Control",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi Application Store og smartphoneinterface",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi sound system: 8 højttalere inkl. center og subwoofer, 180 W",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "DAB+ radio",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Telefonopbevaringsrum med induktiv opladning, dobbelt",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "USB-porte med ladefunktion 1. og 2. sæderække",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tech plus (indhold ikke specificeret i prislisten)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Technology selection (WDF): MMI-forsædepassagerdisplay (JH1) + Augmented-reality-head-up-display (KS3) + MMI experience pro (PYH) + USB-porte med højere ladeeffekt (U9E) + SONOS Premium-soundsystem (9VS)",
+      "standard": false,
+      "price": 12750
+     },
+     {
+      "item": "MMI experience pro inkl. SONOS: MMI experience plus (98S) + SONOS Premium Soundsystem (9VS) + USB-porte højere ladeeffekt (U9E)",
+      "standard": false,
+      "price": 6000
+     },
+     {
+      "item": "Augmented-reality-head-up-display",
+      "standard": false,
+      "price": 8000
+     },
+     {
+      "item": "MMI-forsædepassagerdisplay",
+      "standard": false,
+      "price": 6000
+     },
+     {
+      "item": "Telefonopbevaringsrum m. induktiv opladning og tilslutningsantenne",
+      "standard": false,
+      "price": 2599
+     }
+    ],
+    "Udvendig": [
+     {
+      "item": "19\" fælge 5-V-eget Aero, sort, glanspolerede, 235/55|255/50 R19",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "advanced-eksteriør (singleframe heklagrå, kontrastlakering Mythossort)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Højglanspakke, blanke rudelister",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sidespejle i bilens farve",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tagræling i aluminium",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line exterior selection (WBF): S line (PY2) + Dynamikpakke (PY8) + sportsundervogn (1JC) + progressiv styring (1N7) + 20\" 5-Y-eget fælge (55J)",
+      "standard": false,
+      "price": 10000
+     },
+     {
+      "item": "Sort eksteriørpakke: sorte spejlhuse + sort optikpakke plus + sort tagræling",
+      "standard": false,
+      "price": 6250
+     },
+     {
+      "item": "20\" fælge (forskellige design)",
+      "standard": false,
+      "price": 3905
+     },
+     {
+      "item": "Anhængertræk, svingbart",
+      "standard": false,
+      "price": 9995
+     },
+     {
+      "item": "Metallak",
+      "standard": false,
+      "price": 7500
+     }
+    ],
+    "Opladning": [
+     {
+      "item": "AC 11 kW / DC op til 165 kW",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Mode-3-ladekabel 6 m",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forberedelse til bidirektionel opladning V2L (FOD)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bidirectional charging Vehicle-to-Load (AC) – kræver QE1+9Z3",
+      "standard": false,
+      "price": 0
+     },
+     {
+      "item": "Mobil hjemmeladepakke kompakt",
+      "standard": false,
+      "price": 6066
+     }
+    ],
+    "Pakker (indhold)": [
+     {
+      "item": "S line exterior selection (WBF) 10.000 kr.: S line (PY2) + Dynamikpakke (PY8) + Sportsundervogn (1JC) + Progressiv styring (1N7) + 20\" fælge 5-Y-eget 235/50|255/45 R20 (55J)",
+      "standard": true
+     },
+     {
+      "item": "S line interior selection (WAA) 8.500 kr.: S-interiør med sportssæder i sort stof-kunstlæder (PWK) + dekorindlæg i mat børstet aluminium, mørkt (5TG)",
+      "standard": true
+     },
+     {
+      "item": "Technology selection (WDF) 12.750 kr.: MMI-forsædepassagerdisplay (JH1) + AR-head-up-display (KS3) + MMI experience pro (PYH) + USB højere ladeeffekt (U9E) + SONOS Premium (9VS)",
+      "standard": true
+     },
+     {
+      "item": "Winter selection (WBG) 10.000 kr.: Vinterklimareguleringspakke (PYE) + Ratvarme (AI9) + Komfortparkeringsvarme/-klima (GA2) + 3-zoners komfortklimaanlæg (KH7) + Sædevarme foran og bagi (4A4) + Trådløst elopvarmet forrude (4GW)",
+      "standard": true
+     },
+     {
+      "item": "Comfort selection (WBO) 7.000 kr.: El-forsæder med memory for førersæde og sidespejle (PV3) + Bagagerumspakke (QE1) + V2L (4Q6) + 230 V-udtag i bagagerum (9Z3)",
+      "standard": true
+     },
+     {
+      "item": "Tech pro (PQ3) 10.000 kr.: Digitale OLED-baglygter (8VY) + Parkeringsassistent pro med fjernstyring (8A5) + Trænet parkering (FT4)",
+      "standard": true
+     },
+     {
+      "item": "Dynamikpakke plus (PY9) 9.988 kr. (6.000 kr. m. WBF): Audi drive select til støddæmperregulering (2I0) + Progressiv styring (1N7) + Undervogn med støddæmperregulering (1JP)",
+      "standard": true
+     },
+     {
+      "item": "Dynamikpakke (PY8) 4.075 kr.: Progressiv styring (1N7) + Sportsundervogn (1JC)",
+      "standard": true
+     }
+    ]
+   },
+   "source": [
+    "https://prislister.audi.dk/q4%20e-tron",
+    "https://ev-database.org/car/3588/Audi-Q4-e-tron-performance"
+   ],
+   "notes": "Udstyrslisten i den aktuelle prisliste er én fælles standardliste (ingen trimniveauer – Progress/Ultra findes ikke længere). Anhængertræk 1.000 kg og bagagerum 515 l er fra EV Database (ikke Audi DK). Udstyrspriser er beregnet med 0 % afgift og kan stige pga. registreringsafgift. 'Tech plus' er standard men indholdet er ikke beskrevet. Matrixen viser den tilbudte konfiguration (tilbud 13.12)."
+  },
+  {
+   "key": "enyaq-85-sportline",
+   "short": "Enyaq 85 Sportline (tilbud)",
+   "name": "Škoda Enyaq 85 Sportline (SUV)",
+   "version": "Enyaq 85 Sportline, 286 hk, baghjulstræk",
+   "price": 419995,
+   "battery_kwh": 77,
+   "range_wltp_km": 574,
+   "power_hk": 286,
+   "drive": "RWD (baghjulstræk)",
+   "boot_l": 585,
+   "key_features": {
+    "varme_rat": true,
+    "varme_bagsaeder": "tilvalg – Vinterpakke 6.795 kr. (yderste pladser)",
+    "el_saeder_memory": "standard i tilbuddet (fører std, passager via Maxx)",
+    "ventilation_saeder": false,
+    "massage": "standard i tilbuddet (begge forsæder via Maxx)",
+    "hud": "standard i tilbuddet (Maxx)",
+    "matrix_led": true,
+    "kamera_360": "standard i tilbuddet (Maxx)",
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "fjernparkering (Maxx, i tilbuddet)",
+    "varmepumpe": true,
+    "panorama": "tilvalg 14.995 kr.",
+    "lydanlaeg": "Canton (Maxx, i tilbuddet)",
+    "el_bagklap": true,
+    "keyless": true,
+    "traek_kg": "2000 (el-frigørelse, i tilbuddet)",
+    "faelge_tommer": 20
+   },
+   "equipment": {
+    "Komfort": [
+     {
+      "item": "Kessy Advanced + walkaway locking (nøglefri)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Mobile Digital Key",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "El-bagklap med Virtual Pedal",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektrisk foldbare sidespejle med varme og velkomstlys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Lys- og regnsensor",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Alarm",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Anhængerforberedelse",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Frunk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Drive mode select",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "One Pedal Driving",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Progressiv styring",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sportsundervogn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Solskærme i bagdøre",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Paraply i førerdøren",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bagsæderyglæn med splitfunktion og armlæn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tekstilmåtter for og bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sunset – mørktonede ruder bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Advanced pakke (WAR) – for Sportline/RS: AR head-up-display, Canton Sound System, Area View (360°). (Light Band er allerede std.)",
+      "standard": false,
+      "price": 20395
+     },
+     {
+      "item": "Maxx pakke (WAS) – Advanced + el-justerbart passagersæde med memory og massage, DCC dynamisk chassis kontrol, Intelligent Park Assist, Remote Park Assist, Reversing Assist og Trained Parking",
+      "standard": false,
+      "price": 37595
+     },
+     {
+      "item": "Transportpakke: variabel bagagerumsbund, opbevaringsrum bag midterkonsol, bagagenet, 230 V-udtag i bagagerum, mekanisk udløsning af ryglæn fra bagagerum",
+      "standard": false,
+      "price": 8295
+     },
+     {
+      "item": "Netadskillelse",
+      "standard": false,
+      "price": 3095
+     },
+     {
+      "item": "Panoramasoltag",
+      "standard": false,
+      "price": 14995
+     }
+    ],
+    "Klima og varme": [
+     {
+      "item": "Climatronic 3-zoner",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varme i forsæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sportsmultifunktionsrat med varme og rekuperations-paddles",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vinterpakke: varme i forruden og varme i bagsædets yderste pladser",
+      "standard": false,
+      "price": 6795
+     }
+    ],
+    "Sæder": [
+     {
+      "item": "Sportskomfortsæder foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektrisk justerbart førersæde med memory og massagefunktion",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Manuel justerbar lændestøtte i forsæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "El-passagersæde med memory og massage – kun via Maxx pakke",
+      "standard": false,
+      "price": 37595
+     },
+     {
+      "item": "Design Selection – Sportline interiør",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Lys": [
+     {
+      "item": "Matrix LED-forlygter",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED high baglygter",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Light band",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientebelysning i døre og instrumentbord",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Lys i fodrum for og bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Lys i bagklap",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Førerassistance": [
+     {
+      "item": "Forudsigende adaptiv fartpilot",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Travel Assist 3.0 + Traffic Sign Online",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Traffic Jam Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Lane Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Side Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Crossroad Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Emergency Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Emergency steering support med Turn Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Crew Protect side + bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Fører-/træthedsregistrering",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vejskiltegenkendelse",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringssensorer for og bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bakkamera",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Area View 360° kamera – via Advanced pakke",
+      "standard": false,
+      "price": 20395
+     },
+     {
+      "item": "Intelligent Park Assist, Remote Park Assist, Reversing Assist, Trained Parking – via Maxx pakke",
+      "standard": false,
+      "price": 37595
+     }
+    ],
+    "Infotainment og lyd": [
+     {
+      "item": "13\" infotainmentdisplay, OneInfotainment med navigation",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Trådløst SmartLink (Apple CarPlay/Android Auto)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "8 højttalere",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Phonebox med trådløs opladning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "2x USB-C foran + 2x USB-C bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "AR head-up-display + Canton Sound System – via Advanced pakke",
+      "standard": false,
+      "price": 20395
+     }
+    ],
+    "Udvendig": [
+     {
+      "item": "Bundlister i vognfarve",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Siderudelister blank sort",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tagræling blank sort",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sorte Skoda-bogstaver på bagklap",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Anhængertræk med elektrisk frigørelse",
+      "standard": false,
+      "price": 18895
+     },
+     {
+      "item": "Metallak",
+      "standard": false,
+      "price": 11995
+     },
+     {
+      "item": "20\" alufælge 'Vega'",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sportline-emblem på bagklap",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Design Selection – Sportline",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "21\" alufælge 'Supernova' sort",
+      "standard": false,
+      "price": 11995
+     }
+    ],
+    "Opladning": [
+     {
+      "item": "11 kW AC-opladning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Op til 165 kW DC-opladning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ladekabel Mode 3",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "V2L-forberedelse",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Pakker (indhold)": [
+     {
+      "item": "Premium pakke (WAP) – kun Selection-varianter (std-indhold på Sportline/RS): LED Matrix forlygter, LED high baglygter, el-førersæde med memory og massage, sideairbags bag, solgardiner i bagdøre",
+      "standard": true
+     },
+     {
+      "item": "Advanced pakke (WAR) – Sportline/RS 20.395 kr.: Indeholder udover Premium pakke: AR head-up-display, Light Band, Canton Sound System og Area View (360°)",
+      "standard": true
+     },
+     {
+      "item": "Maxx pakke (WAS) – Sportline/RS 37.595 kr.: Indeholder udover Advanced pakke: el-justerbart passagersæde med memory og massage, DCC dynamisk chassis kontrol, Intelligent Park Assist, Remote Park Assist, Reversing Assist og Trained Parking",
+      "standard": true
+     },
+     {
+      "item": "Vinterpakke (PW3) 6.795 kr.: Varme i forruden og varme i bagsædets yderste pladser",
+      "standard": true
+     },
+     {
+      "item": "Transportpakke (PKP) 8.295 kr.: Variabel bagagerumsbund, opbevaringsrum bag midterkonsol, bagagenet, 230 V-udtag i bagagerum, mekanisk udløsning af bagsæderyglæn fra bagagerum",
+      "standard": true
+     },
+     {
+      "item": "Anhængertræk m. elektrisk frigørelse (1M6): 18.895 kr.",
+      "standard": true
+     }
+    ]
+   },
+   "source": [
+    "https://ww4.skoda.dk/prislister/enyaq/",
+    "https://prislister.skoda.dk/enyaq",
+    "https://ev-database.org/car/3570/Skoda-Enyaq-85"
+   ],
+   "notes": "Sædeventilation (designpakker med ventilation) kan ikke vælges til Sportline. Hjul: 20\" 'Vega' std; 21\" 'Supernova' sort 11.995 kr. Anhængertræk 2.000 kg og bagagerum 585 l er fra EV Database (MY27) – Skodas DK-prisliste angiver ikke trækvægt; ældre Enyaq 85 havde lavere trækvægt, så tjek registreringsattest/typegodkendelse. Matrixen viser den tilbudte konfiguration med Maxx-pakke (tilbud 13.12). Vinterpakke (varme bag) er ikke nævnt i tilbuddet."
+  },
+  {
+   "key": "q6-sline-plus",
+   "short": "Q6 S line plus (tilbud)",
+   "name": "Audi Q6 e-tron S line plus performance (SUV)",
+   "version": "Q6 e-tron performance S line plus, 225 kW (306 hk), baghjulstræk",
+   "price": 559990,
+   "battery_kwh": 94.9,
+   "range_wltp_km": 587,
+   "power_hk": 306,
+   "drive": "RWD (baghjulstræk)",
+   "boot_l": 526,
+   "key_features": {
+    "varme_rat": "standard i tilbuddet (vinterpakke; indhold ikke bekræftet)",
+    "varme_bagsaeder": "standard i tilbuddet (vinterpakke; indhold ikke bekræftet)",
+    "el_saeder_memory": true,
+    "ventilation_saeder": "tilvalg 12.501 kr. (kræver læder)",
+    "massage": null,
+    "hud": "standard i tilbuddet (Technology selection)",
+    "matrix_led": true,
+    "kamera_360": true,
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "standard (Parkeringsassistent plus); fjernstyret via Tech pro 26.000 kr.",
+    "varmepumpe": true,
+    "panorama": "tilvalg 21.122 kr.",
+    "lydanlaeg": "Bang & Olufsen 3D (i tilbuddet)",
+    "luftundervogn": "standard i tilbuddet",
+    "el_bagklap": true,
+    "keyless": true,
+    "traek_kg": "2000 (svingbart, i tilbuddet)",
+    "faelge_tommer": 20
+   },
+   "equipment": {
+    "Komfort": [
+     {
+      "item": "Komfortnøgle med safelock",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Digital nøgle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bagklap med elektrisk åbning og lukning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Komfortundervogn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi drive select",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Frontbagagerum",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forberedelse til anhængertræk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forrude + forreste dørruder i akustikglas",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tonet solbeskyttende glas",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tyverialarm",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sidespejle el-indstilling, varme, indklapning, autoafblænding",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bakspejl med automatisk afblænding",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "e-tron sportslyd",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Functions on Demand",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Adaptiv luftundervogn",
+      "standard": false,
+      "price": 26000
+     },
+     {
+      "item": "S-sportsundervogn",
+      "standard": false,
+      "price": 4703
+     },
+     {
+      "item": "Audi drive select assistent",
+      "standard": false,
+      "price": 1247
+     },
+     {
+      "item": "Ratindstilling, elektrisk (kræver PQ3)",
+      "standard": false,
+      "price": 5542
+     },
+     {
+      "item": "Garageportsåbner (kræver PQ3)",
+      "standard": false,
+      "price": 3317
+     },
+     {
+      "item": "Panoramaglastag",
+      "standard": false,
+      "price": 21122
+     },
+     {
+      "item": "Opbevarings- og bagagerumspakke",
+      "standard": false,
+      "price": 3608
+     },
+     {
+      "item": "Netskillevæg",
+      "standard": false,
+      "price": 1517
+     },
+     {
+      "item": "Rullegardiner bagdøre, manuelle",
+      "standard": false,
+      "price": 2495
+     },
+     {
+      "item": "Luftkvalitetspakke",
+      "standard": false,
+      "price": 5542
+     },
+     {
+      "item": "Låsebolte",
+      "standard": false,
+      "price": 543
+     }
+    ],
+    "Klima og varme": [
+     {
+      "item": "3-zoners komfortklimaanlæg",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringsklimafunktion",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sædevarme foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vinterpakke",
+      "standard": false,
+      "price": 10000
+     },
+     {
+      "item": "Sædeventilation foran (kræver læderinteriør PWL/PWM/YDG)",
+      "standard": false,
+      "price": 12501
+     }
+    ],
+    "Sæder": [
+     {
+      "item": "S line-interiør med sportssæder i sort stof/kunstlæder (Melange)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forsæder med elektrisk indstilling",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Memoryfunktion for førersæde og sidespejle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "4-vejs lændestøtte",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Komfortmidterarmlæn foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Splitbagsæde",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sportslæderrat 3-eget, flad top/bund",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line-interiør i sort eller grå læder-kunstlæder",
+      "standard": false,
+      "price": 12000
+     },
+     {
+      "item": "S line-interiør sportssæder plus i sort læder",
+      "standard": false,
+      "price": 34000
+     },
+     {
+      "item": "Sportssæder plus Dinamica/kunstlæder",
+      "standard": false,
+      "price": 24016
+     },
+     {
+      "item": "Sideairbags foran og bagi",
+      "standard": false,
+      "price": 4997
+     }
+    ],
+    "Lys": [
+     {
+      "item": "LED-forlygter plus med Matrix-funktion",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED-baglygter pro",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientebelysningspakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Projiceringslygte i sidespejlene",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Panellister m. aluminiumsindlæg og lys, S-logo",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Digitale lyssignaturer",
+      "standard": false,
+      "price": 2086
+     },
+     {
+      "item": "Forlygtesprinkleranlæg",
+      "standard": false,
+      "price": 4018
+     }
+    ],
+    "Førerassistance": [
+     {
+      "item": "Adaptiv fartpilot",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Adaptiv kørselsassistent plus med assisteret vognbaneskift",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Omgivelseskameraer (360°)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringsassistent plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringshjælp plus med afstandsvisning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vognbaneafvigelsesadvarsel inkl. nødsituationsassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vognbaneskift-/udstigningsadvarsel, tværgående trafik bag, drejeassistent bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vejkrydsassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Undvigeassistent og drejeassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Proaktiv passagerbeskyttelse front/side/hæk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Kamerabaseret vejskiltegenkendelse + hastighedsbegrænser",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opmærksomheds-/træthedsregistrering med førerovervågning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Holdeassistent",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tech pro (PQ3) – indeholder Parkeringsassistent pro med fjernstyring (FT5) + Passagerregistrering bagi (5P2); muliggør bl.a. el-ratindstilling, garageportsåbner og dæktrykkontrolsystem",
+      "standard": false,
+      "price": 26000
+     },
+     {
+      "item": "Multifunktionskamera med dashcam",
+      "standard": false,
+      "price": 4159
+     }
+    ],
+    "Infotainment og lyd": [
+     {
+      "item": "Audi virtual cockpit plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi connect Navigation & Infotainment",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi Application Store og smartphoneinterface",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Audi soundsystem",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Digital radio (DAB+)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Telefonopbevaringsrum med induktiv opladning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Technology selection (WBF): MMI experience plus med Bang & Olufsen (PYH) + Bang & Olufsen Premium-soundsystem med 3D-lyd og højttalere i nakkestøtterne (8RT) + Augmented-reality-head-up-display (KS5)",
+      "standard": false,
+      "price": 38000
+     },
+     {
+      "item": "Augmented-reality-head-up-display",
+      "standard": false,
+      "price": 20162
+     },
+     {
+      "item": "Bang & Olufsen Premium-soundsystem m. 3D-lyd (inden for WBF)",
+      "standard": false,
+      "price": 19167
+     },
+     {
+      "item": "MMI experience plus med B&O",
+      "standard": false,
+      "price": 25000
+     },
+     {
+      "item": "MMI-passagerdisplay",
+      "standard": false,
+      "price": 10000
+     }
+    ],
+    "Udvendig": [
+     {
+      "item": "20\" fælge 5-dobbelteget Falx, 255/50|285/45 R20",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line-eksteriør",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Kontrastlakering",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tagræling i sort",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Rudepyntelister i sort",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Anhængertræk, svingbart",
+      "standard": false,
+      "price": 15000
+     },
+     {
+      "item": "Sort optikpakke",
+      "standard": false,
+      "price": 12501
+     },
+     {
+      "item": "21\" fælge",
+      "standard": false,
+      "price": 15981
+     },
+     {
+      "item": "Fuldlakering",
+      "standard": false,
+      "price": 4861
+     },
+     {
+      "item": "Røde bremsekalibre",
+      "standard": false,
+      "price": 4861
+     }
+    ],
+    "Opladning": [
+     {
+      "item": "AC 11 kW / DC 270 kW (800 V)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ladekabel Mode 3 op til 22 kW",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Onboard-oplader 22 kW AC",
+      "standard": false,
+      "price": 12501
+     },
+     {
+      "item": "Mobil hjemmeladepakke kompakt",
+      "standard": false,
+      "price": 9706
+     }
+    ]
+   },
+   "source": [
+    "https://prislister.audi.dk/q6%20e-tron",
+    "https://ev-database.org/car/2215/Audi-Q6-SUV-e-tron-performance"
+   ],
+   "notes": "Vinterpakkens indhold står ikke i DK-listen. Massage er ikke nævnt. Anhængertræk 2.000 kg og bagagerum 526 l (+ frunk) er fra EV Database. Bemærk at 'performance' er baghjulstrukket. Matrixen viser den tilbudte konfiguration (tilbud 13.12)."
+  },
+  {
+   "key": "id7",
+   "short": "ID.7 Tourer Style S",
+   "name": "Volkswagen ID.7 Tourer Style S",
+   "version": "ID.7 Tourer Style S (Pro S), 286 hk, 86 kWh, baghjulstræk",
+   "price": 514995,
+   "battery_kwh": 86,
+   "range_wltp_km": 679,
+   "power_hk": 286,
+   "drive": "RWD (baghjulstræk)",
+   "boot_l": 605,
+   "key_features": {
+    "varme_rat": true,
+    "varme_bagsaeder": "tilvalg – Interiørpakke Plus 26.995 kr.",
+    "el_saeder_memory": true,
+    "ventilation_saeder": "tilvalg – Interiørpakke Plus 26.995 kr.",
+    "massage": true,
+    "hud": true,
+    "matrix_led": true,
+    "kamera_360": true,
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "Park Assist Pro std",
+    "varmepumpe": true,
+    "panorama": "tilvalg – Eksteriørpakke Plus m. panorama 33.995 kr.",
+    "lydanlaeg": "8+1 højttalere std; Harman Kardon via Interiørpakke Plus",
+    "el_bagklap": true,
+    "keyless": true,
+    "traek_kg": "tilvalg 18.995 kr. (1.800 kg ifølge VW's prisliste)",
+    "faelge_tommer": 19
+   },
+   "equipment": {
+    "Komfort": [
+     {
+      "item": "Nøglefri betjening Advanced",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bagklap med el-betjening + Easy open/close",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Komfortpakke (3-zoners Climatronic m. Air Care, opvarmet rat, opvarmet/lyddæmpet/IR-reflekterende forrude, Navigation Discover Pro, induktiv opladning)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Style pakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Interiørpakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Eksteriørpakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Assistentpakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Automatisk nedblændeligt bakspejl",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sidespejle el-klapbare og el-opvarmede",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Variabel bagagerumsbund, bagagerumsnet",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tyverialarm",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "DK pakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "12 V stik i bagagerum",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Eksteriørpakke Plus: undervogn med adaptiv dæmpning (DCC), lyddæmpende for- og sideruder, progressiv styring",
+      "standard": false,
+      "price": 18495
+     },
+     {
+      "item": "Eksteriørpakke Plus med panoramaglastag (Smart glas lysdæmpning) + DCC + lyddæmpende ruder + progressiv styring",
+      "standard": false,
+      "price": 33995
+     },
+     {
+      "item": "Black Style pakke: sort dekorfolie, 19\" Loen sort, tonede ruder, sort ID.7-emblem",
+      "standard": false,
+      "price": 14995
+     }
+    ],
+    "Klima og varme": [
+     {
+      "item": "Climatronic 3-zoner med Air Care",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Multifunktionsrat i leatherette med varme",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forrude opvarmelig (uden tråde)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forsæder med indstillelig varme",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sædevarme i yderpladser bag – kun via Interiørpakke Plus",
+      "standard": false,
+      "price": 26995
+     }
+    ],
+    "Sæder": [
+     {
+      "item": "ergoActive komfortsæder foran, el-justering 14-vejs, memory, længdejusterbar sædehynde",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forsæder m. el-justerbar lændestøtte",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forsæder med massagefunktion",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sæder i ECO ArtVelours mikrofleece",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bagsæde 60/40 m. skiklap og armlæn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Interiørpakke Plus: Premium forsæder m. perforeret betræk, klima (ventilation) og massage, sideairbags bag, sædevarme yderpladser bag, Harman Kardon lydsystem (12 højttalere + subwoofer, 700 W)",
+      "standard": false,
+      "price": 26995
+     }
+    ],
+    "Lys": [
+     {
+      "item": "LED Matrix forlygter IQ.Light",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Dynamic Light Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Dynamisk kurvelys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED baglygter med dynamisk blinklys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientebelysning i 30 farver",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambientebelysning mellem forlygterne + belyste dørhåndtag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Områdebelysning/velkomstlys",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Førerassistance": [
+     {
+      "item": "Adaptiv fartpilot m. Stop & Go",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Travel Assist inkl. Lane Assist, Traffic Jam Assist og Emergency Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "360° kamera Area View (Assistentpakke)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Park Assist Pro + memory-funktion (Park Assist Plus m. memory)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Blind Spot sensor inkl. Rear Traffic Alert og exit warning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Front Cross Traffic Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vejskiltegenkendelse",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Regnsensor",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Dæktrykskontrolsystem",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Infotainment og lyd": [
+     {
+      "item": "Head-up display med Augmented Reality",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "8+1 højttalere",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "App-Connect trådløs CarPlay/Android Auto",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "DAB+",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Stemmebetjening",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Induktiv opladning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "2 USB-C foran + 2 USB-C bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Harman Kardon lydsystem – kun via Interiørpakke Plus",
+      "standard": false,
+      "price": 26995
+     }
+    ],
+    "Udvendig": [
+     {
+      "item": "19\" letmetalfælge Hudson, 235/50-19 / 255/45-19",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tonede ruder bag 65 %",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Spejlkapper i sort",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tyverihæmmende hjulbolte",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Anhængertræk med svingbar krog og el-frigørelse",
+      "standard": false,
+      "price": 18995
+     },
+     {
+      "item": "20\" Montreal",
+      "standard": false,
+      "price": 10995
+     },
+     {
+      "item": "20\" Trondheim",
+      "standard": false,
+      "price": 12995
+     },
+     {
+      "item": "21\" Mataro",
+      "standard": false,
+      "price": 19495
+     },
+     {
+      "item": "Metallak (Aquamarine Blue/Kings Red)",
+      "standard": false,
+      "price": 3795
+     }
+    ],
+    "Opladning": [
+     {
+      "item": "AC 11 kW / DC 199 kW",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ladekabel mode 3 Type 2 (11 kW)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "230 V udtag bag",
+      "standard": false,
+      "price": 2795
+     },
+     {
+      "item": "Nødladekabel Mode 2",
+      "standard": false,
+      "price": 2795
+     }
+    ]
+   },
+   "source": [
+    "https://prislister.volkswagen.dk/ID.7%20Tourer",
+    "https://www.volkswagen.dk/app/da/prisliste/id7-tourer/standardudstyr/",
+    "https://ev-database.org/car/3260/Volkswagen-ID7-Tourer-Pro-S"
+   ],
+   "notes": "Trækvægt 1.000 kg og bagagerum 605 l er fra EV Database (MY26) – VW DK-prislisten angiver det ikke; tjek typegodkendelse. Priser inkl. forventet 2027-afgift. VW tilbyder ikke privatleasing af ID.7/ID.7 Tourer (volkswagen.dk 15.12.2026); kun kontant eller lån. Listepris inkl. den forventede 2027-afgift."
+  },
+  {
+   "key": "tavascan",
+   "short": "Tavascan Endurance",
+   "name": "CUPRA Tavascan Endurance",
+   "version": "Tavascan Endurance 286 hk, baghjulstræk",
+   "price": 334090,
+   "battery_kwh": 77,
+   "range_wltp_km": 542,
+   "power_hk": 286,
+   "drive": "RWD (baghjulstræk)",
+   "boot_l": 540,
+   "key_features": {
+    "varme_rat": true,
+    "varme_bagsaeder": false,
+    "el_saeder_memory": false,
+    "ventilation_saeder": false,
+    "massage": false,
+    "hud": false,
+    "matrix_led": false,
+    "kamera_360": false,
+    "adaptiv_fartpilot": true,
+    "parkeringsassistent": "Intelligent Park Assist std",
+    "varmepumpe": true,
+    "panorama": false,
+    "lydanlaeg": "Standardanlæg (antal højttalere ikke angivet)",
+    "el_bagklap": true,
+    "keyless": true,
+    "traek_kg": 1000,
+    "faelge_tommer": 19
+   },
+   "equipment": {
+    "Komfort": [
+     {
+      "item": "KESSY nøglefri betjening",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Håndfri elektrisk bagklap",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Progressiv styring",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektriske og opvarmede sidespejle med velkomstlys",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Regn- og lyssensor",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tonede ruder bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "CUPRA multifunktionslæderrat med satellitknapper",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Aluminiumpedaler",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "CUPRA dørtrinsliste",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forberedelse til anhængertræk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Panoramaglastag (findes ikke på denne version)",
+      "standard": null
+     },
+     {
+      "item": "Adaptiv undervogn (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Klima og varme": [
+     {
+      "item": "Climatronic 3-zoner",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ratvarme",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varme i forsæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opvarmet forrude",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varme i bagsæder (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Sæder": [
+     {
+      "item": "Manuelt højdejusterbare forsæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektriske forsæder med memory (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Lys": [
+     {
+      "item": "Full LED for- og baglygter med ceremoni",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Ambient light",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Matrix LED (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Førerassistance": [
+     {
+      "item": "Adaptiv fartpilot inkl. fartbegrænser",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Travel Assist 2.5 inkl. Lane Keeping Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Traffic Jam Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Emergency Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Intelligent Park Assist inkl. parkeringssensorer for og bag",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Bakkamera",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Side Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Rear Traffic Alert",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Exit Assist + Exit Warning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Front Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Pre-Crash Assist",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Trafikskiltegenkendelse",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Træthedsovervågning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Top View 360°-kamera (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Infotainment og lyd": [
+     {
+      "item": "15\" touchscreen med navigation",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "5,3\" Digital Cockpit",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "CUPRA Full Link (trådløs CarPlay/Android Auto)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "CUPRA CONNECT",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "DAB+",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Trådløs oplader",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "4 USB-C (2 for, 2 bag)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "AR Head-up Display (findes ikke på denne version)",
+      "standard": null
+     },
+     {
+      "item": "Sennheiser 12-højttaler lyd (findes ikke på denne version)",
+      "standard": null
+     }
+    ],
+    "Udvendig": [
+     {
+      "item": "19\" letmetalfælge",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Grålakerede sidespejle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Lakfarver",
+      "standard": false,
+      "price": 6500
+     }
+    ],
+    "Opladning": [
+     {
+      "item": "AC 11 kW",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "DC 135 kW",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Mode 3 ladekabel",
+      "standard": true,
+      "price": null
+     }
+    ]
+   },
+   "source": [
+    "https://prislister.cupradanmark.dk/CUPRA%20Tavascan",
+    "https://www.cupra.dk/prisliste/tavascan/",
+    "https://www.cupra.dk/prisliste/tavascan/standardudstyr/",
+    "https://ev-database.org/car/3609/CUPRA-Tavascan-210-kW---77-kWh-Endurance"
+   ],
+   "notes": "Den danske prisliste (PDF og web) har en tom ekstraudstyrsside – der er ingen tilvalgspakker/-priser offentliggjort for Tavascan, så 'ikke_muligt' betyder 'ikke std. og ikke fundet som tilvalg'. Trækvægt 1.000 kg og bagagerum 540 l fra EV Database. Opgradering til Adrenaline (364.090 kr.) giver HUD, Matrix, 360°, Sennheiser, panorama, el-sæder m. memory, varme bag, adaptiv undervogn og 21\"."
+  }
+ ]
+}
