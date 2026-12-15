@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚙</text></svg>">
 <title>Biloversigt 2027 – elbil fra primo 2027</title>
 <meta name="description" content="Sammenligning af privatleasede elbiler ved 35.000 km/år: priser, udstyr, plads og pålidelighed.">
 <style>
@@ -66,7 +67,11 @@ h2{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
 .axis .ticks span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
 .seg{position:absolute;top:3px;height:20px;border-right:2px solid var(--surface)}
 .seg.last{border-radius:0 4px 4px 0;border-right:0}
-.seg-car{background:var(--c1)} .seg-ins{background:var(--c2)} .seg-ejer{background:var(--c3)} .seg-strom{background:var(--c4)}
+.seg-car,.sw.seg-car{background:var(--c1)} .seg-ins,.sw.seg-ins{background:var(--c2)} .seg-ejer,.sw.seg-ejer{background:var(--c3)} .seg-strom,.sw.seg-strom{background:var(--c4)}
+.sw.est-fill{background:repeating-linear-gradient(135deg,var(--c2) 0 3px,color-mix(in srgb,var(--c2) 35%,var(--surface)) 3px 5px)}
+#chart .track,#chart .axis .ticks{margin-right:190px}
+#chart .bar-val{z-index:2;background:var(--surface);padding:0 6px;margin-left:2px;border-radius:4px}
+.budget{z-index:1}
 .est-fill{background:repeating-linear-gradient(135deg,var(--c2) 0 4px,color-mix(in srgb,var(--c2) 35%,var(--surface)) 4px 7px)}
 .bar-row.dim .seg{opacity:.5}
 .bar-val small{font-weight:400}
@@ -123,7 +128,9 @@ tr:hover td{background:var(--accent-soft)}
 ul.plain{margin:0;padding-left:18px}
 ul.plain li{margin:4px 0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:760px){.two{grid-template-columns:1fr}.bar-row,.axis{grid-template-columns:120px 1fr}}
+@media (max-width:760px){.two{grid-template-columns:1fr}.bar-row,.axis{grid-template-columns:110px 1fr}
+  #chart .track,#chart .axis .ticks{margin-right:46px} #chart .flag{display:none} #chart .bar-val{font-size:12px;padding:0 3px}
+  .axis .ticks span:nth-child(even){display:none} .budget span{display:none} .bar-row .name small{display:block}}
 footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
 .space-bars .bar-row{grid-template-columns:minmax(130px,200px) 1fr}
 </style>
@@ -246,7 +253,7 @@ function render(d, imgs, eq, sl){
       {k:"car", v:o.car_monthly - ins - ej, label: b.insurance_in_car ? "Bil inkl. forsikring" : b.partial ? "Bil (som opgivet)" : "Bil"},
       {k:"ins", v:ins, est:!!b.insurance_est, label: b.insurance_est ? "Kasko (skøn)" : "Forsikring"},
       {k:"ejer", v:ej, label:"Ejerafgift"},
-      {k:"strom", v:o.strom, label: o.clever_months ? `Strøm (Clever inkl. ${o.clever_months} mdr.)` : "Strøm"},
+      {k:"strom", v:o.strom, label: o.clever_months ? `Strøm: 1.000 kr. i ${o.months - o.clever_months} af ${o.months} mdr., Clever gratis de første ${o.clever_months}` : "Strøm"},
     ].filter(x => x.v > 0); };
   const split = o => segs(o).map(x => `${x.label.toLowerCase()} ${kr(x.v)}`).join(" + ");
   const cur = d.offers.filter(o => o.status === "aktuel");
@@ -274,7 +281,7 @@ function render(d, imgs, eq, sl){
     h += `<div class="bar-row ${est ? "dim" : ""}" data-id="${o.id}">
       <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.source.split(/[ (,]/)[0])} · ${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
       <div class="track">${sg}
-        <div class="bar-val" style="left:${pct(o.real_monthly)}"><b>${kr(o.real_monthly)}</b><small class="q">${flag}</small></div>
+        <div class="bar-val" style="left:${pct(o.real_monthly)}"><b>${kr(o.real_monthly)}</b><small class="q flag">${flag}</small></div>
         <div class="budget" style="left:${pct(A.budget_per_month)}"></div>
       </div></div>`;
   }
@@ -334,8 +341,8 @@ function render(d, imgs, eq, sl){
       if (v === false) return `<span class="n" aria-label="nej">✗</span>`;
       if (v == null || v === "") return `<span class="q" aria-label="ukendt">–</span>`;
       const s = String(v);
-      if (/^tilvalg|^option|^\+/i.test(s)) return `<span class="opt-mark">+</span> <small>${esc(s.replace(/^tilvalg:?\s*|^\+\s*/i,""))}</small>`;
-      if (/^standard/i.test(s)) { const rest = s.replace(/^standard\s*/i,"").replace(/^[(–-]\s*|\)$/g,""); return `<span class="y">✓</span>${rest ? ` <small>${esc(rest)}</small>` : ""}`; }
+      if (/^tilvalg|^option|^\+/i.test(s)) return `<span class="opt-mark">+</span> <small>${esc(s.replace(/^tilvalg:?\s*|^\+\s*/i,"").replace(/^[–-]\s*/,""))}</small>`;
+      if (/^standard\b/i.test(s)) { let rest = s.replace(/^standard\s*/i,"").replace(/^[–-]\s*/,""); if (/^\(.*\)$/.test(rest)) rest = rest.slice(1, -1); return `<span class="y">✓</span>${rest ? ` <small>${esc(rest)}</small>` : ""}`; }
       if (/^ikke på bilens liste/i.test(s)) return `<span class="q">–</span> <small class="q">ikke på bilens liste</small>`;
       return `<small>${esc(s)}</small>`;
     };
