@@ -223,6 +223,7 @@ function hideTip(){ tip.style.opacity = 0; }
 function modelOf(id){
   if (id.startsWith("q4")) return "q4"; if (id.startsWith("modely")) return "modely";
   if (id.startsWith("enyaq")) return "enyaq"; if (id.startsWith("q6")) return "q6";
+  if (id.startsWith("sl-a6")) return "a6"; if (id.startsWith("sl-q4")) return "q4";
   return id;
 }
 
@@ -237,6 +238,28 @@ function imgFor(imgs, key){ return imgs[key] || null; }
 
 function render(d, imgs, eq, sl){
   const A = d.assumptions;
+  // Alle Second Life-biler som tilbud ved 35.000 km
+  if (sl && sl.cars) {
+    const eqKey = {"1a7e3b6a": "q4-progress-brugt", "2998cba0": "q4-ultra-brugt"};
+    const ejer = 460 / 6, kasko = A.kasko_estimate_per_month;
+    const slOffers = sl.cars.map(c => {
+      const p = (c.prices || []).find(x => x.km_per_year === A.km_per_year); if (!p) return null;
+      const tow = /^Ja/.test(c.tow_bar || "");
+      const id8 = c.id.slice(0, 8);
+      return {
+        id: "sl-" + (c.model.startsWith("A6") ? "a6" : "q4") + "-" + id8, eqKey: eqKey[id8],
+        car: "Audi " + c.model, kind: "brugt", source: "Audi Second Life Leasing", date: (sl.fetched_at || "").slice(0, 10),
+        details: `Første reg. ${c.first_registration}, ${kr(c.km)} km. ${[c.colour, c.interior].filter(Boolean).join(", ")}. Træk: ${tow ? "ja, svingbart, inkl. i prisen" : "nej (ikke nævnt)"}. Servicedokumentation: ${c.service_documentation || "–"}. Dæk: ${c.tyres || "–"}.`,
+        specs: [c.hp && c.hp + " hk", c.battery_kwh && c.battery_kwh + " kWh netto", c.range_km && c.range_km + " km WLTP", c.consumption, c.charging_ac_dc_kw && "lader " + c.charging_ac_dc_kw + " kW AC/DC", c.dc_10_80_min && "10–80 % på " + c.dc_10_80_min + " min"].filter(Boolean).join(" · "),
+        udbetaling: p.udbetaling, monthly: p.monthly, months: 36, total: p.total,
+        monthly_includes: "service og reparation ved normalt slid, lånebil ved service. Ikke forsikring, ejerafgift eller dæk. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
+        real_monthly: p.total / 36 + ejer + kasko, real_note: "kasko anslået til 610 kr./md. (skøn)",
+        breakdown: {insurance: kasko, insurance_est: true, ejer}, status: "aktuel", clever_months: 0, no_tow: !tow,
+        sl_equipment: c.equipment || [], sl_url: c.url, sl_report: c.condition_report_pdf,
+      };
+    }).filter(Boolean);
+    d.offers = d.offers.filter(o => !/^q4-(progress|ultra)-brugt$/.test(o.id)).concat(slOffers);
+  }
   for (const o of d.offers) if (o.real_monthly) {
     o.car_monthly = o.real_monthly;
     o.strom = (A.strom_per_month || 0) * (1 - (o.clever_months || 0) / o.months);
@@ -252,10 +275,10 @@ function render(d, imgs, eq, sl){
   const split = o => segs(o).map(x => `${x.label.toLowerCase()} ${kr(x.v)}`).join(" + ");
   const cur = d.offers.filter(o => o.status === "aktuel");
   const under = cur.filter(o => o.real_monthly <= A.budget_per_month);
-  const cheapest = [...cur].sort((a,b) => a.real_monthly - b.real_monthly)[0];
+  const cheapest = [...cur].filter(o => !o.no_tow).sort((a,b) => a.real_monthly - b.real_monthly)[0];
   if (imgs.hero) document.getElementById("herobg").style.backgroundImage = `url("${imgs.hero.url}")`;
   document.getElementById("kpis").innerHTML = [
-    [kr(cheapest.real_monthly) + " kr.", "Billigste pris/md. inkl. strøm (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
+    [kr(cheapest.real_monthly) + " kr.", "Billigste med træk, pr. md. inkl. strøm (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
     [under.length + " af " + cur.length, "Aktuelle tilbud under budget (10.000 kr./md. inkl. strøm)"],
     [kr(A.km_per_year) + " km", "Kørsel pr. år, mere end 90 % hjemmeladning"],
     [d.updated.split("-").reverse().join("."), "Senest opdateret"],
@@ -271,7 +294,7 @@ function render(d, imgs, eq, sl){
     const b = o.breakdown || {};
     let left = 0;
     const sg = segs(o).map((x, i, arr) => { const el = `<div class="seg seg-${x.k}${x.est ? " est-fill" : ""}${i === arr.length - 1 ? " last" : ""}" style="left:${pct(left)};width:${pct(x.v)}"></div>`; left += x.v; return el; }).join("");
-    const flag = (o.clever_months ? ` · Clever inkl. ${o.clever_months} mdr.` : "") + (b.insurance_in_car ? " · forsikring i ydelsen" : b.partial ? " · " + esc(o.real_note || "som opgivet") : "");
+    const flag = (o.no_tow ? " · uden træk" : "") + (o.clever_months ? ` · Clever inkl. ${o.clever_months} mdr.` : "") + (b.insurance_in_car ? " · forsikring i ydelsen" : b.partial ? " · " + esc(o.real_note || "som opgivet") : "");
     h += `<div class="bar-row ${est ? "dim" : ""}" data-id="${o.id}">
       <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.source.split(/[ (,]/)[0])} · ${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
       <div class="track">${sg}
@@ -296,7 +319,9 @@ function render(d, imgs, eq, sl){
   const order = [...cur.sort((a,b)=>a.real_monthly-b.real_monthly), ...d.offers.filter(o => o.status !== "aktuel")];
   document.getElementById("cars").innerHTML = order.map(o => {
     const im = imgFor(imgs, modelOf(o.id));
-    const e = findEq(o.id) || findEq(modelOf(o.id));
+    const e = findEq(o.eqKey || o.id) || (o.sl_url ? null : findEq(modelOf(o.id)));
+    const slItems = (o.sl_equipment || []).map(x => { const m = String(x).match(/^\[(.+?)\]\s*(.*)$/); return m ? {grp: m[1], txt: m[2]} : {grp: "Udstyr", txt: x}; });
+    const slList = slItems.length ? [...new Set(slItems.map(x => x.grp))].map(g => `<h4>${esc(g)}</h4><ul>${slItems.filter(x => x.grp === g).map(x => `<li>${esc(x.txt)}</li>`).join("")}</ul>`).join("") : "";
     const over = o.real_monthly > A.budget_per_month;
     const chips = e && e.key_features ? kf.map(([k,l]) => {
       const v = e.key_features[k];
@@ -308,7 +333,7 @@ function render(d, imgs, eq, sl){
       `<h4>${esc(cat)}</h4><ul>${(items||[]).map(it => typeof it === "string" ? `<li>${esc(it)}</li>` : `<li class="${it.standard === false || it.standard === null ? "opt" : ""}">${esc(it.item || it.name)}${it.standard === false ? ` <span class="opt-mark">(tilvalg${it.price ? " " + kr(it.price) + " kr." : ""})</span>` : ""}</li>`).join("")}</ul>`).join("") : "";
     return `<article class="card car">
       <div class="img" ${im ? `style="background-image:url('${im.url}')"` : ""}>
-        <span class="badge">${esc(o.kind)}${o.status !== "aktuel" ? " · " + esc(o.status) : ""}</span>${o.clever_months ? `<span class="badge clever">⚡ Clever inkl. ${o.clever_months} mdr.</span>` : ""}
+        <span class="badge">${esc(o.kind)}${o.status !== "aktuel" ? " · " + esc(o.status) : ""}${o.no_tow ? " · uden træk" : ""}</span>${o.clever_months ? `<span class="badge clever">⚡ Clever inkl. ${o.clever_months} mdr.</span>` : ""}
         ${im ? `<a class="credit" href="${im.page}" target="_blank" rel="noopener">Foto: ${esc(im.credit)}</a>` : ""}
       </div>
       <div class="body">
@@ -322,8 +347,10 @@ function render(d, imgs, eq, sl){
         </div>
         <div class="details">${esc(o.details)}${o.monthly_includes ? "<br><b>Ydelsen dækker:</b> " + esc(o.monthly_includes) : ""}</div>
         ${chips ? `<div class="chips">${chips}</div>` : ""}
-        ${e && e.specs ? `<div class="details">${esc(e.specs)}</div>` : ""}
-        ${eqList ? `<details class="eq"><summary>Udstyr (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
+        ${o.specs ? `<div class="details">${esc(o.specs)}</div>` : ""}
+        ${o.sl_url ? `<div class="details"><a href="${esc(o.sl_url)}" target="_blank" rel="noopener">Se bilen hos Audi</a>${o.sl_report ? ` · <a href="${esc(o.sl_report)}" target="_blank" rel="noopener">Tilstandsrapport (PDF)</a>` : ""}</div>` : ""}
+        ${slList ? `<details class="eq" open><summary>Bilens udstyr ifølge Audi (${slItems.length} punkter)</summary>${slList}<p class="notes">Audis liste er kort og udvalgt. At noget ikke står her, betyder ikke, at bilen ikke har det.</p></details>` : ""}
+        ${eqList ? `<details class="eq"><summary>${o.sl_url ? "Udstyrsniveau generelt" : "Udstyr"} (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
       </div></article>`;
   }).join("");
 
