@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biloversigt 2027 – elbil fra primo 2027</title>
+<meta name="description" content="Sammenligning af privatleasede elbiler ved 35.000 km/år: priser, udstyr, plads og pålidelighed.">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f6f5f2; --surface:#ffffff; --surface-2:#efeee9; --line:#e2e0d9;
+  --text:#191919; --text-2:#5e5d59; --text-3:#8a8984;
+  --accent:#257de0; --accent-soft:#257de01f;
+  --good:#0a7d32; --bad:#b42318; --warn:#9a6700;
+  --radius:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#121212; --surface:#1b1b1b; --surface-2:#242424; --line:#2f2f2f;
+    --text:#efefef; --text-2:#a8a8a8; --text-3:#7c7c7c;
+    --accent:#338ced; --accent-soft:#338ced26;
+    --good:#3fbf6a; --bad:#f07067; --warn:#d6a530;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.hero{position:relative;overflow:hidden;background:#0f1720;color:#fff;padding:56px 0 40px}
+header.hero .bgimg{position:absolute;inset:0;background-size:cover;background-position:center 60%;opacity:.38;filter:saturate(.9)}
+header.hero .bgimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,32,.2),rgba(15,23,32,.95))}
+header.hero .wrap{position:relative}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;opacity:.8}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:6px 0 10px;letter-spacing:-.02em}
+.lede{max-width:720px;font-size:17px;opacity:.9;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:28px}
+.kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);border-radius:var(--radius);padding:14px 16px}
+.kpi .v{font-size:28px;font-weight:700;letter-spacing:-.01em}
+.kpi .l{font-size:13px;opacity:.8}
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:10px;padding-bottom:10px;white-space:nowrap}
+nav.toc a{color:var(--text-2);text-decoration:none;font-size:14px}
+nav.toc a:hover{color:var(--text)}
+section{padding:40px 0 8px}
+h2{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--text-2);margin:0 0 18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.pad{padding:18px 20px}
+/* chart */
+#chart{position:relative}
+.bars{display:grid;gap:6px}
+.bar-row{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:12px;align-items:center;font-size:14px}
+.bar-row .name{color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar-row .name small{color:var(--text-3)}
+.track{position:relative;height:26px}
+.bar{position:absolute;left:0;top:3px;height:20px;background:var(--accent);border-radius:0 4px 4px 0;transition:opacity .15s}
+.bar.over{background:repeating-linear-gradient(135deg,var(--accent) 0 6px,color-mix(in srgb,var(--accent) 55%,var(--surface)) 6px 9px)}
+.bar.est{opacity:.55}
+.bar-val{position:absolute;top:3px;height:20px;line-height:20px;font-size:13px;color:var(--text);padding-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.budget{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--text-2);pointer-events:none}
+.budget span{position:absolute;top:-20px;left:-4px;font-size:12px;color:var(--text-2);white-space:nowrap;transform:translateX(-50%)}
+.axis{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:12px;font-size:12px;color:var(--text-3);margin-top:6px}
+.axis .ticks{position:relative;height:16px;border-top:1px solid var(--line)}
+.axis .ticks span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.tip{position:fixed;z-index:20;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:8px 10px;border-radius:8px;max-width:320px;opacity:0;transition:opacity .1s}
+.legend-note{font-size:13px;color:var(--text-2);margin-top:14px;display:flex;gap:18px;flex-wrap:wrap}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin-right:6px;background:var(--accent)}
+.sw.over{background:repeating-linear-gradient(135deg,var(--accent) 0 4px,color-mix(in srgb,var(--accent) 55%,var(--surface)) 4px 6px)}
+.sw.line{background:none;border-left:2px dashed var(--text-2);width:2px;height:12px}
+/* cards */
+.cars{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.car{overflow:hidden;display:flex;flex-direction:column}
+.car .img{aspect-ratio:16/9;background:var(--surface-2) center/cover no-repeat;position:relative}
+.car .img .credit{position:absolute;right:6px;bottom:4px;font-size:10px;background:rgba(0,0,0,.55);color:#fff;padding:1px 6px;border-radius:4px;text-decoration:none}
+.car .img .badge{position:absolute;left:10px;top:10px;font-size:12px;font-weight:600;background:var(--surface);color:var(--text);padding:3px 9px;border-radius:999px}
+.car .body{padding:16px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.car h3{margin:0;font-size:18px;line-height:1.25}
+.car .src{font-size:13px;color:var(--text-2)}
+.price{display:flex;align-items:baseline;gap:8px}
+.price .big{font-size:30px;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.price .unit{color:var(--text-2);font-size:13px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:13px}
+.facts div{background:var(--surface-2);border-radius:8px;padding:6px 8px}
+.facts b{display:block;font-size:14px;font-variant-numeric:tabular-nums}
+.facts span{color:var(--text-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--text-2)}
+.chip.yes{border-color:color-mix(in srgb,var(--good) 45%,var(--line));color:var(--text)}
+.chip.yes::before{content:"✓ ";color:var(--good);font-weight:700}
+.chip.no{opacity:.75}
+.chip.no::before{content:"✗ ";color:var(--bad)}
+.details{font-size:13px;color:var(--text-2)}
+details.eq{border-top:1px solid var(--line);padding-top:8px}
+details.eq summary{cursor:pointer;font-weight:600;font-size:14px}
+details.eq h4{margin:12px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-3)}
+details.eq ul{margin:0;padding-left:18px;font-size:13px}
+details.eq li.opt{color:var(--text-2)}
+.status{font-size:12px;font-weight:600}
+.status.udløbet,.status.skøn,.status.vejledende{color:var(--warn)}
+/* tables */
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:600;background:var(--surface);position:sticky;top:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:hover td{background:var(--accent-soft)}
+.matrix td.c{text-align:center}
+.y{color:var(--good);font-weight:700}
+.n{color:var(--bad)}
+.q{color:var(--text-3)}
+.opt-mark{color:var(--warn);font-weight:600}
+.notes{font-size:13px;color:var(--text-2);margin-top:10px}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{margin:4px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){.two{grid-template-columns:1fr}.bar-row,.axis{grid-template-columns:120px 1fr}}
+footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
+.space-bars .bar-row{grid-template-columns:minmax(130px,200px) 1fr}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="bgimg" id="herobg"></div>
+  <div class="wrap">
+    <div class="eyebrow">Elbil fra primo 2027 · 35.000 km/år · privatleasing</div>
+    <h1>Biloversigt 2027</h1>
+    <p class="lede">Tilbud, reel månedspris, udstyr, plads og pålidelighed for kandidaterne. Alle beløb er i kr. inkl. moms. Skøn er mærket som skøn.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+<nav class="toc"><div class="wrap">
+  <a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="pris">
+    <h2>Reel pris pr. måned</h2>
+    <p class="sub">Aktuelle tilbud ved 35.000 km/år, med alt inkl. forsikring og ejerafgift. Strøm er ikke med i søjlerne. Budgettet på 10.000 kr. er inkl. strøm.</p>
+    <div class="card pad" id="chart"></div>
+  </section>
+
+  <section id="biler">
+    <h2>Bilerne</h2>
+    <p class="sub">Aktuelle tilbud først. Klik på "Udstyr" for den fulde liste.</p>
+    <div class="cars" id="cars"></div>
+  </section>
+
+  <section id="udstyr">
+    <h2>Udstyr side om side</h2>
+    <p class="sub">✓ standard · <span class="opt-mark">+</span> tilvalg · ✗ findes ikke · – ukendt. For brugte biler gælder netop den enkelte bil.</p>
+    <div class="card tbl-wrap" id="matrix"><p class="pad">Udstyrsdata hentes …</p></div>
+  </section>
+
+  <section id="secondlife">
+    <h2>Brugte Audi via Second Life Leasing</h2>
+    <p class="sub">Alle biler på audi.dk/secondlifeleasing med pris ved hver km-mulighed. Kasko, ejerafgift og dæk er ikke med.</p>
+    <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
+  </section>
+
+  <section id="plads">
+    <h2>Plads</h2>
+    <p class="sub">Benplads bag i mm (cars-data.com, median, sæde helt tilbage), plus mål og praktiske tests.</p>
+    <div class="two">
+      <div class="card pad space-bars" id="legchart"></div>
+      <div class="card tbl-wrap" id="space"></div>
+    </div>
+    <p class="notes" id="spacenote"></p>
+  </section>
+
+  <section id="paalidelighed">
+    <h2>Pålidelighed</h2>
+    <div class="card pad"><ul class="plain" id="rel"></ul></div>
+  </section>
+
+  <section id="vurdering">
+    <h2>Vurdering indtil nu</h2>
+    <div class="card pad"><ul class="plain" id="assess"></ul></div>
+  </section>
+
+  <section id="metode">
+    <h2>Metode</h2>
+    <div class="card pad" id="method"></div>
+  </section>
+
+  <section id="alle">
+    <h2>Alle tilbud som tabel</h2>
+    <div class="card tbl-wrap" id="alltbl"></div>
+  </section>
+</main>
+<footer class="wrap" id="foot"></footer>
+<div class="tip" id="tip"></div>
+
+<script>
+const kr = n => n==null ? "–" : Math.round(n).toLocaleString("da-DK");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tip = document.getElementById("tip");
+function showTip(e, html){ tip.innerHTML = html; tip.style.opacity = 1; moveTip(e); }
+function moveTip(e){ const x = Math.min(e.clientX + 14, innerWidth - 340); tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function hideTip(){ tip.style.opacity = 0; }
+
+function modelOf(id){
+  if (id.startsWith("q4")) return "q4"; if (id.startsWith("modely")) return "modely";
+  if (id.startsWith("enyaq")) return "enyaq"; if (id.startsWith("q6")) return "q6";
+  return id;
+}
+
+Promise.all([
+  fetch("data/cars.json").then(r => r.json()),
+  fetch("data/images.json").then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  fetch("data/equipment.json").then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("data/secondlife.json").then(r => r.ok ? r.json() : null).catch(() => null),
+]).then(([d, imgs, eq, sl]) => render(d, imgs, eq, sl));
+
+function imgFor(imgs, key){ return imgs[key] || null; }
+
+function render(d, imgs, eq, sl){
+  const A = d.assumptions;
+  const cur = d.offers.filter(o => o.status === "aktuel");
+  const under = cur.filter(o => o.real_monthly <= A.budget_per_month);
+  const cheapest = [...cur].sort((a,b) => a.real_monthly - b.real_monthly)[0];
+  if (imgs.hero) document.getElementById("herobg").style.backgroundImage = `url("${imgs.hero.url}")`;
+  document.getElementById("kpis").innerHTML = [
+    [kr(cheapest.real_monthly) + " kr.", "Billigste reelle pris/md. (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
+    [under.length + " af " + cur.length, "Aktuelle tilbud under 10.000 kr./md. før strøm"],
+    [kr(A.km_per_year) + " km", "Kørsel pr. år, mere end 90 % hjemmeladning"],
+    [d.updated.split("-").reverse().join("."), "Senest opdateret"],
+  ].map(([v,l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
+
+  // ---- price chart
+  const rows = d.offers.filter(o => o.real_monthly).sort((a,b) => a.real_monthly - b.real_monthly);
+  const max = 13000;
+  const pct = v => (v / max * 100) + "%";
+  let h = `<div class="bars">`;
+  for (const o of rows) {
+    const over = o.real_monthly > A.budget_per_month;
+    const est = o.status !== "aktuel";
+    h += `<div class="bar-row" data-id="${o.id}">
+      <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
+      <div class="track">
+        <div class="bar ${over ? "over" : ""} ${est ? "est" : ""}" style="width:${pct(o.real_monthly)}"></div>
+        <div class="bar-val" style="left:${pct(o.real_monthly)}">${kr(o.real_monthly)}${o.real_note && /kasko|forsikring/.test(o.real_note) && !/inkl/.test(o.real_note) ? " + kasko" : ""}</div>
+        <div class="budget" style="left:${pct(A.budget_per_month)}"></div>
+      </div></div>`;
+  }
+  h += `</div><div class="axis"><div></div><div class="ticks">${[0,2000,4000,6000,8000,10000,12000].map(t => `<span style="left:${pct(t)}">${kr(t)}</span>`).join("")}</div></div>
+  <div class="legend-note"><span><i class="sw"></i>Aktuelt tilbud</span><span><i class="sw" style="opacity:.55"></i>Udløbet, vejledende eller skøn</span><span><i class="sw over"></i>Over budget</span><span><i class="sw line"></i>Budget 10.000 kr. inkl. strøm</span></div>`;
+  const ch = document.getElementById("chart"); ch.innerHTML = h;
+  const first = ch.querySelector(".track"); const b = first.querySelector(".budget");
+  b.innerHTML = "<span>Budget</span>";
+  ch.querySelectorAll(".bar-row").forEach(r => {
+    const o = d.offers.find(x => x.id === r.dataset.id);
+    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>Reel: <b>${kr(o.real_monthly)} kr./md.</b>${o.real_note ? "<br>" + esc(o.real_note) : ""}`));
+    r.addEventListener("mouseleave", hideTip);
+  });
+
+  // ---- cars
+  const eqCars = eq ? eq.cars || [] : [];
+  const findEq = key => eqCars.find(c => c.key === key);
+  const kf = [["varme_rat","Varme i rat"],["varme_bagsaeder","Varme bag"],["el_saeder_memory","El-sæder m. memory"],["ventilation_saeder","Ventilerede sæder"],["hud","Head-up"],["matrix_led","Matrix LED"],["kamera_360","360°-kamera"],["varmepumpe","Varmepumpe"],["panorama","Glastag"]];
+  const order = [...cur.sort((a,b)=>a.real_monthly-b.real_monthly), ...d.offers.filter(o => o.status !== "aktuel")];
+  document.getElementById("cars").innerHTML = order.map(o => {
+    const im = imgFor(imgs, modelOf(o.id));
+    const e = findEq(o.id) || findEq(modelOf(o.id));
+    const over = o.real_monthly > A.budget_per_month;
+    const chips = e && e.key_features ? kf.map(([k,l]) => {
+      const v = e.key_features[k];
+      if (v === true || (typeof v === "string" && /^standard|^ja/i.test(v))) return `<span class="chip yes">${l}</span>`;
+      if (v === false) return `<span class="chip no">${l}</span>`;
+      return "";
+    }).join("") : "";
+    const eqList = e && e.equipment ? Object.entries(e.equipment).map(([cat, items]) =>
+      `<h4>${esc(cat)}</h4><ul>${(items||[]).map(it => typeof it === "string" ? `<li>${esc(it)}</li>` : `<li class="${it.standard === false ? "opt" : ""}">${esc(it.item || it.name)}${it.standard === false ? ` <span class="opt-mark">(tilvalg${it.price ? " " + kr(it.price) + " kr." : ""})</span>` : ""}</li>`).join("")}</ul>`).join("") : "";
+    return `<article class="card car">
+      <div class="img" ${im ? `style="background-image:url('${im.url}')"` : ""}>
+        <span class="badge">${esc(o.kind)}${o.status !== "aktuel" ? " · " + esc(o.status) : ""}</span>
+        ${im ? `<a class="credit" href="${im.page}" target="_blank" rel="noopener">Foto: ${esc(im.credit)}</a>` : ""}
+      </div>
+      <div class="body">
+        <h3>${esc(o.car)}</h3>
+        <div class="src">${esc(o.source)} · ${esc(o.date)}</div>
+        <div class="price"><span class="big">${kr(o.real_monthly)}</span><span class="unit">kr./md. reel${o.real_note ? " · " + esc(o.real_note) : ""}${over ? " · <b>over budget</b>" : ""}</span></div>
+        <div class="facts">
+          <div><span>Udbetaling</span><b>${kr(o.udbetaling)}</b></div>
+          <div><span>Ydelse/md.</span><b>${kr(o.monthly)}</b></div>
+          <div><span>Løbetid</span><b>${o.months} mdr.</b></div>
+        </div>
+        <div class="details">${esc(o.details)}${o.monthly_includes ? "<br><b>Ydelsen dækker:</b> " + esc(o.monthly_includes) : ""}</div>
+        ${chips ? `<div class="chips">${chips}</div>` : ""}
+        ${e && e.specs ? `<div class="details">${esc(e.specs)}</div>` : ""}
+        ${eqList ? `<details class="eq"><summary>Udstyr (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
+      </div></article>`;
+  }).join("");
+
+  // ---- matrix
+  if (eq && eqCars.length) {
+    const labels = eq.matrix_rows || [["varme_rat","Varme i rat"],["varme_bagsaeder","Varme i bagsæder"],["el_saeder_memory","El-sæder med memory"],["ventilation_saeder","Ventilerede sæder"],["massage","Massage"],["hud","Head-up display"],["matrix_led","Matrix LED"],["kamera_360","360°-kamera"],["adaptiv_fartpilot","Adaptiv fartpilot"],["parkeringsassistent","Parkeringsassistent"],["varmepumpe","Varmepumpe"],["panorama","Panorama-/glastag"],["lydanlaeg","Lydanlæg"],["el_bagklap","El-bagklap"],["keyless","Nøglefri"],["traek_kg","Træk (kg)"],["faelge_tommer","Fælge"]];
+    const cell = v => {
+      if (v === true) return `<span class="y" aria-label="standard">✓</span>`;
+      if (v === false) return `<span class="n" aria-label="nej">✗</span>`;
+      if (v == null || v === "") return `<span class="q" aria-label="ukendt">–</span>`;
+      const s = String(v);
+      if (/^tilvalg|^option|^\+/i.test(s)) return `<span class="opt-mark">+</span> <small>${esc(s.replace(/^tilvalg:?\s*|^\+\s*/i,""))}</small>`;
+      if (/^standard$/i.test(s)) return `<span class="y">✓</span>`;
+      return `<small>${esc(s)}</small>`;
+    };
+    let t = `<table class="matrix"><thead><tr><th>Udstyr</th>${eqCars.map(c => `<th class="c">${esc(c.short || c.name)}</th>`).join("")}</tr></thead><tbody>`;
+    for (const [k,l] of labels) t += `<tr><td>${esc(l)}</td>${eqCars.map(c => `<td class="c">${cell((c.key_features||{})[k])}</td>`).join("")}</tr>`;
+    const specRows = [["price","Listepris"],["battery_kwh","Batteri (netto kWh)"],["range_wltp_km","Rækkevidde WLTP (km)"],["power_hk","Effekt (hk)"],["drive","Træk på hjul"],["boot_l","Bagagerum (l)"]];
+    for (const [k,l] of specRows) if (eqCars.some(c => c[k] != null)) t += `<tr><td>${l}</td>${eqCars.map(c => `<td class="c"><small>${c[k]==null ? "–" : esc(typeof c[k]==="number" && k==="price" ? kr(c[k]) : c[k])}</small></td>`).join("")}</tr>`;
+    t += `</tbody></table>`;
+    document.getElementById("matrix").innerHTML = t + (eq.notes ? `<p class="notes pad">${esc(eq.notes)}</p>` : "");
+  }
+
+  // ---- second life
+  if (sl && sl.cars && sl.cars.length) {
+    const kms = [...new Set(sl.cars.flatMap(c => (c.prices||[]).map(p => p.km_per_year)))].sort((a,b)=>a-b);
+    let t = `<table><thead><tr><th>Bil</th><th>Første reg.</th><th class="num">Km</th><th>Træk</th><th>Service</th><th>Dæk</th><th class="num">Udbetaling</th>${kms.map(k => `<th class="num">${kr(k)} km</th>`).join("")}</tr></thead><tbody>`;
+    const sorted = [...sl.cars].sort((a,b) => a.model.localeCompare(b.model) || a.km - b.km);
+    for (const c of sorted) {
+      const pr = k => { const p = (c.prices||[]).find(p => p.km_per_year === k); return p ? kr(p.monthly) : "–"; };
+      const specs = [c.hp && c.hp + " hk", c.battery_kwh && c.battery_kwh + " kWh netto", c.range_km && c.range_km + " km WLTP", c.consumption, c.charging_ac_dc_kw && "lader " + c.charging_ac_dc_kw + " kW (AC/DC)", c.dc_10_80_min && "10–80 % på " + c.dc_10_80_min + " min"].filter(Boolean).join(" · ");
+      const eqItems = (c.equipment||[]).map(x => { const m = String(x).match(/^\[(.+?)\]\s*(.*)$/); return m ? {grp: m[1], txt: m[2]} : {grp: "Udstyr", txt: x}; });
+      const groups = [...new Set(eqItems.map(e => e.grp))];
+      t += `<tr><td><a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc(c.model)}</b></a><br><small class="q">${esc([c.colour, c.interior].filter(Boolean).join(" · "))}</small>${specs ? `<br><small class="q">${esc(specs)}</small>` : ""}${eqItems.length ? `<details class="eq"><summary>Udstyr (${eqItems.length} punkter)</summary>${groups.map(g => `<h4>${esc(g)}</h4><ul>${eqItems.filter(e => e.grp === g).map(e => `<li>${esc(e.txt)}</li>`).join("")}</ul>`).join("")}</details>` : ""}</td>
+        <td>${esc(c.first_registration || "")}</td><td class="num">${kr(c.km)}</td><td>${esc(c.tow_bar ?? "–")}</td><td>${esc(c.service_documentation ?? "–")}</td><td><small>${esc(c.tyres || "–")}</small></td><td class="num">${kr((c.prices||[])[0]?.udbetaling)}</td>${kms.map(k => `<td class="num">${k === 35000 ? "<b>" + pr(k) + "</b>" : pr(k)}</td>`).join("")}</tr>`;
+    }
+    t += `</tbody></table><p class="notes pad">Udbetaling: ${esc(sl.udbetaling_note || "se den enkelte bil")}. Hentet ${esc(sl.fetched_at || "")} fra <a href="https://ww4.audi.dk/secondlifeleasing/" target="_blank" rel="noopener">audi.dk/secondlifeleasing</a>. ${esc(sl.notes || "")}</p>`;
+    document.getElementById("sl").innerHTML = t;
+  } else {
+    document.getElementById("sl").innerHTML = `<p class="pad">Data mangler endnu.</p>`;
+  }
+
+  // ---- space
+  const sp = d.space;
+  const legs = sp.filter(s => s.legs_rear).map(s => ({car:s.car, v:parseInt(s.legs_rear), sae:String(s.legs_rear).includes("†")})).sort((a,b)=>b.v-a.v);
+  const lmin = 850, lmax = 1000; const lp = v => ((v - lmin)/(lmax - lmin)*100) + "%";
+  document.getElementById("legchart").innerHTML = `<div class="bars">${legs.map(l => `<div class="bar-row"><div class="name">${esc(l.car)}</div><div class="track"><div class="bar ${l.sae ? "est" : ""}" style="width:${lp(l.v)}"></div><div class="bar-val" style="left:${lp(l.v)}">${l.v} mm${l.sae ? " †" : ""}</div></div></div>`).join("")}</div>
+    <div class="axis"><div></div><div class="ticks">${[850,900,950,1000].map(t => `<span style="left:${lp(t)}">${t}</span>`).join("")}</div></div>
+    <p class="notes">Aksen starter ved 850 mm for at vise forskellen. † SAE-måling, ikke direkte sammenlignelig.</p>`;
+  document.getElementById("space").innerHTML = `<table><thead><tr><th>Bil</th><th class="num">Længde</th><th class="num">Akselafst.</th><th>Bagagerum</th><th class="num">Hoved bag</th><th>Test</th></tr></thead><tbody>${sp.map(s => `<tr><td>${esc(s.car)}</td><td class="num">${kr(s.length)}</td><td class="num">${kr(s.wheelbase)}</td><td>${esc(s.boot)}</td><td class="num">${esc(s.head_rear ?? "–")}</td><td><small>${esc(s.test ?? "–")}</small></td></tr>`).join("")}</tbody></table>`;
+  document.getElementById("spacenote").textContent = d.space_notes;
+
+  document.getElementById("rel").innerHTML = d.reliability.map(x => `<li>${esc(x)}</li>`).join("");
+  document.getElementById("assess").innerHTML = d.assessment.map(x => `<li>${esc(x)}</li>`).join("");
+  document.getElementById("method").innerHTML = `<p><b>${esc(A.formula)}.</b></p><ul class="plain">
+    <li>Ejerafgift 460 kr. pr. halvår lægges oveni, når den ikke er med i ydelsen.</li>
+    <li>Hvor forsikring ikke er med, er kasko anslået til ${kr(A.kasko_estimate_per_month)} kr./md. (skøn, samme niveau som Semlers tilbud). Dæk kommer oveni.</li>
+    <li>Tilbud med 36 og 48 måneders løbetid sammenlignes på reel pris pr. måned.</li>
+    <li>Strøm er ikke med i søjlerne. Budgettet på 10.000 kr. er inkl. strøm.</li></ul>`;
+
+  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">Reel/md.</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td></tr>`).join("")}</tbody></table>`;
+
+  const credits = Object.values(imgs).filter(i => i && i.page);
+  document.getElementById("foot").innerHTML = `Privat oversigt, opdateret ${esc(d.updated)}. Priserne er fra tilbud og skærmbilleder og er ikke bindende. Fotos fra Wikimedia Commons under fri licens: ${[...new Map(credits.map(c => [c.page, c])).values()].map(c => `<a href="${c.page}" target="_blank" rel="noopener">${esc(c.credit)}</a>${c.license ? " (" + esc(c.license) + ")" : ""}`).join(", ") || "–"}.`;
+}
+</script>
+</body>
+</html>

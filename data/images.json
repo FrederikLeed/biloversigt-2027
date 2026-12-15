@@ -1,0 +1,62 @@
+{
+ "q4": {
+  "url": "img/q4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2021_Audi_Q4_e-tron_Sport_35.jpg",
+  "credit": "Vauxford, Wikimedia Commons",
+  "license": "CC BY-SA 4.0"
+ },
+ "modely": {
+  "url": "img/modely.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Premium_(Facelift)_%E2%80%93_f_05052026.jpg",
+  "credit": "© M 93, Wikimedia Commons",
+  "license": "CC BY-SA 3.0 de"
+ },
+ "enyaq": {
+  "url": "img/enyaq.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skoda_Enyaq_Sportline_1X7A0316.jpg",
+  "credit": "Alexander Migl, Wikimedia Commons",
+  "license": "CC BY-SA 4.0"
+ },
+ "q6": {
+  "url": "img/q6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg",
+  "credit": "Alexander Migl, Wikimedia Commons",
+  "license": "CC BY-SA 4.0"
+ },
+ "id7": {
+  "url": "img/id7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Tourer_IMG_4198.jpg",
+  "credit": "Alexander Migl, Wikimedia Commons",
+  "license": "CC BY-SA 4.0"
+ },
+ "tavascan": {
+  "url": "img/tavascan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_f_18042026.jpg",
+  "credit": "© M 93, Wikimedia Commons",
+  "license": "CC BY-SA 3.0 de"
+ },
+ "zeekr": {
+  "url": "img/zeekr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zeekr_7X_005_(cropped).jpg",
+  "credit": "JustAnotherCarDesigner, Wikimedia Commons",
+  "license": "CC0"
+ },
+ "glb": {
+  "url": "img/glb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLB_250%2B_mit_EQ-Technologie_AMG_Line_(X_244)_%E2%80%93_f_18042026.jpg",
+  "credit": "© M 93, Wikimedia Commons",
+  "license": "CC BY-SA 3.0 de"
+ },
+ "i5": {
+  "url": "img/i5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_i5_Touring_DSC_7267.jpg",
+  "credit": "Alexander Migl, Wikimedia Commons",
+  "license": "CC BY-SA 4.0"
+ },
+ "hero": {
+  "url": "img/q4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2021_Audi_Q4_e-tron_Sport_35.jpg",
+  "credit": "Vauxford, Wikimedia Commons",
+  "license": "CC BY-SA 4.0"
+ }
+}
