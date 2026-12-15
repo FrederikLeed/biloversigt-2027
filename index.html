@@ -13,6 +13,7 @@
   --accent:#257de0; --accent-soft:#257de01f;
   --good:#0a7d32; --bad:#b42318; --warn:#9a6700;
   --radius:14px;
+  --c1:#257de0; --c2:#f47230; --c3:#00b894; --c4:#f2a600;
 }
 @media (prefers-color-scheme:dark){
   :root{
@@ -20,7 +21,7 @@
     --bg:#121212; --surface:#1b1b1b; --surface-2:#242424; --line:#2f2f2f;
     --text:#efefef; --text-2:#a8a8a8; --text-3:#7c7c7c;
     --accent:#338ced; --accent-soft:#338ced26;
-    --good:#3fbf6a; --bad:#f07067; --warn:#d6a530;
+    --good:#3fbf6a; --c1:#338ced; --c2:#e76624; --c3:#00a888; --c4:#d28e05; --bad:#f07067; --warn:#d6a530;
   }
 }
 *{box-sizing:border-box}
@@ -63,6 +64,12 @@ h2{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
 .axis{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:12px;font-size:12px;color:var(--text-3);margin-top:6px}
 .axis .ticks{position:relative;height:16px;border-top:1px solid var(--line)}
 .axis .ticks span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.seg{position:absolute;top:3px;height:20px;border-right:2px solid var(--surface)}
+.seg.last{border-radius:0 4px 4px 0;border-right:0}
+.seg-car{background:var(--c1)} .seg-ins{background:var(--c2)} .seg-ejer{background:var(--c3)} .seg-strom{background:var(--c4)}
+.est-fill{background:repeating-linear-gradient(135deg,var(--c2) 0 4px,color-mix(in srgb,var(--c2) 35%,var(--surface)) 4px 7px)}
+.bar-row.dim .seg{opacity:.5}
+.bar-val small{font-weight:400}
 .tip{position:fixed;z-index:20;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:8px 10px;border-radius:8px;max-width:320px;opacity:0;transition:opacity .1s}
 .legend-note{font-size:13px;color:var(--text-2);margin-top:14px;display:flex;gap:18px;flex-wrap:wrap}
 .sw{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin-right:6px;background:var(--accent)}
@@ -233,7 +240,14 @@ function render(d, imgs, eq, sl){
     o.strom = (A.strom_per_month || 0) * (1 - (o.clever_months || 0) / o.months);
     o.real_monthly = o.car_monthly + o.strom;
   }
-  const split = o => `bil ${kr(o.car_monthly)} + strøm ${kr(o.strom)}${o.clever_months ? " (Clever inkl. " + o.clever_months + " mdr.)" : ""}`;
+  const segs = o => { const b = o.breakdown || {}; const ins = b.insurance || 0, ej = b.ejer || 0;
+    return [
+      {k:"car", v:o.car_monthly - ins - ej, label: b.insurance_in_car ? "Bil inkl. forsikring" : b.partial ? "Bil (som opgivet)" : "Bil"},
+      {k:"ins", v:ins, est:!!b.insurance_est, label: b.insurance_est ? "Kasko (skøn)" : "Forsikring"},
+      {k:"ejer", v:ej, label:"Ejerafgift"},
+      {k:"strom", v:o.strom, label: o.clever_months ? `Strøm (Clever inkl. ${o.clever_months} mdr.)` : "Strøm"},
+    ].filter(x => x.v > 0); };
+  const split = o => segs(o).map(x => `${x.label.toLowerCase()} ${kr(x.v)}`).join(" + ");
   const cur = d.offers.filter(o => o.status === "aktuel");
   const under = cur.filter(o => o.real_monthly <= A.budget_per_month);
   const cheapest = [...cur].sort((a,b) => a.real_monthly - b.real_monthly)[0];
@@ -251,24 +265,25 @@ function render(d, imgs, eq, sl){
   const pct = v => (v / max * 100) + "%";
   let h = `<div class="bars">`;
   for (const o of rows) {
-    const over = o.real_monthly > A.budget_per_month;
     const est = o.status !== "aktuel";
-    h += `<div class="bar-row" data-id="${o.id}">
+    const b = o.breakdown || {};
+    let left = 0;
+    const sg = segs(o).map((x, i, arr) => { const el = `<div class="seg seg-${x.k}${x.est ? " est-fill" : ""}${i === arr.length - 1 ? " last" : ""}" style="left:${pct(left)};width:${pct(x.v)}"></div>`; left += x.v; return el; }).join("");
+    const flag = b.insurance_in_car ? " · forsikring i ydelsen" : b.partial ? " · " + esc(o.real_note || "som opgivet") : "";
+    h += `<div class="bar-row ${est ? "dim" : ""}" data-id="${o.id}">
       <div class="name" title="${esc(o.car)}">${esc(o.car.replace(" e-tron",""))} <small>${esc(o.source.split(/[ (,]/)[0])} · ${esc(o.kind)}${est ? " · " + esc(o.status) : ""}</small></div>
-      <div class="track">
-        <div class="bar ${over ? "over" : ""} ${est ? "est" : ""}" style="width:${pct(o.real_monthly)}"></div>
-        <div class="bar-val" style="left:${pct(o.real_monthly)}">${kr(o.real_monthly)}${o.real_note && /kasko|forsikring/.test(o.real_note) && !/inkl/.test(o.real_note) ? " + kasko" : ""}</div>
+      <div class="track">${sg}
+        <div class="bar-val" style="left:${pct(o.real_monthly)}"><b>${kr(o.real_monthly)}</b><small class="q">${flag}</small></div>
         <div class="budget" style="left:${pct(A.budget_per_month)}"></div>
       </div></div>`;
   }
   h += `</div><div class="axis"><div></div><div class="ticks">${[0,2000,4000,6000,8000,10000,12000,14000].map(t => `<span style="left:${pct(t)}">${kr(t)}</span>`).join("")}</div></div>
-  <div class="legend-note"><span><i class="sw"></i>Aktuelt tilbud</span><span><i class="sw" style="opacity:.55"></i>Udløbet, vejledende eller skøn</span><span><i class="sw over"></i>Over budget</span><span><i class="sw line"></i>Budget 10.000 kr. inkl. strøm</span></div>`;
+  <div class="legend-note"><span><i class="sw seg-car"></i>Bil (udbetaling, ydelse og gebyrer fordelt pr. md.)</span><span><i class="sw seg-ins"></i>Forsikring fra tilbuddet</span><span><i class="sw seg-ins est-fill"></i>Kasko, skøn 610 kr.</span><span><i class="sw seg-ejer"></i>Ejerafgift</span><span><i class="sw seg-strom"></i>Strøm (Clever)</span><span><i class="sw line"></i>Budget 10.000 kr.</span><span class="q">Svage rækker: udløbet, vejledende eller skøn.</span></div>`;
   const ch = document.getElementById("chart"); ch.innerHTML = h;
-  const first = ch.querySelector(".track"); const b = first.querySelector(".budget");
-  b.innerHTML = "<span>Budget</span>";
+  ch.querySelector(".track .budget").innerHTML = "<span>Budget</span>";
   ch.querySelectorAll(".bar-row").forEach(r => {
     const o = d.offers.find(x => x.id === r.dataset.id);
-    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>I alt: <b>${kr(o.real_monthly)} kr./md.</b> inkl. strøm<br>${split(o)}${o.real_note ? "<br>" + esc(o.real_note) : ""}`));
+    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>${segs(o).map(x => `${esc(x.label)}: ${kr(x.v)}`).join("<br>")}<br>I alt: <b>${kr(o.real_monthly)} kr./md.</b>${o.real_note ? "<br><small>" + esc(o.real_note) + "</small>" : ""}`));
     r.addEventListener("mouseleave", hideTip);
   });
 

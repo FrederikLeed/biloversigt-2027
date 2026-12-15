@@ -26,7 +26,12 @@
    "real_monthly": 6175,
    "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   }
   },
   {
    "id": "q4-ultra-brugt",
@@ -43,7 +48,12 @@
    "real_monthly": 6575,
    "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   }
   },
   {
    "id": "modely-tesla-awd",
@@ -60,7 +70,12 @@
    "real_monthly": 7137,
    "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   }
   },
   {
    "id": "modely-tesla-lr-rwd",
@@ -77,7 +92,12 @@
    "real_monthly": 6837,
    "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   }
   },
   {
    "id": "modely-gomore",
@@ -93,7 +113,12 @@
    "total": null,
    "real_monthly": 7795,
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "insurance_in_car": true,
+    "ejer": 76.67
+   }
   },
   {
    "id": "q4-performance-ny",
@@ -109,7 +134,11 @@
    "total": 401327.32,
    "real_monthly": 8440,
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "ejer": 76.67
+   }
   },
   {
    "id": "modely-aros",
@@ -123,10 +152,15 @@
    "monthly_includes": "forsikring.",
    "months": 36,
    "total": null,
-   "real_monthly": 8210,
-   "real_note": "8.860 i Stealth Grey 20\"",
+   "real_monthly": 8287,
+   "real_note": "ejerafgift lagt til (ikke nævnt i tilbuddet). Stealth Grey 20\": ca. 8937",
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "insurance_in_car": true,
+    "ejer": 76.67
+   }
   },
   {
    "id": "enyaq-85-sportline",
@@ -142,7 +176,11 @@
    "total": 334040.8,
    "real_monthly": 9355,
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "ejer": 76.67
+   }
   },
   {
    "id": "enyaq-rs",
@@ -158,7 +196,11 @@
    "total": null,
    "real_monthly": 10055,
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 610,
+    "ejer": 76.67
+   }
   },
   {
    "id": "q6-sline-plus",
@@ -174,7 +216,11 @@
    "total": 572354.04,
    "real_monthly": 12000,
    "status": "aktuel",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": 807,
+    "ejer": 76.67
+   }
   },
   {
    "id": "g9",
@@ -189,7 +235,12 @@
    "real_monthly": 8970,
    "real_note": "+ kasko",
    "status": "udløbet",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "partial": true,
+    "ejer": 0
+   }
   },
   {
    "id": "glb",
@@ -203,7 +254,12 @@
    "months": 36,
    "real_monthly": 11015,
    "status": "udløbet",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "partial": true,
+    "ejer": 0
+   }
   },
   {
    "id": "i5",
@@ -218,7 +274,12 @@
    "real_monthly": 10350,
    "real_note": "+ kasko",
    "status": "udløbet",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "partial": true,
+    "ejer": 0
+   }
   },
   {
    "id": "id7",
@@ -233,7 +294,12 @@
    "real_monthly": 7145,
    "real_note": "+ kasko",
    "status": "vejledende",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "partial": true,
+    "ejer": 0
+   }
   },
   {
    "id": "tavascan",
@@ -249,7 +315,12 @@
    "real_note": "+ forsikring (skøn)",
    "status": "skøn",
    "clever_months": 12,
-   "clever_note": "Cupra-kampagne: 1 års Clever One + installation af ladeboks ved bestilling 6.11.2026–31.01.2027"
+   "clever_note": "Cupra-kampagne: 1 års Clever One + installation af ladeboks ved bestilling 6.11.2026–31.01.2027",
+   "breakdown": {
+    "insurance": null,
+    "partial": true,
+    "ejer": 0
+   }
   },
   {
    "id": "zeekr",
@@ -264,7 +335,12 @@
    "real_monthly": null,
    "real_note": "skøn 7.500–8.500 + kasko",
    "status": "skøn",
-   "clever_months": 0
+   "clever_months": 0,
+   "breakdown": {
+    "insurance": null,
+    "partial": true,
+    "ejer": 0
+   }
   }
  ],
  "space": [
