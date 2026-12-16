@@ -147,7 +147,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte Audi</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#biler">Bilerne</a><a href="#udstyr">Udstyr</a><a href="#secondlife">Brugte</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
@@ -175,8 +175,8 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </section>
 
   <section id="secondlife">
-    <h2>Brugte Audi via Second Life Leasing</h2>
-    <p class="sub">Bilerne med træk på audi.dk/secondlifeleasing, med pris ved hver km-mulighed. Kasko, ejerafgift og dæk er ikke med.</p>
+    <h2>Brugte Audi og Cupra via Second Life Leasing</h2>
+    <p class="sub">Bilerne med træk på audi.dk/secondlifeleasing og cupra.dk/secondlifeleasing, med pris pr. md. ved hver km-mulighed. 36 mdr., kan opsiges efter 11–12 mdr. Kasko, ejerafgift og dæk er ikke med.</p>
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
   </section>
 
@@ -224,7 +224,7 @@ function hideTip(){ tip.style.opacity = 0; }
 function modelOf(id){
   if (id.startsWith("q4")) return "q4"; if (id.startsWith("modely")) return "modely";
   if (id.startsWith("enyaq")) return "enyaq"; if (id.startsWith("q6")) return "q6";
-  if (id.startsWith("sl-a6")) return "a6"; if (id.startsWith("sl-q4")) return "q4";
+  if (id.startsWith("sl-a6")) return "a6"; if (id.startsWith("sl-q4")) return "q4"; if (id.startsWith("sl-tavascan")) return "tavascan";
   return id;
 }
 
@@ -248,9 +248,9 @@ function render(d, imgs, eq, sl){
       const tow = /^Ja/.test(c.tow_bar || "");
       const id8 = c.id.slice(0, 8);
       return {
-        id: "sl-" + (c.model.startsWith("A6") ? "a6" : "q4") + "-" + id8, eqKey: eqKey[id8],
-        car: "Audi " + c.model, kind: "brugt", source: "Audi Second Life Leasing", date: (sl.fetched_at || "").slice(0, 10),
-        details: `Første reg. ${c.first_registration}, ${kr(c.km)} km. ${[c.colour, c.interior].filter(Boolean).join(", ")}. Træk: ${tow ? "ja, svingbart, inkl. i prisen" : "nej (ikke nævnt)"}. Servicedokumentation: ${c.service_documentation || "–"}. Dæk: ${c.tyres || "–"}.`,
+        id: "sl-" + (c.model.startsWith("A6") ? "a6" : c.model.startsWith("Tavascan") ? "tavascan" : "q4") + "-" + id8, eqKey: eqKey[id8],
+        car: (c.brand || "Audi") + " " + c.model + ", " + kr(c.km) + " km", kind: "brugt", source: (c.brand || "Audi") + " Second Life Leasing", date: (sl.fetched_at || "").slice(0, 10),
+        details: `Første reg. ${c.first_registration}, ${kr(c.km)} km. ${[c.colour, c.interior].filter(Boolean).join(", ")}. Træk: ${tow ? c.tow_bar.replace(/^Ja/, "ja") : "nej (ikke nævnt)"}. Servicedokumentation: ${c.service_documentation || "–"}. Dæk: ${c.tyres || "–"}.${c.condition_notes ? " " + c.condition_notes : ""}`,
         specs: [c.hp && c.hp + " hk", c.battery_kwh && c.battery_kwh + " kWh netto", c.range_km && c.range_km + " km WLTP", c.consumption, c.charging_ac_dc_kw && "lader " + c.charging_ac_dc_kw + " kW AC/DC", c.dc_10_80_min && "10–80 % på " + c.dc_10_80_min + " min"].filter(Boolean).join(" · "),
         udbetaling: p.udbetaling, monthly: p.monthly, months: 36, total: p.total,
         monthly_includes: "service og reparation ved normalt slid, lånebil ved service. Ikke forsikring, ejerafgift eller dæk. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
@@ -386,10 +386,10 @@ function render(d, imgs, eq, sl){
       const specs = [c.hp && c.hp + " hk", c.battery_kwh && c.battery_kwh + " kWh netto", c.range_km && c.range_km + " km WLTP", c.consumption, c.charging_ac_dc_kw && "lader " + c.charging_ac_dc_kw + " kW (AC/DC)", c.dc_10_80_min && "10–80 % på " + c.dc_10_80_min + " min"].filter(Boolean).join(" · ");
       const eqItems = (c.equipment||[]).map(x => { const m = String(x).match(/^\[(.+?)\]\s*(.*)$/); return m ? {grp: m[1], txt: m[2]} : {grp: "Udstyr", txt: x}; });
       const groups = [...new Set(eqItems.map(e => e.grp))];
-      t += `<tr><td><a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc(c.model)}</b></a><br><small class="q">${esc([c.colour, c.interior].filter(Boolean).join(" · "))}</small>${specs ? `<br><small class="q">${esc(specs)}</small>` : ""}${eqItems.length ? `<details class="eq"><summary>Udstyr (${eqItems.length} punkter)</summary>${groups.map(g => `<h4>${esc(g)}</h4><ul>${eqItems.filter(e => e.grp === g).map(e => `<li>${esc(e.txt)}</li>`).join("")}</ul>`).join("")}</details>` : ""}</td>
+      t += `<tr><td><a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc((c.brand || "Audi") + " " + c.model)}</b></a>${c.condition_report_pdf ? ` · <a href="${esc(c.condition_report_pdf)}" target="_blank" rel="noopener"><small>tilstandsrapport</small></a>` : ""}${c.condition_notes ? `<br><small class="q">${esc(c.condition_notes)}</small>` : ""}<br><small class="q">${esc([c.colour, c.interior].filter(Boolean).join(" · "))}</small>${specs ? `<br><small class="q">${esc(specs)}</small>` : ""}${eqItems.length ? `<details class="eq"><summary>Udstyr (${eqItems.length} punkter)</summary>${groups.map(g => `<h4>${esc(g)}</h4><ul>${eqItems.filter(e => e.grp === g).map(e => `<li>${esc(e.txt)}</li>`).join("")}</ul>`).join("")}</details>` : ""}</td>
         <td>${esc(c.first_registration || "")}</td><td class="num">${kr(c.km)}</td><td>${esc(c.tow_bar ?? "–")}</td><td>${esc(c.service_documentation ?? "–")}</td><td><small>${esc(c.tyres || "–")}</small></td><td class="num">${kr((c.prices||[])[0]?.udbetaling)}</td>${kms.map(k => `<td class="num">${k === 35000 ? "<b>" + pr(k) + "</b>" : pr(k)}</td>`).join("")}</tr>`;
     }
-    t += `</tbody></table><p class="notes pad">Udbetaling: ${esc(sl.udbetaling_note || "se den enkelte bil")}. Hentet ${esc(sl.fetched_at || "")} fra <a href="https://ww4.audi.dk/secondlifeleasing/" target="_blank" rel="noopener">audi.dk/secondlifeleasing</a>. ${esc(sl.notes || "")}</p>`;
+    t += `</tbody></table><p class="notes pad"><b>Audi:</b> Udbetaling: ${esc(sl.udbetaling_note || "se den enkelte bil")}. Hentet ${esc(sl.fetched_at || "")} fra <a href="https://ww4.audi.dk/secondlifeleasing/" target="_blank" rel="noopener">audi.dk/secondlifeleasing</a>. ${esc(sl.notes || "")}${sl.cupra_notes ? `<br><b>Cupra:</b> Hentet ${esc(sl.cupra_fetched_at || "")} fra <a href="https://www.cupra.dk/secondlifeleasing" target="_blank" rel="noopener">cupra.dk/secondlifeleasing</a>. ${esc(sl.cupra_notes)}` : ""}</p>`;
     document.getElementById("sl").innerHTML = t;
   } else {
     document.getElementById("sl").innerHTML = `<p class="pad">Data mangler endnu.</p>`;

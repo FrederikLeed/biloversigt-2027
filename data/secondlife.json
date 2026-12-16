@@ -103,7 +103,8 @@
     "tow_bar": "svingbart, electric release"
    },
    "tyres": "monteret sommerdæk 20\" 5 mm",
-   "inspection_date": "27-11-2026"
+   "inspection_date": "27-11-2026",
+   "brand": "Audi"
   },
   {
    "id": "3761489e-07fc-48e0-ae7b-34f5b3835f7e",
@@ -214,7 +215,8 @@
     "tow_bar": "svingbart"
    },
    "tyres": "monteret sommerdæk 20\" 5 mm",
-   "inspection_date": "02-12-2026"
+   "inspection_date": "02-12-2026",
+   "brand": "Audi"
   },
   {
    "id": "0739b366-af2a-416c-90e9-3950f8bab5a2",
@@ -318,7 +320,8 @@
     "tow_bar": "not listed"
    },
    "tyres": "monteret helårsdæk 20\" 5 mm",
-   "inspection_date": "30-11-2026"
+   "inspection_date": "30-11-2026",
+   "brand": "Audi"
   },
   {
    "id": "890fc6a2-e582-4058-93a5-a8f5c2b233c1",
@@ -418,7 +421,8 @@
    },
    "remark": "no Ekstraudstyr section on page",
    "tyres": "monteret sommerdæk 19\" 5 mm",
-   "inspection_date": "20-11-2026"
+   "inspection_date": "20-11-2026",
+   "brand": "Audi"
   },
   {
    "id": "1a7e3b6a-d691-4dc8-b75c-b5413ff42f1a",
@@ -524,7 +528,8 @@
     "other": "heated windscreen, 3-zone climate, parking climate"
    },
    "tyres": "monteret sommerdæk 19\" 5 mm; ekstra sæt vinterdæk 19\" 6–7 mm",
-   "inspection_date": "27-11-2026"
+   "inspection_date": "27-11-2026",
+   "brand": "Audi"
   },
   {
    "id": "d4e7c5ae-0cef-44a3-ba61-bda233fb95a2",
@@ -631,7 +636,8 @@
     "tow_bar": "not listed"
    },
    "tyres": "monteret sommerdæk 20\" 5 mm; ekstra sæt vinterdæk 20\" 5 mm",
-   "inspection_date": "20-10-2026"
+   "inspection_date": "20-10-2026",
+   "brand": "Audi"
   },
   {
    "id": "961e9e1f-c994-4ec4-92f1-c4b913d81a52",
@@ -734,7 +740,8 @@
     "other": "heated windscreen, 3-zone climate, parking climate"
    },
    "tyres": "monteret sommerdæk 19\" 5 mm",
-   "inspection_date": "24-11-2026"
+   "inspection_date": "24-11-2026",
+   "brand": "Audi"
   },
   {
    "id": "68757987-072f-4b8b-8aec-d26547be3f52",
@@ -840,9 +847,296 @@
    },
    "remark": "no Ekstraudstyr section on page",
    "tyres": "monteret sommerdæk 21\" 4 mm",
-   "inspection_date": "24-11-2026"
+   "inspection_date": "24-11-2026",
+   "brand": "Audi"
+  },
+  {
+   "brand": "Cupra",
+   "id": "2733c2e8-73bf-4c8c-b4c9-02057d87da51",
+   "url": "https://www.cupra.dk/secondlifeleasing/detaljer/?id=2733c2e8-73bf-4c8c-b4c9-02057d87da51",
+   "model": "Tavascan Endurance",
+   "first_registration": "12.02.2025",
+   "km": 30439,
+   "colour": "Grå Metalic Normal glans",
+   "interior": "Grå mørk Delkunstlæder",
+   "hp": 286,
+   "battery_kwh": 77,
+   "range_km": 565,
+   "consumption": "15,3 kWh/100 km",
+   "charging_ac_dc_kw": "11/135",
+   "dc_10_80_min": 28,
+   "term_months": 36,
+   "service_documentation": "Nej",
+   "tow_bar": "Ja (inkl. i prisen, type ikke oplyst)",
+   "tyres": "4 helårsdæk 19\" på alufælge, 5 mm. Ingen ekstra hjul nævnt.",
+   "condition_notes": "Tilstandsrapport 17.09.2026: revnet forkofanger (K5, forsikringsskade), ridse højre bagskærm (K3), buler i højre fordør og bagdør (K3), stenslag ved nummerplade (K3).",
+   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vNzNiZDkzMGRlYjE0ZTU3Y2YzNGQwMTZjNjY0MWUwMzYvMGEyZWY3YWEtOTg5ZS00NWI1LTg3NTAtYjdmZjQ0ZDgwZjUyXzA",
+   "prices": [
+    {
+     "km_per_year": 10000,
+     "udbetaling": 7495,
+     "monthly": 3895,
+     "total": 148315
+    },
+    {
+     "km_per_year": 15000,
+     "udbetaling": 7495,
+     "monthly": 4095,
+     "total": 155515
+    },
+    {
+     "km_per_year": 20000,
+     "udbetaling": 7495,
+     "monthly": 4295,
+     "total": 162715
+    },
+    {
+     "km_per_year": 25000,
+     "udbetaling": 7495,
+     "monthly": 4495,
+     "total": 169915
+    },
+    {
+     "km_per_year": 30000,
+     "udbetaling": 7495,
+     "monthly": 4695,
+     "total": 177115
+    },
+    {
+     "km_per_year": 35000,
+     "udbetaling": 7495,
+     "monthly": 4895,
+     "total": 184315
+    }
+   ],
+   "equipment": [
+    "[Udvalgt standardudstyr] 19\" alufælge",
+    "[Udvalgt standardudstyr] Full LED for- og baglygter med ceremoni",
+    "[Udvalgt standardudstyr] Håndfri elektrisk bagklap",
+    "[Udvalgt standardudstyr] Travel Assist 2.5 inkl. Lane keeping Assist",
+    "[Udvalgt standardudstyr] Adaptiv fartpilot inkl. fartbegrænser",
+    "[Udvalgt standardudstyr] 15\" touchscreen med navigation",
+    "[Udvalgt standardudstyr] Bakkamera",
+    "[Udvalgt standardudstyr] CUPRA multifunktionslæderrat med satellitknapper"
+   ]
+  },
+  {
+   "brand": "Cupra",
+   "id": "20f6ec77-7de1-4de8-a85c-1ee8264a9432",
+   "url": "https://www.cupra.dk/secondlifeleasing/detaljer/?id=20f6ec77-7de1-4de8-a85c-1ee8264a9432",
+   "model": "Tavascan Adrenaline",
+   "first_registration": "27.08.2025",
+   "km": 13965,
+   "colour": "Tavascan Blue Metallic Normal glans",
+   "interior": "Mørkeblå Delvis kunstlæder",
+   "hp": 286,
+   "battery_kwh": 77,
+   "range_km": 542,
+   "consumption": "16 kWh/100 km",
+   "charging_ac_dc_kw": "11/135",
+   "dc_10_80_min": 28,
+   "term_months": 36,
+   "service_documentation": "Nej",
+   "tow_bar": "Ja (inkl. i prisen, type ikke oplyst)",
+   "tyres": "4 sommerdæk 21\" på alufælge, 5 mm. Ingen ekstra hjul.",
+   "condition_notes": "Tilstandsrapport 22.09.2026: ingen skader på karrosseriet.",
+   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vNDY3ZjAzZWM2MGZkMzg1ZjMxYTMzYzlmODZmNDAxNzcvODMxMzk5YzctOTRmZS00ZWUzLThkNDYtZWM3YWM4MjM3N2JiXzA",
+   "prices": [
+    {
+     "km_per_year": 10000,
+     "udbetaling": 7495,
+     "monthly": 4195,
+     "total": 159115
+    },
+    {
+     "km_per_year": 15000,
+     "udbetaling": 7495,
+     "monthly": 4395,
+     "total": 166315
+    },
+    {
+     "km_per_year": 20000,
+     "udbetaling": 7495,
+     "monthly": 4595,
+     "total": 173515
+    },
+    {
+     "km_per_year": 25000,
+     "udbetaling": 7495,
+     "monthly": 4795,
+     "total": 180715
+    },
+    {
+     "km_per_year": 30000,
+     "udbetaling": 7495,
+     "monthly": 4995,
+     "total": 187915
+    },
+    {
+     "km_per_year": 35000,
+     "udbetaling": 7495,
+     "monthly": 5195,
+     "total": 195115
+    }
+   ],
+   "equipment": [
+    "[Udvalgt standardudstyr] 21\" alufælge",
+    "[Udvalgt standardudstyr] KESSY",
+    "[Udvalgt standardudstyr] Matrix LED lygter med ceremoni",
+    "[Udvalgt standardudstyr] Håndfri elektrisk bagklap",
+    "[Udvalgt standardudstyr] Travel Assist 2.5 inkl. Lane keeping Assist",
+    "[Udvalgt standardudstyr] Adaptiv fartpilot inkl. fartbegrænser",
+    "[Udvalgt standardudstyr] 15\" touchscreen med navigation",
+    "[Udvalgt standardudstyr] Top View Camera",
+    "[Udvalgt standardudstyr] CUPRA multifunktionslæderrat med satellitknapper",
+    "[Udvalgt standardudstyr] Opvarmet forrude"
+   ]
+  },
+  {
+   "brand": "Cupra",
+   "id": "226622a5-eeee-47e5-bcb8-882b68f7a4d4",
+   "url": "https://www.cupra.dk/secondlifeleasing/detaljer/?id=226622a5-eeee-47e5-bcb8-882b68f7a4d4",
+   "model": "Tavascan Endurance",
+   "first_registration": "30.01.2025",
+   "km": 27188,
+   "colour": "Blå Metallic Normal glans",
+   "interior": "Sort Delvis kunstlæder",
+   "hp": 286,
+   "battery_kwh": 77,
+   "range_km": 565,
+   "consumption": "15,3 kWh/100 km",
+   "charging_ac_dc_kw": "11/135",
+   "dc_10_80_min": 28,
+   "term_months": 36,
+   "service_documentation": "Nej",
+   "tow_bar": "Ja (inkl. i prisen, type ikke oplyst)",
+   "tyres": "4 sommerdæk 19\" på alufælge, 6 mm. Ingen ekstra hjul.",
+   "condition_notes": "Tilstandsrapport 07.09.2026: ingen skader på karrosseriet.",
+   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vNTI5YmFiYzFjNWNiOWUwMTc4OTlmZGY3ZTYzYWE2ODAvYjU4ZWZlOTMtMTMyYi00NWRhLWEwNDItODdiMjlkN2U3ZGQ5XzA",
+   "prices": [
+    {
+     "km_per_year": 10000,
+     "udbetaling": 7495,
+     "monthly": 3895,
+     "total": 148315
+    },
+    {
+     "km_per_year": 15000,
+     "udbetaling": 7495,
+     "monthly": 4095,
+     "total": 155515
+    },
+    {
+     "km_per_year": 20000,
+     "udbetaling": 7495,
+     "monthly": 4295,
+     "total": 162715
+    },
+    {
+     "km_per_year": 25000,
+     "udbetaling": 7495,
+     "monthly": 4495,
+     "total": 169915
+    },
+    {
+     "km_per_year": 30000,
+     "udbetaling": 7495,
+     "monthly": 4695,
+     "total": 177115
+    },
+    {
+     "km_per_year": 35000,
+     "udbetaling": 7495,
+     "monthly": 4895,
+     "total": 184315
+    }
+   ],
+   "equipment": [
+    "[Udvalgt standardudstyr] 19\" alufælge",
+    "[Udvalgt standardudstyr] Full LED for- og baglygter med ceremoni",
+    "[Udvalgt standardudstyr] Håndfri elektrisk bagklap",
+    "[Udvalgt standardudstyr] Travel Assist 2.5 inkl. Lane keeping Assist",
+    "[Udvalgt standardudstyr] Adaptiv fartpilot inkl. fartbegrænser",
+    "[Udvalgt standardudstyr] 15\" touchscreen med navigation",
+    "[Udvalgt standardudstyr] Bakkamera",
+    "[Udvalgt standardudstyr] CUPRA multifunktionslæderrat med satellitknapper"
+   ]
+  },
+  {
+   "brand": "Cupra",
+   "id": "b5de1280-bb1d-4996-a0f1-954ccd322267",
+   "url": "https://www.cupra.dk/secondlifeleasing/detaljer/?id=b5de1280-bb1d-4996-a0f1-954ccd322267",
+   "model": "Tavascan Adrenaline",
+   "first_registration": "30.10.2025",
+   "km": 36773,
+   "colour": "Blå mørk Metallic Normal glans",
+   "interior": "Blå mørk Delkunstlæder",
+   "hp": 286,
+   "battery_kwh": 77,
+   "range_km": 542,
+   "consumption": "16 kWh/100 km",
+   "charging_ac_dc_kw": "11/135",
+   "dc_10_80_min": 28,
+   "term_months": 36,
+   "service_documentation": "Nej",
+   "tow_bar": "Ja (inkl. i prisen, type ikke oplyst)",
+   "tyres": "4 sommerdæk 21\" på alufælge, 5 mm. Ingen ekstra hjul.",
+   "condition_notes": "Tilstandsrapport 30.10.2026: ingen skader på karrosseriet.",
+   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vNDBjMWE1ZTUxNjRkOTFkMmQ4ODljODI0ZDM3MzJjM2YvZWEyOTQ3NGEtZjIxYS00YTNjLWI0NGYtMjI1M2Q2MWYxODMwXzA",
+   "prices": [
+    {
+     "km_per_year": 10000,
+     "udbetaling": 7495,
+     "monthly": 4195,
+     "total": 159115
+    },
+    {
+     "km_per_year": 15000,
+     "udbetaling": 7495,
+     "monthly": 4395,
+     "total": 166315
+    },
+    {
+     "km_per_year": 20000,
+     "udbetaling": 7495,
+     "monthly": 4595,
+     "total": 173515
+    },
+    {
+     "km_per_year": 25000,
+     "udbetaling": 7495,
+     "monthly": 4795,
+     "total": 180715
+    },
+    {
+     "km_per_year": 30000,
+     "udbetaling": 7495,
+     "monthly": 4995,
+     "total": 187915
+    },
+    {
+     "km_per_year": 35000,
+     "udbetaling": 7495,
+     "monthly": 5195,
+     "total": 195115
+    }
+   ],
+   "equipment": [
+    "[Udvalgt standardudstyr] 21\" alufælge",
+    "[Udvalgt standardudstyr] KESSY",
+    "[Udvalgt standardudstyr] Matrix LED lygter med ceremoni",
+    "[Udvalgt standardudstyr] Håndfri elektrisk bagklap",
+    "[Udvalgt standardudstyr] Travel Assist 2.5 inkl. Lane keeping Assist",
+    "[Udvalgt standardudstyr] Adaptiv fartpilot inkl. fartbegrænser",
+    "[Udvalgt standardudstyr] 15\" touchscreen med navigation",
+    "[Udvalgt standardudstyr] Top View Camera",
+    "[Udvalgt standardudstyr] CUPRA multifunktionslæderrat med satellitknapper",
+    "[Udvalgt standardudstyr] Opvarmet forrude"
+   ]
   }
  ],
  "notes": "Detaljesiderne viser kun en kort udstyrsliste; at noget mangler på listen betyder ikke, at bilen ikke har det. Farve, interiør, servicehistorik og dæk er fra bilernes tilstandsrapporter (Autorola/Applus, inspiceret 10–11/2026). Ydelsen dækker service og reparation ved normalt slid, ikke forsikring, ejerafgift og dæk. Ved hver 5.000 km ekstra pr. år stiger ydelsen med 200 kr./md. (Q4) og 300 kr./md. (A6). Afleveringsgebyr 600 kr.",
- "udbetaling_note": "9.995 kr. for Q4, 24.995 kr. for A6, uanset km"
+ "udbetaling_note": "9.995 kr. for Q4, 24.995 kr. for A6, uanset km",
+ "cupra_fetched_at": "2026-12-16T12:44Z",
+ "cupra_notes": "cupra.dk/secondlifeleasing havde 13 biler (11 Tavascan, 2 Born). Kun 4 har mærket 'Anhængertræk inkl. i prisen'; for de 9 andre er træk ikke nævnt. Udbetaling ('førstegangsydelse') 7.495 kr. for Tavascan. Service og reparation er med; forsikring, ejerafgift og dæk er ikke. Ingen Clever. Alle tilstandsrapporter siger servicedokumentation: nej. Detaljesiderne viser kun et kort udvalg af standardudstyr."
 }
