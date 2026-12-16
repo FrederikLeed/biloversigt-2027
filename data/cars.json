@@ -187,8 +187,8 @@
    "real_monthly": 7078,
    "real_note": "Totalpris inkl. udbetaling, forsikring og tilbagelevering.",
    "status": "aktuel",
-   "clever_months": 12,
-   "clever_note": "Cupra-kampagne: 1 års Clever One + installation af ladeboks ved bestilling 6.11.2026–31.01.2027. Ikke nævnt i selve tilbuddet – bekræft hos forhandleren.",
+   "clever_months": 0,
+   "clever_note": "Cupras Clever-kampagne gælder ikke privatleasing (sælgeren hos Uggerhøj, 16.12).",
    "breakdown": {
     "insurance": 555,
     "ejer": 76.67
@@ -296,14 +296,14 @@
   "Brugt Tavascan Adrenaline via Cupra Second Life er nu den billigste bil med træk: ca. 7.107 kr./md. inkl. strøm og kasko-skøn. De to biler har 13.965 og 36.773 km og ingen skader i tilstandsrapporten. Ulemper: mindst benplads bag (890 mm), ingen servicedokumentation, kun sommerdæk og ingen oplysning om trækkets type.",
   "Med strøm (Clever 1.000 kr./md.) er Q6 klart ude: ca. 13.000 kr./md. Enyaq RS ligger også over budgettet.",
   "Ny Q4 slår Enyaq: næsten samme udstyr, ca. 900 kr./md. billigere, men 48 mdr. binding.",
-  "Tavascan Adrenaline (tilbud 16.12) er nu den billigste nye bil med træk: ca. 7.828 kr./md. inkl. strøm. Det er ca. 1.600 kr. under ny Q4 og ca. 720 kr. over en brugt Tavascan Adrenaline, og den har mere udstyr (HUD, Matrix, 360°, Sennheiser, panorama). Ulemperne er mindst benplads bag på listen (890 mm), ingen langtidsdata, 39.995 kr. i udbetaling og 48 mdr. binding (kan opsiges efter 11 mdr.)."
+  "Tavascan Adrenaline (tilbud 16.12) er nu den billigste nye bil med træk: ca. 8.078 kr./md. inkl. strøm. Det er ca. 1.350 kr. under ny Q4 og ca. 970 kr. over en brugt Tavascan Adrenaline, og den har mere udstyr (HUD, Matrix, 360°, Sennheiser, panorama). Ulemperne er mindst benplads bag på listen (890 mm), ingen langtidsdata, 39.995 kr. i udbetaling og 48 mdr. binding (kan opsiges efter 11 mdr.)."
  ],
  "secondlife": null,
  "equipment": null,
  "news": [
   "Billigst med træk: brugt Cupra Tavascan Adrenaline via Cupra Second Life. Ca. 7.107 kr./md. inkl. strøm, 7.495 kr. i udbetaling, 36 mdr. (Endurance er fravalgt.)",
-  "Nyt tilbud på en ny Cupra Tavascan Adrenaline fra Uggerhøj: ca. 7.828 kr./md. inkl. strøm over 48 mdr. Gælder til ca. 26.12.",
+  "Nyt tilbud på en ny Cupra Tavascan Adrenaline fra Uggerhøj: ca. 8.078 kr./md. inkl. strøm over 48 mdr. Gælder til ca. 26.12.",
   "Kun biler med træk er med. Brugte Audi via Second Life: Q4 Ultra og A6 Avant.",
-  "Strøm er regnet med som 1.000 kr./md. (Clever) på alle biler. Kun den nye Tavascan har Clever gratis (12 mdr.)."
+  "Strøm er regnet med som 1.000 kr./md. (Clever) på alle biler. Cupras Clever-kampagne gælder ikke leasing, så ingen biler har gratis strøm lige nu."
  ]
 }
