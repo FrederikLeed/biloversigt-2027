@@ -152,7 +152,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
 
 <main class="wrap">
   <section id="nyt">
-    <h2>Nyt 15.12</h2>
+    <h2 id="news-h">Nyt</h2>
     <div class="card pad"><ul class="plain" id="news"></ul></div>
   </section>
 
@@ -406,6 +406,7 @@ function render(d, imgs, eq, sl){
   document.getElementById("spacenote").textContent = d.space_notes;
 
   document.getElementById("news").innerHTML = (d.news||[]).map(x => `<li>${esc(x)}</li>`).join("");
+  if (d.updated) { const [y,m,dd] = d.updated.split("-"); document.getElementById("news-h").textContent = `Nyt pr. ${+dd}.${+m}.${y}`; }
   document.getElementById("rel").innerHTML = d.reliability.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("assess").innerHTML = d.assessment.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("method").innerHTML = `<p><b>${esc(A.formula)}.</b></p><ul class="plain">
