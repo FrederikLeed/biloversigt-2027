@@ -173,26 +173,6 @@
    }
   },
   {
-   "id": "id7",
-   "car": "VW ID.7 Tourer Style S",
-   "kind": "ny",
-   "source": "Pendlerleasing (listepris)",
-   "date": "2026-11",
-   "details": "48 mdr., 40.000 km/år, ikke forsikring. VW tilbyder ikke selv privatleasing af ID.7 Tourer (volkswagen.dk 15.12.2026). Listepris Style S 514.995 kr.",
-   "udbetaling": 60000,
-   "monthly": 5895,
-   "months": 48,
-   "real_monthly": 7145,
-   "real_note": "+ kasko",
-   "status": "vejledende",
-   "clever_months": 0,
-   "breakdown": {
-    "insurance": null,
-    "partial": true,
-    "ejer": 0
-   }
-  },
-  {
    "id": "tavascan",
    "car": "Cupra Tavascan Adrenaline 286 hk",
    "kind": "ny",
@@ -288,13 +268,6 @@
    "test": "hoved ca. 1,90 m (sedan)"
   },
   {
-   "car": "VW ID.7 Tourer",
-   "length": 4961,
-   "wheelbase": 2971,
-   "boot": "605 l",
-   "test": "ben over 2,20 m, hoved knap 1,95 m"
-  },
-  {
    "car": "Audi Q6",
    "length": 4771,
    "wheelbase": 2899,
@@ -316,7 +289,7 @@
  "reliability": [
   "ADAC Pannenstatistik 2026: Q4, GLB og Enyaq er blandt de bedste i mellemklassen.",
   "TÜV-Report 2026: Q4 har ca. 4 % mangler og er nr. 2 blandt elbiler. Enyaq ligger svagere end Q4.",
-  "Ingen langtidsdata endnu: G9, Zeekr 7X, Tavascan, ID.7 Tourer, ny GLB, Q6/SQ6.",
+  "Ingen langtidsdata endnu: G9, Zeekr 7X, Tavascan, ny GLB, Q6/SQ6.",
   "Garanti: Skoda- og Cupra-tilbuddene 5 år/150.000 km. Audi-tilbuddene nævner ingen garanti."
  ],
  "assessment": [
@@ -331,7 +304,6 @@
   "Billigst med træk: brugt Cupra Tavascan Adrenaline via Cupra Second Life. Ca. 7.107 kr./md. inkl. strøm, 7.495 kr. i udbetaling, 36 mdr. (Endurance er fravalgt.)",
   "Nyt tilbud på en ny Cupra Tavascan Adrenaline fra Uggerhøj: ca. 7.828 kr./md. inkl. strøm over 48 mdr. Gælder til ca. 26.12.",
   "Kun biler med træk er med. Brugte Audi via Second Life: Q4 Ultra og A6 Avant.",
-  "Strøm er regnet med som 1.000 kr./md. (Clever) på alle biler. Kun den nye Tavascan har Clever gratis (12 mdr.).",
-  "VW ID.7 Tourer: VW leaser den ikke selv privat, men det kan Pendlerleasing (vejledende listepris, 60.000 kr. i udbetaling, ikke opdateret)."
+  "Strøm er regnet med som 1.000 kr./md. (Clever) på alle biler. Kun den nye Tavascan har Clever gratis (12 mdr.)."
  ]
 }
