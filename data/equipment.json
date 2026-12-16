@@ -2341,10 +2341,10 @@
   },
   {
    "key": "tavascan",
-   "short": "Tavascan Endurance",
-   "name": "CUPRA Tavascan Endurance",
-   "version": "Tavascan Endurance 286 hk, baghjulstræk",
-   "price": 334090,
+   "short": "Tavascan Adrenaline",
+   "name": "CUPRA Tavascan Adrenaline",
+   "version": "Tavascan Adrenaline 286 hk (tilbud 16.12)",
+   "price": 364090,
    "battery_kwh": 77,
    "range_wltp_km": 542,
    "power_hk": 286,
@@ -2352,22 +2352,22 @@
    "boot_l": 540,
    "key_features": {
     "varme_rat": true,
-    "varme_bagsaeder": false,
-    "el_saeder_memory": false,
+    "varme_bagsaeder": true,
+    "el_saeder_memory": true,
     "ventilation_saeder": false,
     "massage": false,
-    "hud": false,
-    "matrix_led": false,
-    "kamera_360": false,
+    "hud": true,
+    "matrix_led": true,
+    "kamera_360": true,
     "adaptiv_fartpilot": true,
     "parkeringsassistent": "Intelligent Park Assist std",
     "varmepumpe": true,
-    "panorama": false,
-    "lydanlaeg": "Standardanlæg (antal højttalere ikke angivet)",
+    "panorama": true,
+    "lydanlaeg": "Sennheiser 12 højttalere",
     "el_bagklap": true,
     "keyless": true,
-    "traek_kg": 1000,
-    "faelge_tommer": 19
+    "traek_kg": "1000 (svingbart, eftermonteret i tilbuddet)",
+    "faelge_tommer": 21
    },
    "equipment": {
     "Komfort": [
@@ -2417,17 +2417,24 @@
       "price": null
      },
      {
-      "item": "Forberedelse til anhængertræk",
+      "item": "Anhængertræk med svingbar kugle (eftermonteret i tilbuddet)",
       "standard": true,
       "price": null
      },
      {
-      "item": "Panoramaglastag (findes ikke på denne version)",
-      "standard": null
+      "item": "Panoramaglastag (Adrenaline)",
+      "standard": true,
+      "price": null
      },
      {
-      "item": "Adaptiv undervogn (findes ikke på denne version)",
-      "standard": null
+      "item": "Adaptiv undervogn (Adrenaline)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vinterpakke (i tilbuddet)",
+      "standard": true,
+      "price": null
      }
     ],
     "Klima og varme": [
@@ -2457,8 +2464,9 @@
       "price": null
      },
      {
-      "item": "Varme i bagsæder (findes ikke på denne version)",
-      "standard": null
+      "item": "Varme i bagsæder (Adrenaline)",
+      "standard": true,
+      "price": null
      }
     ],
     "Sæder": [
@@ -2468,8 +2476,9 @@
       "price": null
      },
      {
-      "item": "Elektriske forsæder med memory (findes ikke på denne version)",
-      "standard": null
+      "item": "Elektriske forsæder med memory (Adrenaline)",
+      "standard": true,
+      "price": null
      }
     ],
     "Lys": [
@@ -2484,8 +2493,9 @@
       "price": null
      },
      {
-      "item": "Matrix LED (findes ikke på denne version)",
-      "standard": null
+      "item": "Matrix LED (Adrenaline)",
+      "standard": true,
+      "price": null
      }
     ],
     "Førerassistance": [
@@ -2555,8 +2565,9 @@
       "price": null
      },
      {
-      "item": "Top View 360°-kamera (findes ikke på denne version)",
-      "standard": null
+      "item": "Top View 360°-kamera (Adrenaline)",
+      "standard": true,
+      "price": null
      }
     ],
     "Infotainment og lyd": [
@@ -2596,17 +2607,19 @@
       "price": null
      },
      {
-      "item": "AR Head-up Display (findes ikke på denne version)",
-      "standard": null
+      "item": "AR Head-up Display (Adrenaline)",
+      "standard": true,
+      "price": null
      },
      {
-      "item": "Sennheiser 12-højttaler lyd (findes ikke på denne version)",
-      "standard": null
+      "item": "Sennheiser 12-højttaler lyd (Adrenaline)",
+      "standard": true,
+      "price": null
      }
     ],
     "Udvendig": [
      {
-      "item": "19\" letmetalfælge",
+      "item": "21\" letmetalfælge (Adrenaline)",
       "standard": true,
       "price": null
      },
@@ -2616,9 +2629,9 @@
       "price": null
      },
      {
-      "item": "Lakfarver",
-      "standard": false,
-      "price": 6500
+      "item": "Century Bronze Matt (i tilbuddet, pris indregnet)",
+      "standard": true,
+      "price": null
      }
     ],
     "Opladning": [
@@ -2645,7 +2658,7 @@
     "https://www.cupra.dk/prisliste/tavascan/standardudstyr/",
     "https://ev-database.org/car/3609/CUPRA-Tavascan-210-kW---77-kWh-Endurance"
    ],
-   "notes": "Den danske prisliste (PDF og web) har en tom ekstraudstyrsside – der er ingen tilvalgspakker/-priser offentliggjort for Tavascan, så 'ikke_muligt' betyder 'ikke std. og ikke fundet som tilvalg'. Trækvægt 1.000 kg og bagagerum 540 l fra EV Database. Opgradering til Adrenaline (364.090 kr.) giver HUD, Matrix, 360°, Sennheiser, panorama, el-sæder m. memory, varme bag, adaptiv undervogn og 21\"."
+   "notes": "Udstyr: Adrenaline-niveau ifølge Cupras prisliste (HUD, Matrix, 360°, Sennheiser, panorama, el-sæder m. memory, varme bag, adaptiv undervogn, 21\") + det, der står i tilbuddet 16.12. Tilbuddets egen udstyrsliste er kort (mest styrekoder), så tjek den endelige ordrebekræftelse. Trækvægt 1.000 kg er EV Databases tal for Endurance."
   }
  ]
 }

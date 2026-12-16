@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "assumptions": {
   "km_per_year": 35000,
   "budget_per_month": 10000,
@@ -216,23 +216,24 @@
   },
   {
    "id": "tavascan",
-   "car": "Cupra Tavascan Endurance",
+   "car": "Cupra Tavascan Adrenaline 286 hk",
    "kind": "ny",
-   "source": "Fremskrevet fra 10–20.000 km",
-   "date": "2026-11",
-   "details": "48 mdr. Skøn.",
+   "source": "Uggerhøj Aalborg, tilbud 16.12.2026 (gælder 10 dage)",
+   "date": "2026-12-16",
+   "details": "Century Bronze Matt, Vinterpakke. Eftermonteret: svingbart træk, måtter, sikkerhedskit, bagagerumsbakke, el. P-skive, lakforsegling. 35.000 km/år, 140.000 km i alt; overkørte km 1 kr., underkørte 0,50 kr. (maks. 10.000). Tilbagelevering 600 kr. Kan opsiges efter 11 mdr.",
    "udbetaling": 39995,
-   "monthly": 4145,
+   "monthly": 6155.75,
+   "monthly_includes": "forsikring 555 kr. (SEAT forsikring Premium via Alm. Brand, selvrisiko 5.000), service og reparation, lånebil ved service, vejhjælp.",
    "months": 48,
-   "real_monthly": 4980,
-   "real_note": "+ forsikring (skøn)",
-   "status": "skøn",
+   "total": 336071,
+   "real_monthly": 7078,
+   "real_note": "Totalpris inkl. udbetaling, forsikring og tilbagelevering.",
+   "status": "aktuel",
    "clever_months": 12,
-   "clever_note": "Cupra-kampagne: 1 års Clever One + installation af ladeboks ved bestilling 6.11.2026–31.01.2027",
+   "clever_note": "Cupra-kampagne: 1 års Clever One + installation af ladeboks ved bestilling 6.11.2026–31.01.2027. Ikke nævnt i selve tilbuddet – bekræft hos forhandleren.",
    "breakdown": {
-    "insurance": null,
-    "partial": true,
-    "ejer": 0
+    "insurance": 555,
+    "ejer": 76.67
    }
   },
   {
@@ -348,6 +349,7 @@
  "secondlife": null,
  "equipment": null,
  "news": [
+  "Nyt 16.12: Rigtigt tilbud på Cupra Tavascan Adrenaline med svingbart træk: 39.995 kr. i udbetaling + 6.155,75 kr./md. inkl. forsikring i 48 mdr., 35.000 km/år. Det giver ca. 7.078 kr./md. inkl. ejerafgift og ca. 7.828 kr. inkl. strøm (Clever gratis i 12 mdr.). Tilbuddet gælder 10 dage.",
   "Strøm er med i alle priser: Clever 1.000 kr./md. Lige nu er Clever kun inkluderet hos Cupra (Tavascan, 12 mdr. ved bestilling senest 31.01.2027), hvilket sparer ca. 250 kr./md. over 48 mdr. VW, Audi og Skoda kan få lignende kampagner i januar. Det er ikke bekræftet.",
   "Audi Second Life Leasing: kun de 3 biler med træk er med, alle ved 35.000 km og med Audis udstyrsliste, data fra tilstandsrapporten og et link: Q4 Progress 12/2024, Q4 Ultra og A6 Avant Ultra performance. De 5 andre har ikke træk. Listen er tjekket igen 15.12 og er uændret.",
   "Den brugte Q4 Progress fra 12/2024 har Winter selection (rattvarme, 3-zoners klima) og ekstra vinterhjul 6–7 mm. Servicedokumentation: ja, sidste service 2026/12 ved 35.932 km.",
