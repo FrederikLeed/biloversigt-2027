@@ -53,7 +53,8 @@ h2{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
 #chart{position:relative}
 .bars{display:grid;gap:6px}
 .bar-row{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:12px;align-items:center;font-size:14px}
-.bar-row .name{color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar-row .name{color:var(--text);line-height:1.25;overflow-wrap:anywhere}
+#chart .bar-row .name small{display:block;margin-top:1px}
 .bar-row .name small{color:var(--text-3)}
 .track{position:relative;height:26px}
 .bar{position:absolute;left:0;top:3px;height:20px;background:var(--accent);border-radius:0 4px 4px 0;transition:opacity .15s}
@@ -128,7 +129,7 @@ tr:hover td{background:var(--accent-soft)}
 ul.plain{margin:0;padding-left:18px}
 ul.plain li{margin:4px 0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:760px){.two{grid-template-columns:1fr}.bar-row,.axis{grid-template-columns:110px 1fr}
+@media (max-width:760px){.two{grid-template-columns:1fr}.bar-row,.axis{grid-template-columns:130px 1fr}
   #chart .track,#chart .axis .ticks{margin-right:46px} #chart .flag{display:none} #chart .bar-val{font-size:12px;padding:0 3px}
   .axis .ticks span:nth-child(even){display:none} .budget span{display:none} .bar-row .name small{display:block}}
 footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
