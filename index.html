@@ -161,7 +161,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
 
   <section id="pris">
     <h2>Reel pris pr. måned</h2>
-    <p class="sub">Aktuelle tilbud ved 35.000 km/år, alt inkl.: ydelse, forsikring, ejerafgift og strøm (Clever 1.000 kr./md., medmindre tilbuddet inkluderer Clever).</p>
+    <p class="sub">Aktuelle tilbud ved 35.000 km/år, i alt pr. måned: ydelse, forsikring, ejerafgift + strøm. Strøm er ikke med i nogen af tilbuddene; den er lagt oveni som 1.000 kr./md. til Clever, som du betaler selv.</p>
     <div class="card pad" id="chart"></div>
   </section>
 
@@ -282,8 +282,8 @@ function render(d, imgs, eq, sl){
   const cheapest = [...cur].filter(o => !o.no_tow).sort((a,b) => a.real_monthly - b.real_monthly)[0];
   if (imgs.hero) document.getElementById("herobg").style.backgroundImage = `url("${imgs.hero.url}")`;
   document.getElementById("kpis").innerHTML = [
-    [kr(cheapest.real_monthly) + " kr.", "Billigste med træk, pr. md. inkl. strøm (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
-    [under.length + " af " + cur.length, "Aktuelle tilbud under budget (10.000 kr./md. inkl. strøm)"],
+    [kr(cheapest.real_monthly) + " kr.", "Billigste med træk, i alt pr. md. med strøm (" + cheapest.car.replace(/ e-tron| Long Range/g,"") + ", " + cheapest.kind + ")"],
+    [under.length + " af " + cur.length, "Aktuelle tilbud under budget (10.000 kr./md. i alt med strøm)"],
     [kr(A.km_per_year) + " km", "Kørsel pr. år, mere end 90 % hjemmeladning"],
     [d.updated.split("-").reverse().join("."), "Senest opdateret"],
   ].map(([v,l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
@@ -343,7 +343,7 @@ function render(d, imgs, eq, sl){
       <div class="body">
         <h3>${esc(o.car)}</h3>
         <div class="src">${esc(o.source)} · ${esc(o.date)}</div>
-        <div class="price"><span class="big">${kr(o.real_monthly)}</span><span class="unit">kr./md. inkl. strøm · ${split(o)}${o.real_note ? " · " + esc(o.real_note) : ""}${over ? " · <b>over budget</b>" : ""}</span></div>
+        <div class="price"><span class="big">${kr(o.real_monthly)}</span><span class="unit">kr./md. i alt med strøm (betales selv) · ${split(o)}${o.real_note ? " · " + esc(o.real_note) : ""}${over ? " · <b>over budget</b>" : ""}</span></div>
         <div class="facts">
           <div><span>Udbetaling</span><b>${kr(o.udbetaling)}</b></div>
           <div><span>Ydelse/md.</span><b>${kr(o.monthly)}</b></div>
@@ -418,7 +418,7 @@ function render(d, imgs, eq, sl){
     <li>Tilbud med 36 og 48 måneders løbetid sammenlignes på reel pris pr. måned.</li>
     <li>${esc(A.strom_note)}</li></ul>`;
 
-  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">I alt/md. inkl. strøm</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b><br><small class="q">${o.real_monthly ? split(o) : ""}</small>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td></tr>`).join("")}</tbody></table>`;
+  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">I alt/md. med strøm</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b><br><small class="q">${o.real_monthly ? split(o) : ""}</small>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td></tr>`).join("")}</tbody></table>`;
 
   const credits = Object.values(imgs).filter(i => i && i.page);
   document.getElementById("foot").innerHTML = `Privat oversigt, opdateret ${esc(d.updated)}. Priserne er fra tilbud og skærmbilleder og er ikke bindende. Fotos fra Wikimedia Commons under fri licens: ${[...new Map(credits.map(c => [c.page, c])).values()].map(c => `<a href="${c.page}" target="_blank" rel="noopener">${esc(c.credit)}</a>${c.license ? " (" + esc(c.license) + ")" : ""}`).join(", ") || "–"}.`;
