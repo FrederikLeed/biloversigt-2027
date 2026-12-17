@@ -353,8 +353,8 @@ function render(d, imgs, eq, sl){
         ${chips ? `<div class="chips">${chips}</div>` : ""}
         ${o.specs ? `<div class="details">${esc(o.specs)}</div>` : ""}
         ${o.sl_url ? `<div class="details"><a href="${esc(o.sl_url)}" target="_blank" rel="noopener">Se bilen hos Audi</a>${o.sl_report ? ` · <a href="${esc(o.sl_report)}" target="_blank" rel="noopener">Tilstandsrapport (PDF)</a>` : ""}</div>` : ""}
-        ${slList ? `<details class="eq" open><summary>Bilens udstyr ifølge Audi (${slItems.length} punkter)</summary>${slList}<p class="notes">Audis liste er kort og udvalgt. At noget ikke står her, betyder ikke, at bilen ikke har det.</p></details>` : ""}
-        ${eqList && !(o.sl_url && slList) ? `<details class="eq"><summary>${o.sl_url ? "Udstyrsniveau generelt" : "Udstyr"} (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
+        ${slList && !e ? `<details class="eq" open><summary>Bilens udstyr ifølge ${esc(o.source.split(" ")[0])} (${slItems.length} punkter)</summary>${slList}<p class="notes">Listen er kort og udvalgt. At noget ikke står her, betyder ikke, at bilen ikke har det.</p></details>` : ""}
+        ${eqList ? `<details class="eq"${o.sl_url ? " open" : ""}><summary>${o.sl_url ? "Udstyr: niveau + bilens egen liste" : "Udstyr"} (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
       </div></article>`;
   }).join("");
 

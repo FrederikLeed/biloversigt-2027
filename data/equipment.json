@@ -51,6 +51,10 @@
    "Panorama-/glastag"
   ],
   [
+   "luftundervogn",
+   "Luftundervogn"
+  ],
+  [
    "lydanlaeg",
    "Lydanlæg"
   ],
@@ -86,24 +90,139 @@
    "key_features": {
     "varme_rat": "standard på bilen (Vinterklimapakke)",
     "varme_bagsaeder": "standard på bilen (Vinterklimapakke)",
-    "el_saeder_memory": "ikke på bilens liste",
+    "el_saeder_memory": "standard (Progress plus: el-forsæder, memory i førersæde)",
     "ventilation_saeder": "ikke på bilens liste",
     "massage": "ikke på bilens liste",
     "hud": "ikke på bilens liste",
-    "matrix_led": "ikke på bilens liste (har LED-forlygter plus)",
+    "matrix_led": "uklart: Audi DK siger Matrix LED for niveauet, bilens liste siger 'LED-forlygter plus'",
     "kamera_360": "standard (Omgivelseskameraer)",
     "adaptiv_fartpilot": "standard (Adaptiv kørselsassistent plus)",
     "parkeringsassistent": "standard (Parkeringsassistent plus)",
-    "varmepumpe": "ikke på bilens liste",
+    "varmepumpe": "standard (Progress plus)",
     "panorama": "ikke på bilens liste",
     "lydanlaeg": "ikke på bilens liste",
     "el_bagklap": "ikke på bilens liste",
-    "keyless": "standard (Komfortnøgle)",
-    "traek_kg": "svingbart, inkl. i prisen (trækvægt ikke oplyst)",
-    "faelge_tommer": 20
+    "keyless": "standard (komfortnøgle + digital nøgle)",
+    "traek_kg": "2.100 (svingbart, inkl. i prisen)",
+    "faelge_tommer": 20,
+    "luftundervogn": "standard (Ultra)"
    },
    "equipment": {
-    "Udvalgt standardudstyr (Audi)": [
+    "Standard for Progress plus (Audi Danmark)": [
+     {
+      "item": "Lysende Audi-ringe bagpå",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Matrix LED-forlygter med digitale lyssignaturer",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "19\" fælge",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Dynamisk undervogn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "e-tron sportslyd",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Akustikglas i forrude og fordøre",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "2. AC-ladetilslutning og elektrisk ladeklap",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forberedt til anhængertræk (2.100 kg tilladt anhængervægt)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "3-zoners komfortklimaanlæg",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "El-forsæder med memory i førersædet og sidespejle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Interiør i kunstlæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Nøglefri adgang (komfortnøgle) og digital nøgle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "MMI experience plus med navigation og passagerskærm",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Alle assistentsystemer: adaptiv kørselsassistent plus, trafikskiltegenkendelse, vognbaneskift- og udstigningsadvarsel, tværgående trafik bag, drejeassistent, omgivelseskameraer",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Ultra lægger oveni (Audi Danmark, +70.000 kr. som ny)": [
+     {
+      "item": "Digitale OLED-baglygter",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Adaptiv luftundervogn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line-eksteriør og -interiør",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "20\" fælge",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektrisk lukkehjælp til døre (soft close)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Elektrisk justerbart rat",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "\"m.m.\" (resten er ikke nævnt i pressemeddelelsen)",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Bilens egen liste – Udvalgt standardudstyr (Audi)": [
      {
       "item": "2. AC-ladetilslutning",
       "standard": true,
@@ -170,7 +289,7 @@
       "price": null
      }
     ],
-    "Ekstraudstyr på bilen": [
+    "Bilens egen liste – Ekstraudstyr på bilen": [
      {
       "item": "Sort eksteriørpakke",
       "standard": true,
@@ -204,9 +323,10 @@
     ]
    },
    "source": [
-    "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=3761489e-07fc-48e0-ae7b-34f5b3835f7e"
+    "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=3761489e-07fc-48e0-ae7b-34f5b3835f7e",
+    "https://www.mynewsdesk.com/dk/audi-danmark/pressreleases/elektrisk-audi-a6-e-tron-til-attraktiv-pris-3340942"
    ],
-   "notes": "Fra Audi Second Life-siden ('Udvalgt standardudstyr' + 'Ekstraudstyr'). Audi viser kun et udvalg, så 'ikke på bilens liste' betyder ikke nødvendigvis, at bilen mangler det."
+   "notes": "Udstyrsniveau fra Audi Danmarks pressemeddelelse 5.9.2024 (Progress plus som basis; Ultra lægger OLED, luftundervogn, S line, 20\", soft close og el-rat oveni). Bilens egen liste er fra Audi Second Life. Pressemeddelelsen nævner Matrix LED, men bilens liste siger 'LED-forlygter plus' – tjek ved fremvisning. HUD, panoramatag, el-bagklap og lydanlæg er ikke nævnt nogen af stederne."
   },
   {
    "key": "a6-progressplus-brugt",
@@ -222,24 +342,102 @@
    "key_features": {
     "varme_rat": "standard på bilen (Vinterklimapakke)",
     "varme_bagsaeder": "standard på bilen (Vinterklimapakke)",
-    "el_saeder_memory": "ikke på bilens liste",
+    "el_saeder_memory": "standard (Progress plus: el-forsæder, memory i førersæde)",
     "ventilation_saeder": "ikke på bilens liste",
     "massage": "ikke på bilens liste",
     "hud": "ikke på bilens liste",
-    "matrix_led": "ikke på bilens liste (har LED-forlygter plus)",
+    "matrix_led": "uklart: Audi DK siger Matrix LED for niveauet, bilens liste siger 'LED-forlygter plus'",
     "kamera_360": "standard (Omgivelseskameraer)",
     "adaptiv_fartpilot": "standard (Adaptiv kørselsassistent plus)",
     "parkeringsassistent": "standard (Parkeringsassistent plus)",
-    "varmepumpe": "ikke på bilens liste",
+    "varmepumpe": "standard (Progress plus)",
     "panorama": "ikke på bilens liste",
     "lydanlaeg": "ikke på bilens liste",
     "el_bagklap": "ikke på bilens liste",
-    "keyless": "standard (Komfortnøgle)",
-    "traek_kg": "svingbart, inkl. i prisen (trækvægt ikke oplyst)",
-    "faelge_tommer": "19 (Audi-siden) / 20 (rapporten)"
+    "keyless": "standard (komfortnøgle + digital nøgle)",
+    "traek_kg": "2.100 (svingbart, inkl. i prisen)",
+    "faelge_tommer": "19 (Audi-siden) / 20 (rapporten)",
+    "luftundervogn": "ikke på bilens liste (Ultra-udstyr)"
    },
    "equipment": {
-    "Udvalgt standardudstyr (Audi)": [
+    "Standard for Progress plus (Audi Danmark)": [
+     {
+      "item": "Lysende Audi-ringe bagpå",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Matrix LED-forlygter med digitale lyssignaturer",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "19\" fælge",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Dynamisk undervogn",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "e-tron sportslyd",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Akustikglas i forrude og fordøre",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "2. AC-ladetilslutning og elektrisk ladeklap",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Forberedt til anhængertræk (2.100 kg tilladt anhængervægt)",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Varmepumpe",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "3-zoners komfortklimaanlæg",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "El-forsæder med memory i førersædet og sidespejle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Interiør i kunstlæder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Nøglefri adgang (komfortnøgle) og digital nøgle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "MMI experience plus med navigation og passagerskærm",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Alle assistentsystemer: adaptiv kørselsassistent plus, trafikskiltegenkendelse, vognbaneskift- og udstigningsadvarsel, tværgående trafik bag, drejeassistent, omgivelseskameraer",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Bilens egen liste – Udvalgt standardudstyr (Audi)": [
      {
       "item": "2. AC-ladetilslutning",
       "standard": true,
@@ -306,7 +504,7 @@
       "price": null
      }
     ],
-    "Ekstraudstyr på bilen": [
+    "Bilens egen liste – Ekstraudstyr på bilen": [
      {
       "item": "S line-interiør med sportssæder i sort stof-kunstlæder-kombination",
       "standard": true,
@@ -345,9 +543,10 @@
     ]
    },
    "source": [
-    "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=c1b0b14b-5a27-427a-8641-b12dc5e4908d"
+    "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=c1b0b14b-5a27-427a-8641-b12dc5e4908d",
+    "https://www.mynewsdesk.com/dk/audi-danmark/pressreleases/elektrisk-audi-a6-e-tron-til-attraktiv-pris-3340942"
    ],
-   "notes": "Fra Audi Second Life-siden ('Udvalgt standardudstyr' + 'Ekstraudstyr'). Audi viser kun et udvalg, så 'ikke på bilens liste' betyder ikke nødvendigvis, at bilen mangler det."
+   "notes": "Udstyrsniveau fra Audi Danmarks pressemeddelelse 5.9.2024 (Progress plus som basis; Ultra lægger OLED, luftundervogn, S line, 20\", soft close og el-rat oveni). Bilens egen liste er fra Audi Second Life. Pressemeddelelsen nævner Matrix LED, men bilens liste siger 'LED-forlygter plus' – tjek ved fremvisning. HUD, panoramatag, el-bagklap og lydanlæg er ikke nævnt nogen af stederne."
   },
   {
    "key": "q4-performance-ny",
