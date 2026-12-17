@@ -151,7 +151,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#udstyr">Udstyr</a><a href="#biler">Bilerne</a><a href="#secondlife">Brugte</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#udstyr">Udstyr</a><a href="#biler">Bilerne</a><a href="#secondlife">Brugte</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
@@ -182,16 +182,6 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
     <h2>Brugte Audi og Cupra via Second Life Leasing</h2>
     <p class="sub">Bilerne med træk på audi.dk/secondlifeleasing og cupra.dk/secondlifeleasing, med pris pr. md. ved hver km-mulighed. 36 mdr., kan opsiges efter 11–12 mdr. Kasko, ejerafgift og dæk er ikke med.</p>
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
-  </section>
-
-  <section id="paalidelighed">
-    <h2>Pålidelighed</h2>
-    <div class="card pad"><ul class="plain" id="rel"></ul></div>
-  </section>
-
-  <section id="vurdering">
-    <h2>Vurdering indtil nu</h2>
-    <div class="card pad"><ul class="plain" id="assess"></ul></div>
   </section>
 
   <section id="metode">
@@ -395,8 +385,6 @@ function render(d, imgs, eq, sl){
 
   document.getElementById("news").innerHTML = (d.news||[]).map(x => `<li>${esc(x)}</li>`).join("");
   if (d.updated) { const [y,m,dd] = d.updated.split("-"); document.getElementById("news-h").textContent = `Nyt pr. ${+dd}.${+m}.${y}`; }
-  document.getElementById("rel").innerHTML = d.reliability.map(x => `<li>${esc(x)}</li>`).join("");
-  document.getElementById("assess").innerHTML = d.assessment.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("method").innerHTML = `<p><b>${esc(A.formula)}.</b></p><ul class="plain">
     <li>Ejerafgift 460 kr. pr. halvår lægges oveni, når den ikke er med i ydelsen.</li>
     <li>Hvor forsikring ikke er med, er kasko anslået til ${kr(A.kasko_estimate_per_month)} kr./md. (skøn, samme niveau som Semlers tilbud). Dæk kommer oveni.</li>
