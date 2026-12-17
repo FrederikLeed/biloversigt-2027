@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "assumptions": {
   "km_per_year": 35000,
   "budget_per_month": 10000,
@@ -11,28 +11,6 @@
   "strom_note": "Strøm via Clever: 1.000 kr./md. Hvor tilbuddet inkluderer Clever i en periode, trækkes de måneder fra og fordeles over løbetiden."
  },
  "offers": [
-  {
-   "id": "q4-ultra-brugt",
-   "car": "Audi Q4 45 e-tron Ultra",
-   "kind": "brugt",
-   "source": "Audi Second Life Leasing",
-   "date": "2026-12-13",
-   "details": "03/2025, 27.980 km. Sort metal, delkunstlæder, S line, 20\", træk. Sommerdæk 5 mm. Servicedokumentation: nej.",
-   "udbetaling": 9995,
-   "monthly": 5595,
-   "monthly_includes": "service og normalt slid, lånebil ved service. Ikke forsikring, ejerafgift eller dæk.",
-   "months": 36,
-   "total": 212015,
-   "real_monthly": 6575,
-   "real_note": "inkl. ejerafgift og kasko anslået til 610 kr./md. (skøn)",
-   "status": "aktuel",
-   "clever_months": 0,
-   "breakdown": {
-    "insurance": 610,
-    "insurance_est": true,
-    "ejer": 76.67
-   }
-  },
   {
    "id": "q4-performance-ny",
    "car": "Audi Q4 e-tron performance 210 kW",
@@ -302,8 +280,9 @@
  "equipment": null,
  "news": [
   "Billigst med træk: brugt Cupra Tavascan Adrenaline via Cupra Second Life. Ca. 6.107 kr./md. for leasing, kasko (skøn) og ejerafgift, plus selv-betalt strøm ca. 1.000 kr.: ca. 7.107 kr./md. i alt. 7.495 kr. i udbetaling, 36 mdr.",
+  "Ny brugt Audi A6 Avant Progress plus e-tron performance (07/2025, 23.374 km) med svingbart træk og vinterhjul inkl. Ca. 8.593 kr./md. for leasing, kasko (skøn) og ejerafgift + 1.000 kr. strøm = ca. 9.593 kr./md. i alt. 24.995 kr. i udbetaling, 36 mdr.",
   "Nyt tilbud på en ny Cupra Tavascan Adrenaline fra Uggerhøj: ca. 7.078 kr./md. for leasing, forsikring og ejerafgift. Strøm er ikke med, så du betaler selv ca. 1.000 kr./md. til Clever: ca. 8.078 kr./md. i alt. 48 mdr. Gælder til ca. 26.12.",
-  "Kun biler med træk er med. Brugte Audi via Second Life: Q4 Ultra og A6 Avant.",
+  "Kun biler med træk er med. Brugte Audi via Second Life: A6 Avant Ultra performance og den nye A6 Avant Progress plus. Q4 Ultra er ikke længere på Audis side (17.12).",
   "Ingen af tilbuddene inkluderer strøm. Alle totaler lægger 1.000 kr./md. til Clever oveni, som du betaler selv. Cupras Clever-kampagne gælder ikke leasing."
  ]
 }

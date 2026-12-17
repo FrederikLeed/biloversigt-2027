@@ -1,111 +1,7 @@
 {
- "fetched_at": "2026-12-15T13:42Z",
+ "fetched_at": "2026-12-17T07:42Z",
  "source": "https://ww4.audi.dk/secondlifeleasing/",
  "cars": [
-  {
-   "id": "2998cba0-0fc3-481c-90af-29c4dcca2e5d",
-   "url": "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=2998cba0-0fc3-481c-90af-29c4dcca2e5d",
-   "model": "Q4 Ultra 45 e-tron",
-   "first_registration": "26.03.2025",
-   "km": 27980,
-   "colour": "Sort metallic",
-   "interior": "Sort Delkunstlæder",
-   "hp": 286,
-   "battery_kwh": 77,
-   "range_km": 545,
-   "consumption": "16,7 Wh/100km",
-   "charging_ac_dc_kw": "11/135",
-   "dc_10_80_min": 28,
-   "ac_0_100": "8 t 0 min",
-   "co2_tax_halfyear_dkk": 460,
-   "term_months": 36,
-   "fees": {
-    "afleveringsgebyr_dkk": 600
-   },
-   "badge": "Anhængertræk inkl. i prisen",
-   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vNGI3MTAwYmE3OTM2MjliZDcxY2E2OWY2NDcyN2RlYWMvOGIyZTE2ZmEtN2Y0Ny00M2Y2LWExMWMtYmVjY2UyNTA3ZjhjXzA",
-   "service_documentation": "Nej",
-   "tow_bar": "Ja, svingbart (inkl. i prisen)",
-   "prices": [
-    {
-     "km_per_year": 10000,
-     "udbetaling": 9995,
-     "monthly": 4595,
-     "total": 176015,
-     "min_price_12m": 65735
-    },
-    {
-     "km_per_year": 15000,
-     "udbetaling": 9995,
-     "monthly": 4795,
-     "total": 183215,
-     "min_price_12m": 68135
-    },
-    {
-     "km_per_year": 20000,
-     "udbetaling": 9995,
-     "monthly": 4995,
-     "total": 190415,
-     "min_price_12m": 70535
-    },
-    {
-     "km_per_year": 25000,
-     "udbetaling": 9995,
-     "monthly": 5195,
-     "total": 197615,
-     "min_price_12m": 72935
-    },
-    {
-     "km_per_year": 30000,
-     "udbetaling": 9995,
-     "monthly": 5395,
-     "total": 204815,
-     "min_price_12m": 75335
-    },
-    {
-     "km_per_year": 35000,
-     "udbetaling": 9995,
-     "monthly": 5595,
-     "total": 212015,
-     "min_price_12m": 77735
-    }
-   ],
-   "equipment": [
-    "[Udvalgt standardudstyr] S line — Indeholder: 20\" alufælge, 5-Y-eget design, 8,0J|9,0Jx20, 235/50|255/45 R20²-dæk (55J) + Udvendige S line-elementer med S line-logo på skærmene + Kølergrillen er platinumgrå med ramme i aluminium i mat sølvfarve, og elementet mellem kølergrillen og lygterne er manhattangrå metallak + S line-stødfanger med bottom line i kontrastlakering i manhattangrå metallak hele vejen rundt + Sportsundervogn (1JC).",
-    "[Udvalgt standardudstyr] Audi adaptiv kørselsassistent",
-    "[Udvalgt standardudstyr] Bagklap med elektrisk åbning og lukning ifm. komfortnøgle — I forbindelse med komfortnøglen er det nok at lave en sparkebevægelse med foden ved bagenden for at åbne bagklappen, hvis du har hænderne fulde.",
-    "[Udvalgt standardudstyr] Komfortpakke — Komfortpakken indeholder følgende: Sidespejle med el-indklapning, automatisk afblænding i begge sider og kantstensautomatik til sidespejlet i passagersiden + Bakspejl med automatisk afblænding, rammeløst + Lændestøtte med 4-vejs-indstilling til forsæderne + Projiceringslygte i sidespejlene",
-    "[Udvalgt standardudstyr] Parkeringshjælp plus",
-    "[Udvalgt standardudstyr] Sikkerhedspakke plus",
-    "[Udvalgt standardudstyr] Varmepumpe",
-    "[Ekstraudstyr] Fuldlakering",
-    "[Ekstraudstyr] Anhængertræk, svingbart — Anhængertrækket udløses elektrisk og skubbes på plads manuelt.",
-    "[Ekstraudstyr] Sort optikpakke plus",
-    "[Ekstraudstyr] 20\" alufælge i 5-Y-eget design, grafitgrå, glanspolerede — Størrelse forrest: 8,0 J x 20 med 235/50 R20-dæk forrest, 9,0 J x 20 med 255/45 R20-dæk bagestObs. dette udstyr kan påvirke bilens forbrug"
-   ],
-   "feature_flags": {
-    "heated_steering_wheel": "not listed",
-    "heated_rear_seats": "not listed",
-    "electric_seats": "not listed (4-way lumbar only)",
-    "memory": "not listed",
-    "seat_heating_front": "not listed",
-    "massage": "not listed",
-    "hud": "not listed",
-    "matrix_led": "not listed",
-    "camera_360": "not listed",
-    "adaptive_cruise": "yes (Audi adaptiv kørselsassistent)",
-    "sonos_bo": "not listed",
-    "panorama_roof": "not listed",
-    "heat_pump": "yes",
-    "wheel_size": "20\"",
-    "keyless": "implied (komfortnøgle via tailgate item)",
-    "electric_tailgate": "yes, kick-to-open",
-    "tow_bar": "svingbart, electric release"
-   },
-   "tyres": "monteret sommerdæk 20\" 5 mm",
-   "inspection_date": "27-11-2026",
-   "brand": "Audi"
-  },
   {
    "id": "3761489e-07fc-48e0-ae7b-34f5b3835f7e",
    "url": "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=3761489e-07fc-48e0-ae7b-34f5b3835f7e",
@@ -321,107 +217,6 @@
    },
    "tyres": "monteret helårsdæk 20\" 5 mm",
    "inspection_date": "30-11-2026",
-   "brand": "Audi"
-  },
-  {
-   "id": "890fc6a2-e582-4058-93a5-a8f5c2b233c1",
-   "url": "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=890fc6a2-e582-4058-93a5-a8f5c2b233c1",
-   "model": "Q4 Progress 45 e-tron",
-   "first_registration": "28.11.2024",
-   "km": 23254,
-   "colour": "Sort metallic",
-   "interior": "Grå mørk Stof",
-   "hp": 286,
-   "battery_kwh": 77,
-   "range_km": 551,
-   "consumption": "16,5 Wh/100km",
-   "charging_ac_dc_kw": "11/135",
-   "dc_10_80_min": 28,
-   "ac_0_100": "8 t 0 min",
-   "co2_tax_halfyear_dkk": 460,
-   "term_months": 36,
-   "fees": {
-    "afleveringsgebyr_dkk": 600
-   },
-   "badge": null,
-   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vNDM2MWQ5MzFhYzBlNzMxMzhmZDhmZGQ3ZjI3MTBlMGMvZmY1MzQxMjAtY2Q2ZS00NjMxLWE1MTQtMjdjMzgxZTAzZDg4XzA",
-   "service_documentation": "Nej",
-   "tow_bar": "Ikke nævnt",
-   "prices": [
-    {
-     "km_per_year": 10000,
-     "udbetaling": 9995,
-     "monthly": 3995,
-     "total": 154415,
-     "min_price_12m": 58535
-    },
-    {
-     "km_per_year": 15000,
-     "udbetaling": 9995,
-     "monthly": 4195,
-     "total": 161615,
-     "min_price_12m": 60935
-    },
-    {
-     "km_per_year": 20000,
-     "udbetaling": 9995,
-     "monthly": 4395,
-     "total": 168815,
-     "min_price_12m": 63335
-    },
-    {
-     "km_per_year": 25000,
-     "udbetaling": 9995,
-     "monthly": 4595,
-     "total": 176015,
-     "min_price_12m": 65735
-    },
-    {
-     "km_per_year": 30000,
-     "udbetaling": 9995,
-     "monthly": 4795,
-     "total": 183215,
-     "min_price_12m": 68135
-    },
-    {
-     "km_per_year": 35000,
-     "udbetaling": 9995,
-     "monthly": 4995,
-     "total": 190415,
-     "min_price_12m": 70535
-    }
-   ],
-   "equipment": [
-    "[Udvalgt standardudstyr] advanced — Indeholder: Kølergrillen er heklagrå, rammen er udført i aluminium i mat sølvfarve, og buen mellem kølergrillen og lygterne er manhattangrå metallak + advanced-stødfanger med bottom line i kontrastlakering i manhattangrå metallak hele vejen rundt + 19\" alufælge, 5-W-eget aerodesign, grafitgrå, glanspolerede, 235/55|255/50 R19-dæk (40Z).",
-    "[Udvalgt standardudstyr] Audi adaptiv kørselsassistent",
-    "[Udvalgt standardudstyr] Bagklap med elektrisk åbning og lukning ifm. komfortnøgle — I forbindelse med komfortnøglen er det nok at lave en sparkebevægelse med foden ved bagenden for at åbne bagklappen, hvis du har hænderne fulde.",
-    "[Udvalgt standardudstyr] Komfortpakke — Komfortpakken indeholder følgende: Sidespejle med el-indklapning, automatisk afblænding i begge sider og kantstensautomatik til sidespejlet i passagersiden + Bakspejl med automatisk afblænding, rammeløst + Lændestøtte med 4-vejs-indstilling til forsæderne + Projiceringslygte i sidespejlene",
-    "[Udvalgt standardudstyr] Parkeringshjælp plus",
-    "[Udvalgt standardudstyr] Sikkerhedspakke plus",
-    "[Udvalgt standardudstyr] Varmepumpe"
-   ],
-   "feature_flags": {
-    "heated_steering_wheel": "not listed",
-    "heated_rear_seats": "not listed",
-    "electric_seats": "not listed",
-    "memory": "not listed",
-    "seat_heating_front": "not listed",
-    "massage": "not listed",
-    "hud": "not listed",
-    "matrix_led": "not listed",
-    "camera_360": "not listed",
-    "adaptive_cruise": "yes",
-    "sonos_bo": "not listed",
-    "panorama_roof": "not listed",
-    "heat_pump": "yes",
-    "wheel_size": "19\"",
-    "keyless": "implied (komfortnøgle)",
-    "electric_tailgate": "yes, kick-to-open",
-    "tow_bar": "not listed"
-   },
-   "remark": "no Ekstraudstyr section on page",
-   "tyres": "monteret sommerdæk 19\" 5 mm",
-   "inspection_date": "20-11-2026",
    "brand": "Audi"
   },
   {
@@ -886,9 +681,160 @@
     "[Udvalgt standardudstyr] CUPRA multifunktionslæderrat med satellitknapper",
     "[Udvalgt standardudstyr] Opvarmet forrude"
    ]
+  },
+  {
+   "brand": "Audi",
+   "id": "c1b0b14b-5a27-427a-8641-b12dc5e4908d",
+   "url": "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=c1b0b14b-5a27-427a-8641-b12dc5e4908d",
+   "model": "A6 Avant Progress plus e-tron performance",
+   "first_registration": "30.07.2025",
+   "km": 23374,
+   "colour": "Blå mørk Metallic Normal glans",
+   "interior": "Grå mørk Stof",
+   "hp": 367,
+   "battery_kwh": 94.9,
+   "range_km": 708,
+   "consumption": "15,1 kWh/100 km",
+   "charging_ac_dc_kw": "11/270",
+   "dc_10_80_min": 21,
+   "term_months": 36,
+   "service_documentation": "Nej",
+   "tow_bar": "Ja, svingbart (inkl. i prisen)",
+   "tyres": "Sommerdæk 20\" 5 mm + vinterhjul 20\" 6 mm (vinterhjul inkl. i prisen).",
+   "condition_notes": "Tilstandsrapport 02.11.2026: ingen skader noteret. Rapporten siger 381 hk og 20\" hjul; siden siger 367 hk og 19\".",
+   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vY2E4Yzc0NWMwYTg2NmE1ODgwNTZhZThmZWJmZThmOTkvYWU1MWE4NTItNDA5MC00YjIwLWE1ZTMtYzk0OTljZGZmNGE4XzA",
+   "prices": [
+    {
+     "km_per_year": 10000,
+     "udbetaling": 24995,
+     "monthly": 5695,
+     "total": 230615
+    },
+    {
+     "km_per_year": 15000,
+     "udbetaling": 24995,
+     "monthly": 5995,
+     "total": 241415
+    },
+    {
+     "km_per_year": 20000,
+     "udbetaling": 24995,
+     "monthly": 6295,
+     "total": 252215
+    },
+    {
+     "km_per_year": 25000,
+     "udbetaling": 24995,
+     "monthly": 6595,
+     "total": 263015
+    },
+    {
+     "km_per_year": 30000,
+     "udbetaling": 24995,
+     "monthly": 6895,
+     "total": 273815
+    },
+    {
+     "km_per_year": 35000,
+     "udbetaling": 24995,
+     "monthly": 7195,
+     "total": 284615
+    }
+   ],
+   "equipment": [
+    "[Udvalgt standardudstyr] 2. AC-ladetilslutning",
+    "[Udvalgt standardudstyr] 3 zoners komfortklimaanlæg",
+    "[Udvalgt standardudstyr] Adaptiv kørselsassistent plus",
+    "[Udvalgt standardudstyr] Akustiske sideruder foran",
+    "[Udvalgt standardudstyr] Fælge, 5-eget dynamikdesign, platingrå, 8,0J|8,5Jx19, 225/25|245/50 R19-dæk",
+    "[Udvalgt standardudstyr] Interiør med sportssæder i sort stof",
+    "[Udvalgt standardudstyr] Komfortnøgle",
+    "[Udvalgt standardudstyr] LED-baglygter pro",
+    "[Udvalgt standardudstyr] LED-forlygter plus",
+    "[Udvalgt standardudstyr] Omgivelseskameraer",
+    "[Udvalgt standardudstyr] Parkeringsassistent plus",
+    "[Udvalgt standardudstyr] Sædevarme foran",
+    "[Udvalgt standardudstyr] Vognbaneskift- og udstigningsadvarsel, assistent til registrering af tværgående trafik bagved og drejeassistent bag",
+    "[Ekstraudstyr] S line-interiør med sportssæder i sort stof-kunstlæder-kombination",
+    "[Ekstraudstyr] Vinterklimareguleringspakke — Pakken indeholder følgende: Ratvarme, Sædevarme bag og Komfortparkeringsklimaregulering.",
+    "[Ekstraudstyr] S line-eksteriør",
+    "[Ekstraudstyr] Tonede solbeskyttende ruder",
+    "[Ekstraudstyr] S line selection",
+    "[Ekstraudstyr] Anhængertræk, svingbart",
+    "[Ekstraudstyr] Sportslæderrat, 3-eget, med flad top og bund, med multifunktion og skiftekontakter"
+   ]
+  },
+  {
+   "brand": "Audi",
+   "id": "469e9027-4e70-47cc-9bf4-32d14a507caa",
+   "url": "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=469e9027-4e70-47cc-9bf4-32d14a507caa",
+   "model": "Q4 Ultra 45 e-tron",
+   "first_registration": "18.12.2024",
+   "km": 47658,
+   "colour": "Mythossort Metallic Normal glans",
+   "interior": "Sort Delvis kunstlæder",
+   "hp": 286,
+   "battery_kwh": 77,
+   "range_km": 545,
+   "consumption": "16,7 kWh/100 km",
+   "charging_ac_dc_kw": "11/135",
+   "dc_10_80_min": 28,
+   "term_months": 36,
+   "service_documentation": "Nej",
+   "tow_bar": "Ikke nævnt",
+   "tyres": "Vinterdæk 19\" 5 mm + sommerhjul 20\" 5 mm (vinterhjul inkl. i prisen).",
+   "condition_notes": "Tilstandsrapport 25.11.2026: ingen skader noteret.",
+   "condition_report_pdf": "https://odessa.autorola.com/file/czM6YXN5c2Rldi1hdWN0aW9uLXByb2QtaXJlbGFuZA/Zm0vZDlhODI3MWZiNDQwNTEyYmQyN2E5MmEzMjRhMjEyNTAvNGFmNTQ0NDMtZGQxYy00NzUwLWJkZTgtNDE2ZGExYjdiYzAwXzA",
+   "prices": [
+    {
+     "km_per_year": 10000,
+     "udbetaling": 9995,
+     "monthly": 4795,
+     "total": 183215
+    },
+    {
+     "km_per_year": 15000,
+     "udbetaling": 9995,
+     "monthly": 4995,
+     "total": 190415
+    },
+    {
+     "km_per_year": 20000,
+     "udbetaling": 9995,
+     "monthly": 5195,
+     "total": 197615
+    },
+    {
+     "km_per_year": 25000,
+     "udbetaling": 9995,
+     "monthly": 5395,
+     "total": 204815
+    },
+    {
+     "km_per_year": 30000,
+     "udbetaling": 9995,
+     "monthly": 5595,
+     "total": 212015
+    },
+    {
+     "km_per_year": 35000,
+     "udbetaling": 9995,
+     "monthly": 5795,
+     "total": 219215
+    }
+   ],
+   "equipment": [
+    "[Udvalgt standardudstyr] S line — Indeholder: 20\" alufælge, 5-Y-eget design, 8,0J|9,0Jx20, 235/50|255/45 R20²-dæk (55J) + Udvendige S line-elementer med S line-logo på skærmene + Kølergrillen er platinumgrå med ramme i aluminium i mat sølvfarve, og elementet mellem kølergrillen og lygterne er manhattangrå metallak + S line-stødfanger med bottom line i kontrastlakering i manhattangrå metallak hele vejen rundt + Sportsundervogn (1JC).",
+    "[Udvalgt standardudstyr] Audi adaptiv kørselsassistent",
+    "[Udvalgt standardudstyr] Bagklap med elektrisk åbning og lukning ifm. komfortnøgle — I forbindelse med komfortnøglen er det nok at lave en sparkebevægelse med foden ved bagenden for at åbne bagklappen, hvis du har hænderne fulde.",
+    "[Udvalgt standardudstyr] Komfortpakke — Komfortpakken indeholder følgende: Sidespejle med el-indklapning, automatisk afblænding i begge sider og kantstensautomatik til sidespejlet i passagersiden + Bakspejl med automatisk afblænding, rammeløst + Lændestøtte med 4-vejs-indstilling til forsæderne + Projiceringslygte i sidespejlene",
+    "[Udvalgt standardudstyr] Parkeringshjælp plus",
+    "[Udvalgt standardudstyr] Sikkerhedspakke plus",
+    "[Udvalgt standardudstyr] Varmepumpe"
+   ]
   }
  ],
- "notes": "Detaljesiderne viser kun en kort udstyrsliste; at noget mangler på listen betyder ikke, at bilen ikke har det. Farve, interiør, servicehistorik og dæk er fra bilernes tilstandsrapporter (Autorola/Applus, inspiceret 10–11/2026). Ydelsen dækker service og reparation ved normalt slid, ikke forsikring, ejerafgift og dæk. Ved hver 5.000 km ekstra pr. år stiger ydelsen med 200 kr./md. (Q4) og 300 kr./md. (A6). Afleveringsgebyr 600 kr.",
+ "notes": "Detaljesiderne viser kun en kort udstyrsliste; at noget mangler på listen betyder ikke, at bilen ikke har det. Farve, interiør, servicehistorik og dæk er fra bilernes tilstandsrapporter (Autorola/Applus, inspiceret 10–11/2026). Ydelsen dækker service og reparation ved normalt slid, ikke forsikring, ejerafgift og dæk. Ved hver 5.000 km ekstra pr. år stiger ydelsen med 200 kr./md. (Q4) og 300 kr./md. (A6). Afleveringsgebyr 600 kr. Tjekket igen 2026-12-17: 7 biler. Væk siden 15.12: Q4 Ultra (2998cba0) og to Q4 Progress. Nye: A6 Avant Progress plus (med træk og vinterhjul) og en Q4 Ultra uden træk.",
  "udbetaling_note": "9.995 kr. for Q4, 24.995 kr. for A6, uanset km",
  "cupra_fetched_at": "2026-12-16T12:44Z",
  "cupra_notes": "cupra.dk/secondlifeleasing havde 13 biler (11 Tavascan, 2 Born). 4 har mærket 'Anhængertræk inkl. i prisen'; for de 9 andre er træk ikke nævnt. Udbetaling ('førstegangsydelse') 7.495 kr. for Tavascan. Service og reparation er med; forsikring, ejerafgift og dæk er ikke. Ingen Clever. Alle tilstandsrapporter siger servicedokumentation: nej. Detaljesiderne viser kun et kort udvalg af standardudstyr. Tavascan Endurance er fravalgt; kun Adrenaline med træk vises."
