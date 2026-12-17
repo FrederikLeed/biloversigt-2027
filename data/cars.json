@@ -191,6 +191,258 @@
     "partial": true,
     "ejer": 0
    }
+  },
+  {
+   "id": "ayvens-q6-2758831",
+   "car": "Audi Q6 e-tron quattro Progress Plus S line, 73.000 km",
+   "kind": "brugt",
+   "source": "Ayvens brugtbilsleasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 31.10.2024, 73.000 km. Svingbart træk, op til 2.400 kg. Hentes i Fredericia (levering muligt). Ayvens' kontantpris 467.000 kr.",
+   "udbetaling": 25000,
+   "monthly": 7095,
+   "months": 36,
+   "total": 282220,
+   "monthly_includes": "service, vedligehold og reparationer, også efter fabriksgarantien; lånebil. Ikke forsikring (1.200 kr. i forsikringsadministration er med i totalen), ejerafgift eller dæk. Over-km 1,25 kr./km, under-km 0,31 kr./km retur. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
+   "real_monthly": 8526,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://brugtebiler.ayvens.dk/car/audi/q6/quattro-progress-plus-s-line/2758831",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "ayvens-q6-7211349",
+   "car": "Audi Q6 e-tron Progress Performance Plus, 84.000 km",
+   "kind": "brugt",
+   "source": "Ayvens brugtbilsleasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 06.03.2025, 84.000 km. Svingbart træk, op til 2.000 kg. Hentes i Fredericia (levering muligt). Ayvens' kontantpris 497.000 kr.",
+   "udbetaling": 25000,
+   "monthly": 7095,
+   "months": 36,
+   "total": 282220,
+   "monthly_includes": "service, vedligehold og reparationer, også efter fabriksgarantien; lånebil. Ikke forsikring, ejerafgift eller dæk. Over-km 1,25 kr./km. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
+   "real_monthly": 8526,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://brugtebiler.ayvens.dk/car/audi/q6/progress-performance-plus/7211349",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "ayvens-g9-2729040",
+   "car": "XPENG G9 Standard Range, 101.000 km",
+   "kind": "brugt",
+   "source": "Ayvens brugtbilsleasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 02.07.2024, 101.000 km. Elektrisk træk, op til 1.500 kg. Hentes i Taastrup.",
+   "udbetaling": 25000,
+   "monthly": 6295,
+   "months": 36,
+   "total": 253420,
+   "monthly_includes": "service, vedligehold og reparationer; ikke forsikring, ejerafgift eller dæk. Kan opsiges efter 11 mdr.",
+   "real_monthly": 7726,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://brugtebiler.ayvens.dk/car/xpeng/g9/standard-range/2729040",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "ayvens-id7-2712752",
+   "car": "VW ID.7 77 Style, 49.000 km",
+   "kind": "brugt",
+   "source": "Ayvens brugtbilsleasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 17.05.2024, 49.000 km. Svingbart træk, op til 1.000 kg. Hentes i Taastrup.",
+   "udbetaling": 15000,
+   "monthly": 5895,
+   "months": 36,
+   "total": 229020,
+   "monthly_includes": "service, vedligehold og reparationer; ikke forsikring, ejerafgift eller dæk. Kan opsiges efter 11 mdr.",
+   "real_monthly": 7048,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://brugtebiler.ayvens.dk/car/vw/id7/77-style/2712752",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "vwsl-id7-90978443",
+   "car": "VW ID.7 Style 286 hk, 59.375 km",
+   "kind": "brugt",
+   "source": "VW Second Life Leasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 05/2024, 59.375 km. Anhængertræk inkl. i prisen.",
+   "udbetaling": 19995,
+   "monthly": 5345,
+   "months": 36,
+   "total": 213015,
+   "monthly_includes": "service og reparation ved normalt slid. Ikke forsikring, ejerafgift, dæk eller skader. 600 kr. ved aflevering er med i totalen. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
+   "real_monthly": 6604,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://www.volkswagen.dk/app/da/secondlifeleasing/detaljer/?id=90978443-df75-4bd7-b8e7-3306db73738c",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "vwsl-id4-f30cd6ac",
+   "car": "VW ID.4 Move+ 286 hk, 25.107 km",
+   "kind": "brugt",
+   "source": "VW Second Life Leasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 08/2025, 25.107 km. Anhængertræk inkl. i prisen.",
+   "udbetaling": 7495,
+   "monthly": 4995,
+   "months": 36,
+   "total": 187915,
+   "monthly_includes": "service og reparation ved normalt slid. Ikke forsikring, ejerafgift, dæk eller skader. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
+   "real_monthly": 5907,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://www.volkswagen.dk/app/da/secondlifeleasing/detaljer/?id=f30cd6ac-1283-46e5-b2d6-2288158a7550",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "vwsl-id5-0dd542d8",
+   "car": "VW ID.5 Style+, 20.528 km",
+   "kind": "brugt",
+   "source": "VW Second Life Leasing",
+   "date": "2026-12-17",
+   "details": "Første reg. 08/2025, 20.528 km. Anhængertræk inkl. i prisen.",
+   "udbetaling": 7495,
+   "monthly": 4995,
+   "months": 36,
+   "total": 187915,
+   "monthly_includes": "service og reparation ved normalt slid. Ikke forsikring, ejerafgift, dæk eller skader. Kan opsiges efter 11 mdr. med 1 måneds varsel.",
+   "real_monthly": 5907,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://www.volkswagen.dk/app/da/secondlifeleasing/detaljer/?id=0dd542d8-3670-4ab2-95b1-6e921512a0cd",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "fdm-enyaq80-7064951",
+   "car": "Skoda Enyaq 80 iV, 35.200 km",
+   "kind": "brugt",
+   "source": "FDM-leasing via RAF Motors (Bilbasen)",
+   "date": "2026-12-17",
+   "details": "Første reg. 10/2023, 35.200 km. Svingbart træk. Bilen afleveres til FDM.",
+   "udbetaling": 9900,
+   "monthly": 5545,
+   "months": 48,
+   "total": 276060,
+   "monthly_includes": "fuld garanti og service i hele perioden. Ikke forsikring. +350 kr./md. pr. ekstra 5.000 km er med i prisen ved 35.000 km. Bundet 11 mdr., derefter 30 dages varsel.",
+   "real_monthly": 6438,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://www.bilbasen.dk/brugt/bil/skoda/enyaq/80-iv-5d/7064951",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "kia-ev6-lr",
+   "car": "Kia EV6 Long Range Prestige (MY2027)",
+   "kind": "ny",
+   "source": "Kia online (kiaonline.dk)",
+   "date": "2026-12-17",
+   "details": "Lagerbil, levering normalt 4–6 uger. Træk med aftagelig kugle +350 kr./md. er med i ydelsen. 2.500 kr. i depositum kommer oveni udbetalingen (ikke regnet med).",
+   "udbetaling": 29995,
+   "monthly": 4845,
+   "months": 48,
+   "total": 262555,
+   "monthly_includes": "ydelsen er ved 35.000 km/år inkl. træk. Forsikring, ejerafgift og dæk er ikke nævnt som inkluderet. Bundet 12 mdr.",
+   "real_monthly": 6157,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://kiaonline.dk/bestil/ev6/",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "kia-ev9-lrp",
+   "car": "Kia EV9 Long Range Performance AWD",
+   "kind": "ny",
+   "source": "Kia online (kiaonline.dk)",
+   "date": "2026-12-17",
+   "details": "Stor 7-personers SUV. Træk med aftagelig kugle +350 kr./md. er med i ydelsen; elektrisk svingbart +500. Trækvægt op til 2.500 kg.",
+   "udbetaling": 49995,
+   "monthly": 8045,
+   "months": 48,
+   "total": 436155,
+   "monthly_includes": "ydelsen er ved 35.000 km/år inkl. træk. Forsikring, ejerafgift og dæk er ikke nævnt som inkluderet. Bundet 12 mdr.",
+   "real_monthly": 9773,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://kiaonline.dk/bestil/ev9/",
+   "breakdown": {
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
+   },
+   "real_note": "kasko anslået til 610 kr./md. (skøn)"
+  },
+  {
+   "id": "hessel-hire-glc250",
+   "car": "Mercedes GLC 250 electric, HiRE 12 mdr.",
+   "kind": "ny",
+   "source": "Hessel HiRE",
+   "date": "2026-12-17",
+   "details": "Fabriksny, levering inden for ca. 5 hverdage. 36.000 km i perioden; ekstra km 2,50 kr. og kan kun købes ved bestilling. Nedfældeligt træk er med. Aftalen kan ikke opsiges og forlænges ikke; man starter en ny aftale.",
+   "udbetaling": 0,
+   "monthly": 11495,
+   "months": 12,
+   "total": 139935,
+   "monthly_includes": "kasko og ansvar (Tryg, selvrisiko op til 6.500 kr.), grøn ejerafgift og service. Ikke dæk (sommerdæk som standard). 1.995 kr. i etablering er med i totalen.",
+   "real_monthly": 11661,
+   "status": "aktuel",
+   "clever_months": 0,
+   "url": "https://www.hessel.dk/nye-biler/m/mercedes-benz-glc-250-electric-suv/c-o-glc250--1923407?purchaseType=Car+HiRE",
+   "breakdown": {
+    "insurance_in_car": true,
+    "ejer": 0
+   },
+   "real_note": "forsikring, ejerafgift og service er med i ydelsen"
   }
  ],
  "space": [
@@ -287,10 +539,58 @@
  "secondlife": null,
  "equipment": null,
  "news": [
-  "Billigst med træk: brugt Cupra Tavascan Adrenaline via Cupra Second Life. Ca. 6.107 kr./md. for leasing, kasko (skøn) og ejerafgift, plus selv-betalt strøm ca. 1.000 kr.: ca. 7.107 kr./md. i alt. 7.495 kr. i udbetaling, 36 mdr.",
-  "Ny brugt Audi A6 Avant Progress plus e-tron performance (07/2025, 23.374 km) med svingbart træk og vinterhjul inkl. Ca. 8.593 kr./md. for leasing, kasko (skøn) og ejerafgift + 1.000 kr. strøm = ca. 9.593 kr./md. i alt. 24.995 kr. i udbetaling, 36 mdr.",
-  "Nyt tilbud på en ny Cupra Tavascan Adrenaline fra Uggerhøj: ca. 7.078 kr./md. for leasing, forsikring og ejerafgift. Strøm er ikke med, så du betaler selv ca. 1.000 kr./md. til Clever: ca. 8.078 kr./md. i alt. 48 mdr. Gælder til ca. 26.12. Sælgeren siger, at ydelsen falder 200 kr./md. i januar: så ca. 7.878 kr./md. i alt (ikke skriftligt endnu).",
-  "Kun biler med træk er med. Brugte Audi via Second Life: A6 Avant Ultra performance og den nye A6 Avant Progress plus. Q4 Ultra er ikke længere på Audis side (17.12).",
-  "Ingen af tilbuddene inkluderer strøm. Alle totaler lægger 1.000 kr./md. til Clever oveni, som du betaler selv. Cupras Clever-kampagne gælder ikke leasing."
- ]
+  "Markedsanalyse 17.12: Operationel leasing af en brugt bil er billigst ved 35.000 km. Se afsnittet \"Hvilken leasingform passer til dig?\".",
+  "Nyt i GLC/Q6-størrelse: to brugte Audi Q6 med træk (2.000–2.400 kg) fra Ayvens: 25.000 kr. + 7.095 kr./md. ved 35.000 km. Ca. 9.500 kr./md. i alt med strøm over 36 mdr., ca. 9.900 hvis bilen afleveres efter 24 mdr.",
+  "Billigst med træk: brugt VW ID.4 eller ID.5 via VW Second Life: 7.495 kr. + 4.995 kr./md. ved 35.000 km, ca. 6.900 kr./md. i alt med strøm. Ny Kia EV6 med træk: 29.995 kr. + 4.845 kr./md., ca. 7.200 kr./md. i alt.",
+  "Mercedes GLC 250 el via Hessel HiRE: 11.495 kr./md. ved 36.000 km i 12 mdr. inkl. forsikring, ejerafgift, service og træk. Ca. 12.700 kr./md. med strøm.",
+  "Nyt tilbud på en ny Cupra Tavascan Adrenaline fra Uggerhøj: ca. 7.078 kr./md. for leasing, forsikring og ejerafgift + selv-betalt strøm ca. 1.000 kr. = ca. 8.078 kr./md. i alt over 48 mdr. Gælder til ca. 26.12. Sælgeren siger, at ydelsen falder 200 kr./md. i januar (ikke skriftligt endnu).",
+  "Kun biler med træk er med. Ingen af tilbuddene inkluderer strøm; alle totaler lægger 1.000 kr./md. til Clever oveni, som du betaler selv."
+ ],
+ "market": {
+  "sub": "Markedsanalyse 17.12.2026: privatleasing af nye og brugte biler, finansiel leasing/flexleasing og bilabonnement, set fra 35.000 km om året og ca. 2 års brug.",
+  "conclusion": "Operationel leasing af en brugt bil er billigst ved 35.000 km. Finansiel leasing (flexleasing) kan ikke betale sig i de tilbud, der findes i dag.",
+  "points": [
+   "Ekstra km er billige ved operationel leasing: Ayvens, Semler og FDM tager 0,48–0,96 kr. pr. km. Bilerne taber ca. 0,6–1,4 kr. pr. km i værdi (mobile.de, 17.12.2026: GLC 300 de €44, BMW iX3 €68, Enyaq €98 og Q4 €109 pr. 1.000 km uden moms; Q6 og EQE SUV over €100, men få data). Kører du meget, er det leasingselskabet, der betaler forskellen.",
+   "Standardkontrakterne hos Ayvens, VW/Semler og FDM kan opsiges efter 11 mdr. med 1 måneds varsel uden gebyr. Udbetalingen får man ikke igen. Ved ca. 2 års brug er en lav udbetaling derfor bedst.",
+   "Ved finansiel leasing/flexleasing hæfter du selv for restværdien. Aftalerne er typisk 12 mdr., der er 25 % moms på ydelserne, forhandlerens pris ligger typisk ca. 15–18 % over tysk nettopris, og renten (carry) er ca. 6–16 % om året. Rammer salgsprisen ved udløb 10 % ved siden af, koster det ca. 1.600 kr./md. over 24 mdr. (skøn).",
+   "Afgift: Brugte elbiler betaler meget lidt periodisk afgift (40 % af normal afgift minus 158.700 kr. i 2027, hvis lovforslag L 105 vedtages). En plug-in hybrid af samme værdi betaler ca. 6 gange så meget. Det gør flexleasing af fx en GLC 300 de dyr.",
+   "Nye biler annonceres næsten altid ved 10–15.000 km. Kun Kia, VW og GoMore viser pris ved 35.000 km. Ved 35.000 km nærmer de samlede betalinger på nye biler sig listeprisen.",
+   "Januar: De fleste prislister udløber 31.12.2026. Den planlagte afgiftsstigning på elbiler i 2027 er aflyst, så januarpriserne kan blive lavere. Lageret hos Ayvens og Second Life skifter hver uge."
+  ],
+  "table_note": "Kun aktuelle tilbud med træk og rigtig pris ved 35.000 km. \"I alt\" er ydelse, udbetaling og gebyrer fordelt pr. md. + forsikring (kasko-skøn 610 kr., hvor den ikke er med) + ejerafgift + strøm 1.000 kr. Dæk kommer oveni.",
+  "sources": [
+   [
+    "Ayvens brugtbilsleasing",
+    "https://brugtebiler.ayvens.dk/cars?payment=leasing"
+   ],
+   [
+    "Ayvens handelsbetingelser",
+    "https://www.ayvens.com/-/media/ayvens/public/dk/ad-hoc/pdf_guides/handelsbetingelser_ayvens_privatleasing_aftale.pdf"
+   ],
+   [
+    "VW Second Life",
+    "https://www.volkswagen.dk/app/da/secondlifeleasing/"
+   ],
+   [
+    "Kia online",
+    "https://kiaonline.dk/bestil/ev6/"
+   ],
+   [
+    "Hessel HiRE",
+    "https://www.hessel.dk/leasing-finansiering/privatleasing/mercedes-benz"
+   ],
+   [
+    "FDM: leasingformer",
+    "https://fdm.dk/guides/bilkoeb-leasing-og-salg-af-bil/faa-styr-paa-leasingformerne"
+   ],
+   [
+    "L 105 (elbilafgift 2027)",
+    "https://www.retsinformation.dk/eli/ft/202612L00105/pdf"
+   ],
+   [
+    "Motorstyrelsen: leasing",
+    "https://motorst.dk/borger/leasing"
+   ]
+  ]
+ }
 }

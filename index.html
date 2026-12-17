@@ -151,7 +151,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#udstyr">Udstyr</a><a href="#biler">Bilerne</a><a href="#secondlife">Brugte</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#udstyr">Udstyr</a><a href="#biler">Bilerne</a><a href="#secondlife">Brugte</a><a href="#marked">Leasingform</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
@@ -184,6 +184,12 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
   </section>
 
+  <section id="marked">
+    <h2>Hvilken leasingform passer til dig?</h2>
+    <p class="sub" id="market-sub"></p>
+    <div class="card pad" id="market"></div>
+  </section>
+
   <section id="metode">
     <h2>Metode</h2>
     <div class="card pad" id="method"></div>
@@ -209,6 +215,7 @@ function modelOf(id){
   if (id.startsWith("q4")) return "q4"; if (id.startsWith("modely")) return "modely";
   if (id.startsWith("enyaq")) return "enyaq"; if (id.startsWith("q6")) return "q6";
   if (id.startsWith("sl-a6")) return "a6"; if (id.startsWith("sl-q4")) return "q4"; if (id.startsWith("sl-tavascan")) return "tavascan";
+  if (id.startsWith("ayvens-q6")) return "q6"; if (id.startsWith("fdm-enyaq")) return "enyaq";
   return id;
 }
 
@@ -250,6 +257,12 @@ function render(d, imgs, eq, sl){
     o.strom = (A.strom_per_month || 0) * (1 - (o.clever_months || 0) / o.months);
     o.real_monthly = o.car_monthly + o.strom;
   }
+  // Pr. md. i alt med strøm, hvis bilen afleveres efter 24 mdr. (opsigelse efter 11–12 mdr. er standard; udbetalingen er tabt)
+  const m24 = o => { if (!o.real_monthly || !o.monthly || !o.months) return null; if (o.months <= 24) return o.real_monthly;
+    const fees = Math.max(0, (o.total || 0) - (o.udbetaling || 0) - o.months * o.monthly);
+    const extras = o.total ? o.car_monthly - o.total / o.months : 0;
+    return ((o.udbetaling || 0) + 24 * o.monthly + fees) / 24 + extras + o.strom * 1; };
+  const big = o => /q6|a6|g9|ev9|glc|id7|i5|zeekr/i.test(o.id);
   const segs = o => { const b = o.breakdown || {}; const ins = b.insurance || 0, ej = b.ejer || 0;
     return [
       {k:"car", v:o.car_monthly - ins - ej, label: b.insurance_in_car ? "Bil inkl. forsikring" : b.partial ? "Bil (som opgivet)" : "Bil"},
@@ -293,7 +306,7 @@ function render(d, imgs, eq, sl){
   ch.querySelector(".track .budget").innerHTML = "<span>Budget</span>";
   ch.querySelectorAll(".bar-row").forEach(r => {
     const o = d.offers.find(x => x.id === r.dataset.id);
-    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>${segs(o).map(x => `${esc(x.label)}: ${kr(x.v)}`).join("<br>")}<br>I alt: <b>${kr(o.real_monthly)} kr./md.</b>${o.real_note ? "<br><small>" + esc(o.real_note) + "</small>" : ""}`));
+    r.addEventListener("mousemove", e => showTip(e, `<b>${esc(o.car)}</b><br>${esc(o.source)}, ${esc(o.date)}<br>Udbetaling ${kr(o.udbetaling)} + ${kr(o.monthly)}/md. i ${o.months} mdr.<br>${segs(o).map(x => `${esc(x.label)}: ${kr(x.v)}`).join("<br>")}<br>I alt: <b>${kr(o.real_monthly)} kr./md.</b>${m24(o) && o.months > 24 ? "<br>Afleveret efter 24 mdr.: " + kr(m24(o)) + " kr./md." : ""}${o.real_note ? "<br><small>" + esc(o.real_note) + "</small>" : ""}`));
     r.addEventListener("mouseleave", hideTip);
   });
 
@@ -325,6 +338,7 @@ function render(d, imgs, eq, sl){
         <h3>${esc(o.car)}</h3>
         <div class="src">${esc(o.source)} · ${esc(o.date)}</div>
         <div class="price"><span class="big">${kr(o.real_monthly)}</span><span class="unit">kr./md. i alt med strøm (betales selv) · ${split(o)}${o.real_note ? " · " + esc(o.real_note) : ""}${over ? " · <b>over budget</b>" : ""}</span></div>
+        ${m24(o) && o.months > 24 ? `<div class="src">Afleveret efter 24 mdr.: <b>${kr(m24(o))} kr./md.</b> i alt med strøm</div>` : ""}
         <div class="facts">
           <div><span>Udbetaling</span><b>${kr(o.udbetaling)}</b></div>
           <div><span>Ydelse/md.</span><b>${kr(o.monthly)}</b></div>
@@ -333,7 +347,8 @@ function render(d, imgs, eq, sl){
         <div class="details">${esc(o.details)}${o.monthly_includes ? "<br><b>Ydelsen dækker:</b> " + esc(o.monthly_includes) : ""}</div>
         ${chips ? `<div class="chips">${chips}</div>` : ""}
         ${o.specs ? `<div class="details">${esc(o.specs)}</div>` : ""}
-        ${o.sl_url ? `<div class="details"><a href="${esc(o.sl_url)}" target="_blank" rel="noopener">Se bilen hos Audi</a>${o.sl_report ? ` · <a href="${esc(o.sl_report)}" target="_blank" rel="noopener">Tilstandsrapport (PDF)</a>` : ""}</div>` : ""}
+        ${o.sl_url ? `<div class="details"><a href="${esc(o.sl_url)}" target="_blank" rel="noopener">Se bilen hos ${esc(o.source.split(" ")[0])}</a>${o.sl_report ? ` · <a href="${esc(o.sl_report)}" target="_blank" rel="noopener">Tilstandsrapport (PDF)</a>` : ""}</div>` : ""}
+        ${o.url ? `<div class="details"><a href="${esc(o.url)}" target="_blank" rel="noopener">Se tilbuddet hos ${esc(o.source.split(/[ (]/)[0])}</a></div>` : ""}
         ${slList && !e ? `<details class="eq" open><summary>Bilens udstyr ifølge ${esc(o.source.split(" ")[0])} (${slItems.length} punkter)</summary>${slList}<p class="notes">Listen er kort og udvalgt. At noget ikke står her, betyder ikke, at bilen ikke har det.</p></details>` : ""}
         ${eqList ? `<details class="eq"${o.sl_url ? " open" : ""}><summary>${o.sl_url ? "Udstyr: niveau + bilens egen liste" : "Udstyr"} (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
       </div></article>`;
@@ -383,15 +398,28 @@ function render(d, imgs, eq, sl){
     document.getElementById("sl").innerHTML = `<p class="pad">Data mangler endnu.</p>`;
   }
 
+  // ---- leasingform
+  const M = d.market;
+  if (M) {
+    const top = (pred, n) => cur.filter(o => !o.no_tow && pred(o) && m24(o)).sort((a,b) => m24(a) - m24(b)).slice(0, n);
+    const tbl = (title, list) => `<h3>${esc(title)}</h3><table><thead><tr><th>Bil</th><th>Form</th><th class="num">Udbetaling</th><th class="num">Ydelse ved 35.000 km</th><th class="num">I alt/md., hele løbetiden</th><th class="num">I alt/md., afleveret efter 24 mdr.</th></tr></thead><tbody>${list.map(o => `<tr><td><a class="carlink" href="#bil-${o.id}">${esc(o.car)}</a><br><small class="q">${esc(o.source)}</small></td><td>${esc(o.kind)}, operationel</td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${kr(o.real_monthly)}</td><td class="num"><b>${kr(m24(o))}</b></td></tr>`).join("")}</tbody></table>`;
+    document.getElementById("market-sub").textContent = M.sub || "";
+    document.getElementById("market").innerHTML = `<p><b>${esc(M.conclusion)}</b></p><ul class="plain">${(M.points || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      <div class="tbl-wrap">${tbl("GLC/Q6-størrelse med træk", top(big, 9))}${tbl("Q4/Enyaq-størrelse med træk", top(o => !big(o), 6))}</div>
+      <p class="notes">${esc(M.table_note || "")}</p>
+      ${M.sources ? `<p class="notes">Kilder: ${M.sources.map(([t,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}</p>` : ""}`;
+  }
+
   document.getElementById("news").innerHTML = (d.news||[]).map(x => `<li>${esc(x)}</li>`).join("");
   if (d.updated) { const [y,m,dd] = d.updated.split("-"); document.getElementById("news-h").textContent = `Nyt pr. ${+dd}.${+m}.${y}`; }
   document.getElementById("method").innerHTML = `<p><b>${esc(A.formula)}.</b></p><ul class="plain">
     <li>Ejerafgift 460 kr. pr. halvår lægges oveni, når den ikke er med i ydelsen.</li>
     <li>Hvor forsikring ikke er med, er kasko anslået til ${kr(A.kasko_estimate_per_month)} kr./md. (skøn, samme niveau som Semlers tilbud). Dæk kommer oveni.</li>
-    <li>Tilbud med 36 og 48 måneders løbetid sammenlignes på reel pris pr. måned.</li>
+    <li>Tilbud med 36 og 48 måneders løbetid sammenlignes på reel pris pr. måned over hele løbetiden.</li>
+    <li>"Afleveret efter 24 mdr." = (udbetaling + 24 ydelser + gebyrer) / 24 + forsikring, ejerafgift og strøm. Opsigelse efter 11–12 mdr. med 1 måneds varsel er standard hos de fleste udbydere; udbetalingen får man ikke igen. Tjek altid den enkelte kontrakt.</li>
     <li>${esc(A.strom_note)}</li></ul>`;
 
-  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">I alt/md. med strøm</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b><br><small class="q">${o.real_monthly ? split(o) : ""}</small>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td></tr>`).join("")}</tbody></table>`;
+  document.getElementById("alltbl").innerHTML = `<table><thead><tr><th>Bil</th><th>Kilde</th><th>Dato</th><th>Status</th><th class="num">Udbetaling</th><th class="num">Ydelse</th><th class="num">Mdr.</th><th class="num">I alt/md. med strøm</th><th class="num">Afleveret efter 24 mdr.</th></tr></thead><tbody>${d.offers.map(o => `<tr><td>${esc(o.car)} <small class="q">${esc(o.kind)}</small></td><td>${esc(o.source)}</td><td>${esc(o.date)}</td><td><span class="status ${esc(o.status)}">${esc(o.status)}</span></td><td class="num">${kr(o.udbetaling)}</td><td class="num">${kr(o.monthly)}</td><td class="num">${o.months}</td><td class="num"><b>${kr(o.real_monthly)}</b><br><small class="q">${o.real_monthly ? split(o) : ""}</small>${o.real_note ? `<br><small class="q">${esc(o.real_note)}</small>` : ""}</td><td class="num">${m24(o) ? kr(m24(o)) : "–"}</td></tr>`).join("")}</tbody></table>`;
 
   const credits = Object.values(imgs).filter(i => i && i.page);
   document.getElementById("foot").innerHTML = `Privat oversigt, opdateret ${esc(d.updated)}. Priserne er fra tilbud og skærmbilleder og er ikke bindende. Fotos fra Wikimedia Commons under fri licens: ${[...new Map(credits.map(c => [c.page, c])).values()].map(c => `<a href="${c.page}" target="_blank" rel="noopener">${esc(c.credit)}</a>${c.license ? " (" + esc(c.license) + ")" : ""}`).join(", ") || "–"}.`;
