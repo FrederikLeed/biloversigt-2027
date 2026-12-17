@@ -86,7 +86,7 @@
    "range_wltp_km": 694,
    "power_hk": 367,
    "drive": null,
-   "boot_l": null,
+   "boot_l": 502,
    "key_features": {
     "varme_rat": "standard på bilen (Vinterklimapakke)",
     "varme_bagsaeder": "standard på bilen (Vinterklimapakke)",
@@ -326,7 +326,20 @@
     "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=3761489e-07fc-48e0-ae7b-34f5b3835f7e",
     "https://www.mynewsdesk.com/dk/audi-danmark/pressreleases/elektrisk-audi-a6-e-tron-til-attraktiv-pris-3340942"
    ],
-   "notes": "Udstyrsniveau fra Audi Danmarks pressemeddelelse 5.9.2024 (Progress plus som basis; Ultra lægger OLED, luftundervogn, S line, 20\", soft close og el-rat oveni). Bilens egen liste er fra Audi Second Life. Pressemeddelelsen nævner Matrix LED, men bilens liste siger 'LED-forlygter plus' – tjek ved fremvisning. HUD, panoramatag, el-bagklap og lydanlæg er ikke nævnt nogen af stederne."
+   "notes": "Udstyrsniveau fra Audi Danmarks pressemeddelelse 5.9.2024 (Progress plus som basis; Ultra lægger OLED, luftundervogn, S line, 20\", soft close og el-rat oveni). Bilens egen liste er fra Audi Second Life. Pressemeddelelsen nævner Matrix LED, men bilens liste siger 'LED-forlygter plus' – tjek ved fremvisning. HUD, panoramatag, el-bagklap og lydanlæg er ikke nævnt nogen af stederne.",
+   "length_mm": 4928,
+   "width_mm": 1923,
+   "height_mm": 1493,
+   "wheelbase_mm": 2950,
+   "boot_max_l": 1422,
+   "frunk_l": 27,
+   "head_rear_mm": 980,
+   "legs_rear_mm": "590–840",
+   "head_front_mm": "945–1045",
+   "trailer_braked_kg": 2100,
+   "roof_load_kg": 100,
+   "turning_circle_m": 12.3,
+   "dim_src": "Audi teknisk data (eTD 21.01.2025); kabinemål cars-data.com"
   },
   {
    "key": "a6-progressplus-brugt",
@@ -338,7 +351,7 @@
    "range_wltp_km": 708,
    "power_hk": 367,
    "drive": "RWD (baghjulstræk, ifølge rapporten)",
-   "boot_l": null,
+   "boot_l": 502,
    "key_features": {
     "varme_rat": "standard på bilen (Vinterklimapakke)",
     "varme_bagsaeder": "standard på bilen (Vinterklimapakke)",
@@ -546,7 +559,20 @@
     "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=c1b0b14b-5a27-427a-8641-b12dc5e4908d",
     "https://www.mynewsdesk.com/dk/audi-danmark/pressreleases/elektrisk-audi-a6-e-tron-til-attraktiv-pris-3340942"
    ],
-   "notes": "Udstyrsniveau fra Audi Danmarks pressemeddelelse 5.9.2024 (Progress plus som basis; Ultra lægger OLED, luftundervogn, S line, 20\", soft close og el-rat oveni). Bilens egen liste er fra Audi Second Life. Pressemeddelelsen nævner Matrix LED, men bilens liste siger 'LED-forlygter plus' – tjek ved fremvisning. HUD, panoramatag, el-bagklap og lydanlæg er ikke nævnt nogen af stederne."
+   "notes": "Udstyrsniveau fra Audi Danmarks pressemeddelelse 5.9.2024 (Progress plus som basis; Ultra lægger OLED, luftundervogn, S line, 20\", soft close og el-rat oveni). Bilens egen liste er fra Audi Second Life. Pressemeddelelsen nævner Matrix LED, men bilens liste siger 'LED-forlygter plus' – tjek ved fremvisning. HUD, panoramatag, el-bagklap og lydanlæg er ikke nævnt nogen af stederne.",
+   "length_mm": 4928,
+   "width_mm": 1923,
+   "height_mm": 1493,
+   "wheelbase_mm": 2950,
+   "boot_max_l": 1422,
+   "frunk_l": 27,
+   "head_rear_mm": 980,
+   "legs_rear_mm": "590–840",
+   "head_front_mm": "945–1045",
+   "trailer_braked_kg": 2100,
+   "roof_load_kg": 100,
+   "turning_circle_m": 12.3,
+   "dim_src": "Audi teknisk data (eTD 21.01.2025); kabinemål cars-data.com"
   },
   {
    "key": "q4-performance-ny",
@@ -558,7 +584,7 @@
    "range_wltp_km": 551,
    "power_hk": 286,
    "drive": "RWD (baghjulstræk)",
-   "boot_l": 515,
+   "boot_l": 520,
    "key_features": {
     "varme_rat": "standard i tilbuddet (Winter selection)",
     "varme_bagsaeder": "standard i tilbuddet (Winter selection)",
@@ -575,7 +601,7 @@
     "lydanlaeg": "SONOS (Technology selection, i tilbuddet)",
     "el_bagklap": true,
     "keyless": true,
-    "traek_kg": "1000 (svingbart, i tilbuddet)",
+    "traek_kg": "1.200 (8 %) / 1.000 (12 %), svingbart, i tilbuddet",
     "faelge_tommer": 20
    },
    "equipment": {
@@ -1073,7 +1099,20 @@
     "https://prislister.audi.dk/q4%20e-tron",
     "https://ev-database.org/car/3588/Audi-Q4-e-tron-performance"
    ],
-   "notes": "Udstyrslisten i den aktuelle prisliste er én fælles standardliste (ingen trimniveauer – Progress/Ultra findes ikke længere). Anhængertræk 1.000 kg og bagagerum 515 l er fra EV Database (ikke Audi DK). Udstyrspriser er beregnet med 0 % afgift og kan stige pga. registreringsafgift. 'Tech plus' er standard men indholdet er ikke beskrevet. Matrixen viser den tilbudte konfiguration (tilbud 13.12)."
+   "notes": "Udstyrslisten i den aktuelle prisliste er én fælles standardliste (ingen trimniveauer – Progress/Ultra findes ikke længere). Anhængertræk 1.000 kg og bagagerum 515 l er fra EV Database (ikke Audi DK). Udstyrspriser er beregnet med 0 % afgift og kan stige pga. registreringsafgift. 'Tech plus' er standard men indholdet er ikke beskrevet. Matrixen viser den tilbudte konfiguration (tilbud 13.12).",
+   "length_mm": 4588,
+   "width_mm": 1865,
+   "height_mm": 1632,
+   "wheelbase_mm": 2771,
+   "boot_max_l": 1487,
+   "frunk_l": 0,
+   "head_rear_mm": 990,
+   "legs_rear_mm": "610–920",
+   "head_front_mm": "940–1010",
+   "trailer_braked_kg": "1.200 (8 %) / 1.000 (12 %)",
+   "roof_load_kg": 75,
+   "turning_circle_m": 10.2,
+   "dim_src": "Audi teknisk data (eTD 18.03.2024; maks. bagagerum fra MY27-eTD); højde og kabinemål cars-data.com"
   },
   {
    "key": "enyaq-85-sportline",
@@ -1519,7 +1558,20 @@
     "https://prislister.skoda.dk/enyaq",
     "https://ev-database.org/car/3570/Skoda-Enyaq-85"
    ],
-   "notes": "Sædeventilation (designpakker med ventilation) kan ikke vælges til Sportline. Hjul: 20\" 'Vega' std; 21\" 'Supernova' sort 11.995 kr. Anhængertræk 2.000 kg og bagagerum 585 l er fra EV Database (MY27) – Skodas DK-prisliste angiver ikke trækvægt; ældre Enyaq 85 havde lavere trækvægt, så tjek registreringsattest/typegodkendelse. Matrixen viser den tilbudte konfiguration med Maxx-pakke (tilbud 13.12). Vinterpakke (varme bag) er ikke nævnt i tilbuddet."
+   "notes": "Sædeventilation (designpakker med ventilation) kan ikke vælges til Sportline. Hjul: 20\" 'Vega' std; 21\" 'Supernova' sort 11.995 kr. Anhængertræk 2.000 kg og bagagerum 585 l er fra EV Database (MY27) – Skodas DK-prisliste angiver ikke trækvægt; ældre Enyaq 85 havde lavere trækvægt, så tjek registreringsattest/typegodkendelse. Matrixen viser den tilbudte konfiguration med Maxx-pakke (tilbud 13.12). Vinterpakke (varme bag) er ikke nævnt i tilbuddet.",
+   "length_mm": 4658,
+   "width_mm": 1879,
+   "height_mm": 1622,
+   "wheelbase_mm": 2766,
+   "boot_max_l": 1710,
+   "frunk_l": null,
+   "head_rear_mm": 990,
+   "legs_rear_mm": "620–900",
+   "head_front_mm": 1056,
+   "trailer_braked_kg": 2000,
+   "roof_load_kg": 75,
+   "turning_circle_m": 9.3,
+   "dim_src": "Skoda teknisk data (Storyboard 06/2025); benplads bag cars-data.com. Sportline har lidt anden højde"
   },
   {
    "key": "q6-sline-plus",
@@ -2019,7 +2071,20 @@
     "https://prislister.audi.dk/q6%20e-tron",
     "https://ev-database.org/car/2215/Audi-Q6-SUV-e-tron-performance"
    ],
-   "notes": "Vinterpakkens indhold står ikke i DK-listen. Massage er ikke nævnt. Anhængertræk 2.000 kg og bagagerum 526 l (+ frunk) er fra EV Database. Bemærk at 'performance' er baghjulstrukket. Matrixen viser den tilbudte konfiguration (tilbud 13.12)."
+   "notes": "Vinterpakkens indhold står ikke i DK-listen. Massage er ikke nævnt. Anhængertræk 2.000 kg og bagagerum 526 l (+ frunk) er fra EV Database. Bemærk at 'performance' er baghjulstrukket. Matrixen viser den tilbudte konfiguration (tilbud 13.12).",
+   "length_mm": 4771,
+   "width_mm": 1939,
+   "height_mm": 1648,
+   "wheelbase_mm": 2899,
+   "boot_max_l": 1529,
+   "frunk_l": 64,
+   "head_rear_mm": null,
+   "legs_rear_mm": null,
+   "head_front_mm": null,
+   "trailer_braked_kg": 2000,
+   "roof_load_kg": 75,
+   "turning_circle_m": 12.1,
+   "dim_src": "Audi teknisk data (eTD 03.03.2025); kabinemål findes ikke hos cars-data"
   },
   {
    "key": "tavascan",
@@ -2340,7 +2405,20 @@
     "https://www.cupra.dk/prisliste/tavascan/standardudstyr/",
     "https://ev-database.org/car/3609/CUPRA-Tavascan-210-kW---77-kWh-Endurance"
    ],
-   "notes": "Udstyr: Adrenaline-niveau ifølge Cupras prisliste (HUD, Matrix, 360°, Sennheiser, panorama, el-sæder m. memory, varme bag, adaptiv undervogn, 21\") + det, der står i tilbuddet 16.12. Tilbuddets egen udstyrsliste er kort (mest styrekoder), så tjek den endelige ordrebekræftelse. Trækvægt 1.000 kg er EV Databases tal for Endurance."
+   "notes": "Udstyr: Adrenaline-niveau ifølge Cupras prisliste (HUD, Matrix, 360°, Sennheiser, panorama, el-sæder m. memory, varme bag, adaptiv undervogn, 21\") + det, der står i tilbuddet 16.12. Tilbuddets egen udstyrsliste er kort (mest styrekoder), så tjek den endelige ordrebekræftelse. Trækvægt 1.000 kg er EV Databases tal for Endurance.",
+   "length_mm": 4644,
+   "width_mm": 1861,
+   "height_mm": 1597,
+   "wheelbase_mm": 2766,
+   "boot_max_l": null,
+   "frunk_l": 0,
+   "head_rear_mm": 920,
+   "legs_rear_mm": "650–890",
+   "head_front_mm": "980–1040",
+   "trailer_braked_kg": 1000,
+   "roof_load_kg": 75,
+   "turning_circle_m": 10.2,
+   "dim_src": "Cupra datablad; trækvægt, tagbelastning og kabinemål cars-data.com"
   }
  ]
 }

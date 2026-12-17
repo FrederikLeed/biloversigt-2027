@@ -137,6 +137,7 @@ ul.plain li{margin:4px 0}
   .axis .ticks span:nth-child(even){display:none} .budget span{display:none} .bar-row .name small{display:block}}
 footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
 .space-bars .bar-row{grid-template-columns:minmax(130px,200px) 1fr}
+.matrix tr.grp td{font-weight:700;background:var(--surface-2);position:static}
 </style>
 </head>
 <body>
@@ -373,8 +374,12 @@ function render(d, imgs, eq, sl){
     };
     let t = `<table class="matrix"><thead><tr><th>Udstyr</th>${eqCars.map(c => { const o = d.offers.find(o => (o.eqKey || o.id) === c.key); return `<th class="c">${o ? `<a class="carlink" href="#bil-${o.id}">${esc(c.short || c.name)}</a>` : esc(c.short || c.name)}</th>`; }).join("")}</tr></thead><tbody>`;
     for (const [k,l] of labels) t += `<tr><td>${esc(l)}</td>${eqCars.map(c => `<td class="c">${cell((c.key_features||{})[k])}</td>`).join("")}</tr>`;
-    const specRows = [["price","Listepris"],["battery_kwh","Batteri (netto kWh)"],["range_wltp_km","Rækkevidde WLTP (km)"],["power_hk","Effekt (hk)"],["drive","Træk på hjul"],["boot_l","Bagagerum (l)"]];
-    for (const [k,l] of specRows) if (eqCars.some(c => c[k] != null)) t += `<tr><td>${l}</td>${eqCars.map(c => `<td class="c"><small>${c[k]==null ? "–" : esc(typeof c[k]==="number" && k==="price" ? kr(c[k]) : c[k])}</small></td>`).join("")}</tr>`;
+    const fmt = v => v == null ? "–" : typeof v === "number" ? (v >= 1000 ? kr(v) : String(v).replace(".", ",")) : String(v);
+    const grp = (title, rows) => { const rs = rows.filter(([k]) => eqCars.some(c => c[k] != null)); if (!rs.length) return;
+      t += `<tr class="grp"><td colspan="${eqCars.length + 1}">${title}</td></tr>`;
+      for (const [k,l] of rs) t += `<tr><td>${l}</td>${eqCars.map(c => `<td class="c"><small>${esc(fmt(c[k]))}</small></td>`).join("")}</tr>`; };
+    grp("Drivlinje og pris", [["price","Listepris (kr.)"],["battery_kwh","Batteri (netto kWh)"],["range_wltp_km","Rækkevidde WLTP (km)"],["power_hk","Effekt (hk)"],["drive","Træk på hjul"]]);
+    grp("Mål og plads", [["length_mm","Længde (mm)"],["width_mm","Bredde uden spejle (mm)"],["height_mm","Højde (mm)"],["wheelbase_mm","Akselafstand (mm)"],["boot_l","Bagagerum (l)"],["boot_max_l","Bagagerum, sæder nede (l)"],["frunk_l","Frunk foran (l)"],["legs_rear_mm","Benplads bag (mm, min–maks)"],["head_rear_mm","Hovedhøjde bag (mm)"],["head_front_mm","Hovedhøjde foran (mm)"],["roof_load_kg","Tagbelastning (kg)"],["turning_circle_m","Vendediameter (m)"],["dim_src","Kilde til mål"]]);
     t += `</tbody></table>`;
     document.getElementById("matrix").innerHTML = t + (eq.notes ? `<p class="notes pad">${esc(eq.notes)}</p>` : "");
   }

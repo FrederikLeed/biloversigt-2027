@@ -195,6 +195,14 @@
  ],
  "space": [
   {
+   "car": "Audi A6 Avant e-tron",
+   "length": 4928,
+   "wheelbase": 2950,
+   "boot": "502 l + 27 l frunk",
+   "legs_rear": 840,
+   "head_rear": 980
+  },
+  {
    "car": "XPENG G9",
    "length": 4891,
    "wheelbase": 2998,
@@ -215,7 +223,7 @@
    "car": "Audi Q4",
    "length": 4588,
    "wheelbase": 2765,
-   "boot": "528 l",
+   "boot": "520 l",
    "legs_rear": 920,
    "head_rear": 990,
    "shoulder_rear": 1450
