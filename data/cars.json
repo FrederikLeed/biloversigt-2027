@@ -101,14 +101,14 @@
    "udbetaling": 34995,
    "monthly": 7995,
    "months": 36,
-   "real_monthly": 8970,
-   "real_note": "+ kasko",
+   "real_monthly": 9654,
+   "real_note": "kasko anslået til 610 kr./md. (skøn)",
    "status": "udløbet",
    "clever_months": 0,
    "breakdown": {
-    "insurance": null,
-    "partial": true,
-    "ejer": 0
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
    }
   },
   {
@@ -121,13 +121,13 @@
    "udbetaling": 40490,
    "monthly": 9890,
    "months": 36,
-   "real_monthly": 11015,
+   "real_monthly": 11091,
    "status": "udløbet",
    "clever_months": 0,
    "breakdown": {
     "insurance": null,
-    "partial": true,
-    "ejer": 0
+    "insurance_in_car": true,
+    "ejer": 76.67
    }
   },
   {
@@ -140,14 +140,14 @@
    "udbetaling": 34995,
    "monthly": 9625,
    "months": 48,
-   "real_monthly": 10350,
-   "real_note": "+ kasko",
+   "real_monthly": 11041,
+   "real_note": "kasko anslået til 610 kr./md. (skøn)",
    "status": "udløbet",
    "clever_months": 0,
    "breakdown": {
-    "insurance": null,
-    "partial": true,
-    "ejer": 0
+    "insurance": 610,
+    "insurance_est": true,
+    "ejer": 76.67
    }
   },
   {
