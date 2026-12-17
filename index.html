@@ -244,7 +244,7 @@ function render(d, imgs, eq, sl){
   const A = d.assumptions;
   // Alle Second Life-biler som tilbud ved 35.000 km
   if (sl && sl.cars) {
-    const eqKey = {"1a7e3b6a": "q4-progress-brugt", "2998cba0": "q4-ultra-brugt"};
+    const eqKey = {"3761489e": "a6-ultra-brugt", "c1b0b14b": "a6-progressplus-brugt"};
     const ejer = 460 / 6, kasko = A.kasko_estimate_per_month;
     const slOffers = sl.cars.map(c => {
       const p = (c.prices || []).find(x => x.km_per_year === A.km_per_year); if (!p) return null;
@@ -354,7 +354,7 @@ function render(d, imgs, eq, sl){
         ${o.specs ? `<div class="details">${esc(o.specs)}</div>` : ""}
         ${o.sl_url ? `<div class="details"><a href="${esc(o.sl_url)}" target="_blank" rel="noopener">Se bilen hos Audi</a>${o.sl_report ? ` · <a href="${esc(o.sl_report)}" target="_blank" rel="noopener">Tilstandsrapport (PDF)</a>` : ""}</div>` : ""}
         ${slList ? `<details class="eq" open><summary>Bilens udstyr ifølge Audi (${slItems.length} punkter)</summary>${slList}<p class="notes">Audis liste er kort og udvalgt. At noget ikke står her, betyder ikke, at bilen ikke har det.</p></details>` : ""}
-        ${eqList ? `<details class="eq"><summary>${o.sl_url ? "Udstyrsniveau generelt" : "Udstyr"} (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
+        ${eqList && !(o.sl_url && slList) ? `<details class="eq"><summary>${o.sl_url ? "Udstyrsniveau generelt" : "Udstyr"} (${esc(e.version || "")})</summary>${eqList}${e.source ? `<p class="notes">Kilde: ${[].concat(e.source).map(s => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname)}</a>`).join(", ")}${e.notes ? " · " + esc(e.notes) : ""}</p>` : ""}</details>` : ""}
       </div></article>`;
   }).join("");
 

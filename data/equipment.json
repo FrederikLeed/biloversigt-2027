@@ -73,6 +73,283 @@
  ],
  "cars": [
   {
+   "key": "a6-ultra-brugt",
+   "short": "A6 Avant Ultra brugt",
+   "name": "Audi A6 Avant Ultra e-tron performance",
+   "version": "A6 Avant Ultra e-tron performance. brugt. 25.02.2025. 30.300 km",
+   "price": null,
+   "battery_kwh": 94.9,
+   "range_wltp_km": 694,
+   "power_hk": 367,
+   "drive": null,
+   "boot_l": null,
+   "key_features": {
+    "varme_rat": "standard på bilen (Vinterklimapakke)",
+    "varme_bagsaeder": "standard på bilen (Vinterklimapakke)",
+    "el_saeder_memory": "ikke på bilens liste",
+    "ventilation_saeder": "ikke på bilens liste",
+    "massage": "ikke på bilens liste",
+    "hud": "ikke på bilens liste",
+    "matrix_led": "ikke på bilens liste (har LED-forlygter plus)",
+    "kamera_360": "standard (Omgivelseskameraer)",
+    "adaptiv_fartpilot": "standard (Adaptiv kørselsassistent plus)",
+    "parkeringsassistent": "standard (Parkeringsassistent plus)",
+    "varmepumpe": "ikke på bilens liste",
+    "panorama": "ikke på bilens liste",
+    "lydanlaeg": "ikke på bilens liste",
+    "el_bagklap": "ikke på bilens liste",
+    "keyless": "standard (Komfortnøgle)",
+    "traek_kg": "svingbart, inkl. i prisen (trækvægt ikke oplyst)",
+    "faelge_tommer": 20
+   },
+   "equipment": {
+    "Udvalgt standardudstyr (Audi)": [
+     {
+      "item": "2. AC-ladetilslutning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "3 zoners komfortklimaanlæg",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Adaptiv kørselsassistent plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Akustiske sideruder foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Fælge, Audi Sport, 5-eget tripod-design sort metallak, glanspolerede, 8,0J|9,0Jx20, 235/45|265/40 R20-dæk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Komfortnøgle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Digitale OLED-baglygter",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED-forlygter plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Omgivelseskameraer",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringsassistent plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line-interiør med sportssæder i sort stof-kunstlæder-kombination",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sædevarme foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vognbaneskift- og udstigningsadvarsel, assistent til registrering af tværgående trafik bagved og drejeassistent bag",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Ekstraudstyr på bilen": [
+     {
+      "item": "Sort eksteriørpakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S-interiør med sportssæder, mikrofiber Dinamica/læder-kombination i sort",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vinterklimareguleringspakke — Pakken indeholder følgende: Ratvarme, Sædevarme bag og Komfortparkeringsklimaregulering.",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Opbevarings- og bagagerumspakke",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tonede solbeskyttende ruder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Anhængertræk, svingbart",
+      "standard": true,
+      "price": null
+     }
+    ]
+   },
+   "source": [
+    "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=3761489e-07fc-48e0-ae7b-34f5b3835f7e"
+   ],
+   "notes": "Fra Audi Second Life-siden ('Udvalgt standardudstyr' + 'Ekstraudstyr'). Audi viser kun et udvalg, så 'ikke på bilens liste' betyder ikke nødvendigvis, at bilen mangler det."
+  },
+  {
+   "key": "a6-progressplus-brugt",
+   "short": "A6 Avant Progress+ brugt",
+   "name": "Audi A6 Avant Progress plus e-tron performance",
+   "version": "A6 Avant Progress plus e-tron performance. brugt. 30.07.2025. 23.374 km",
+   "price": null,
+   "battery_kwh": 94.9,
+   "range_wltp_km": 708,
+   "power_hk": 367,
+   "drive": "RWD (baghjulstræk, ifølge rapporten)",
+   "boot_l": null,
+   "key_features": {
+    "varme_rat": "standard på bilen (Vinterklimapakke)",
+    "varme_bagsaeder": "standard på bilen (Vinterklimapakke)",
+    "el_saeder_memory": "ikke på bilens liste",
+    "ventilation_saeder": "ikke på bilens liste",
+    "massage": "ikke på bilens liste",
+    "hud": "ikke på bilens liste",
+    "matrix_led": "ikke på bilens liste (har LED-forlygter plus)",
+    "kamera_360": "standard (Omgivelseskameraer)",
+    "adaptiv_fartpilot": "standard (Adaptiv kørselsassistent plus)",
+    "parkeringsassistent": "standard (Parkeringsassistent plus)",
+    "varmepumpe": "ikke på bilens liste",
+    "panorama": "ikke på bilens liste",
+    "lydanlaeg": "ikke på bilens liste",
+    "el_bagklap": "ikke på bilens liste",
+    "keyless": "standard (Komfortnøgle)",
+    "traek_kg": "svingbart, inkl. i prisen (trækvægt ikke oplyst)",
+    "faelge_tommer": "19 (Audi-siden) / 20 (rapporten)"
+   },
+   "equipment": {
+    "Udvalgt standardudstyr (Audi)": [
+     {
+      "item": "2. AC-ladetilslutning",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "3 zoners komfortklimaanlæg",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Adaptiv kørselsassistent plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Akustiske sideruder foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Fælge, 5-eget dynamikdesign, platingrå, 8,0J|8,5Jx19, 225/25|245/50 R19-dæk",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Interiør med sportssæder i sort stof",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Komfortnøgle",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED-baglygter pro",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "LED-forlygter plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Omgivelseskameraer",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Parkeringsassistent plus",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sædevarme foran",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vognbaneskift- og udstigningsadvarsel, assistent til registrering af tværgående trafik bagved og drejeassistent bag",
+      "standard": true,
+      "price": null
+     }
+    ],
+    "Ekstraudstyr på bilen": [
+     {
+      "item": "S line-interiør med sportssæder i sort stof-kunstlæder-kombination",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Vinterklimareguleringspakke — Pakken indeholder følgende: Ratvarme, Sædevarme bag og Komfortparkeringsklimaregulering.",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line-eksteriør",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Tonede solbeskyttende ruder",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "S line selection",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Anhængertræk, svingbart",
+      "standard": true,
+      "price": null
+     },
+     {
+      "item": "Sportslæderrat, 3-eget, med flad top og bund, med multifunktion og skiftekontakter",
+      "standard": true,
+      "price": null
+     }
+    ]
+   },
+   "source": [
+    "https://ww4.audi.dk/secondlifeleasing/detaljer/?id=c1b0b14b-5a27-427a-8641-b12dc5e4908d"
+   ],
+   "notes": "Fra Audi Second Life-siden ('Udvalgt standardudstyr' + 'Ekstraudstyr'). Audi viser kun et udvalg, så 'ikke på bilens liste' betyder ikke nødvendigvis, at bilen mangler det."
+  },
+  {
    "key": "q4-performance-ny",
    "short": "Q4 perf. ny (tilbud)",
    "name": "Audi Q4 e-tron performance (SUV)",
