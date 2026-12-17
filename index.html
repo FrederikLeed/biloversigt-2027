@@ -151,7 +151,7 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
   </div>
 </header>
 <nav class="toc"><div class="wrap">
-  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#udstyr">Udstyr</a><a href="#biler">Bilerne</a><a href="#secondlife">Brugte</a><a href="#plads">Plads</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
+  <a href="#nyt">Nyt</a><a href="#pris">Pris</a><a href="#udstyr">Udstyr</a><a href="#biler">Bilerne</a><a href="#secondlife">Brugte</a><a href="#paalidelighed">Pålidelighed</a><a href="#vurdering">Vurdering</a><a href="#metode">Metode</a>
 </div></nav>
 
 <main class="wrap">
@@ -182,16 +182,6 @@ footer{color:var(--text-3);font-size:13px;padding:40px 0 60px}
     <h2>Brugte Audi og Cupra via Second Life Leasing</h2>
     <p class="sub">Bilerne med træk på audi.dk/secondlifeleasing og cupra.dk/secondlifeleasing, med pris pr. md. ved hver km-mulighed. 36 mdr., kan opsiges efter 11–12 mdr. Kasko, ejerafgift og dæk er ikke med.</p>
     <div class="card tbl-wrap" id="sl"><p class="pad">Data hentes …</p></div>
-  </section>
-
-  <section id="plads">
-    <h2>Plads</h2>
-    <p class="sub">Benplads bag i mm (cars-data.com, median, sæde helt tilbage), plus mål og praktiske tests.</p>
-    <div class="two">
-      <div class="card pad space-bars" id="legchart"></div>
-      <div class="card tbl-wrap" id="space"></div>
-    </div>
-    <p class="notes" id="spacenote"></p>
   </section>
 
   <section id="paalidelighed">
@@ -402,16 +392,6 @@ function render(d, imgs, eq, sl){
   } else {
     document.getElementById("sl").innerHTML = `<p class="pad">Data mangler endnu.</p>`;
   }
-
-  // ---- space
-  const sp = d.space;
-  const legs = sp.filter(s => s.legs_rear).map(s => ({car:s.car, v:parseInt(s.legs_rear), sae:String(s.legs_rear).includes("†")})).sort((a,b)=>b.v-a.v);
-  const lmin = 800, lmax = 1000; const lp = v => ((v - lmin)/(lmax - lmin)*100) + "%";
-  document.getElementById("legchart").innerHTML = `<div class="bars">${legs.map(l => `<div class="bar-row"><div class="name">${esc(l.car)}</div><div class="track"><div class="bar ${l.sae ? "est" : ""}" style="width:${lp(l.v)}"></div><div class="bar-val" style="left:${lp(l.v)}">${l.v} mm${l.sae ? " †" : ""}</div></div></div>`).join("")}</div>
-    <div class="axis"><div></div><div class="ticks">${[800,850,900,950,1000].map(t => `<span style="left:${lp(t)}">${t}</span>`).join("")}</div></div>
-    <p class="notes">Aksen starter ved 800 mm for at vise forskellen. † SAE-måling, ikke direkte sammenlignelig.</p>`;
-  document.getElementById("space").innerHTML = `<table><thead><tr><th>Bil</th><th class="num">Længde</th><th class="num">Akselafst.</th><th>Bagagerum</th><th class="num">Hoved bag</th><th>Test</th></tr></thead><tbody>${sp.map(s => `<tr><td>${esc(s.car)}</td><td class="num">${kr(s.length)}</td><td class="num">${kr(s.wheelbase)}</td><td>${esc(s.boot)}</td><td class="num">${esc(s.head_rear ?? "–")}</td><td><small>${esc(s.test ?? "–")}</small></td></tr>`).join("")}</tbody></table>`;
-  document.getElementById("spacenote").textContent = d.space_notes;
 
   document.getElementById("news").innerHTML = (d.news||[]).map(x => `<li>${esc(x)}</li>`).join("");
   if (d.updated) { const [y,m,dd] = d.updated.split("-"); document.getElementById("news-h").textContent = `Nyt pr. ${+dd}.${+m}.${y}`; }
