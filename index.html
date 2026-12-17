@@ -406,10 +406,10 @@ function render(d, imgs, eq, sl){
   // ---- space
   const sp = d.space;
   const legs = sp.filter(s => s.legs_rear).map(s => ({car:s.car, v:parseInt(s.legs_rear), sae:String(s.legs_rear).includes("†")})).sort((a,b)=>b.v-a.v);
-  const lmin = 850, lmax = 1000; const lp = v => ((v - lmin)/(lmax - lmin)*100) + "%";
+  const lmin = 800, lmax = 1000; const lp = v => ((v - lmin)/(lmax - lmin)*100) + "%";
   document.getElementById("legchart").innerHTML = `<div class="bars">${legs.map(l => `<div class="bar-row"><div class="name">${esc(l.car)}</div><div class="track"><div class="bar ${l.sae ? "est" : ""}" style="width:${lp(l.v)}"></div><div class="bar-val" style="left:${lp(l.v)}">${l.v} mm${l.sae ? " †" : ""}</div></div></div>`).join("")}</div>
-    <div class="axis"><div></div><div class="ticks">${[850,900,950,1000].map(t => `<span style="left:${lp(t)}">${t}</span>`).join("")}</div></div>
-    <p class="notes">Aksen starter ved 850 mm for at vise forskellen. † SAE-måling, ikke direkte sammenlignelig.</p>`;
+    <div class="axis"><div></div><div class="ticks">${[800,850,900,950,1000].map(t => `<span style="left:${lp(t)}">${t}</span>`).join("")}</div></div>
+    <p class="notes">Aksen starter ved 800 mm for at vise forskellen. † SAE-måling, ikke direkte sammenlignelig.</p>`;
   document.getElementById("space").innerHTML = `<table><thead><tr><th>Bil</th><th class="num">Længde</th><th class="num">Akselafst.</th><th>Bagagerum</th><th class="num">Hoved bag</th><th>Test</th></tr></thead><tbody>${sp.map(s => `<tr><td>${esc(s.car)}</td><td class="num">${kr(s.length)}</td><td class="num">${kr(s.wheelbase)}</td><td>${esc(s.boot)}</td><td class="num">${esc(s.head_rear ?? "–")}</td><td><small>${esc(s.test ?? "–")}</small></td></tr>`).join("")}</tbody></table>`;
   document.getElementById("spacenote").textContent = d.space_notes;
 
